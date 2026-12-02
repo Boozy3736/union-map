@@ -76,7 +76,7 @@ A phone call clears up most of these. Fix the CSV afterwards.
 
 | Gap | Call |
 |---|---|
-| Carpenters: which local covers each Iowa county (Iowa joined the regional council Jan 2026); how Cook County is split among Locals 1, 10, 13, 58 and 272 | Mid-America Carpenters Regional Council, 312-787-3076. Iowa locals: 106 (515-262-8079), 308 (319-363-0279), 678 (563-582-8521), 948 (712-255-1567), 1260 (319-338-1638) |
+| Carpenters: Iowa counties outside Local 4 (Scott, Muscatine, north Louisa), 308 (Benton, Jones, Linn, Tama) and 1260 (Cedar, Iowa, Johnson); Iowa highway work outside Scott County; DeKalb County and Lee County east of Brooklyn Rd building work; the Local 790/792 building split in Ogle County; how Cook County is split among Locals 1, 10, 13, 58 and 272 | Mid-America Carpenters Regional Council, 312-787-3076. Iowa locals: 106 (515-262-8079), 308 (319-363-0279), 678 (563-582-8521), 948 (712-255-1567), 1260 (319-338-1638) |
 | Cement Masons: Henderson County **building** work (not in Area 544's building agreement; assumed Area 539); highway work in Cedar, Louisa, Muscatine and Washington counties IA (assumed Local 538); the southern parts of Livingston and Woodford counties (assumed Area 152) | Local 18, (309) 737-0383 |
 | Cement Masons: Dubuque, Jackson, Clayton, Allamakee and Delaware counties IA are claimed by both Local 11 and Local 538 | Local 538 (Des Moines office, 1224 E. Diehl Ave) and Local 11 |
 | Operating Engineers: highway work in Cedar, Clinton, Muscatine, Louisa, Des Moines and Lee counties IA (Local 150 or 234?) | Local 150 (Quad Cities) / Local 234 (Des Moines) |

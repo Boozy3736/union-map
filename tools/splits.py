@@ -7,11 +7,13 @@ Writes:
 Region shapes are boolean expressions evaluated inside one county:
   {"route": "IL 82", "side": "east"}       county pieces on one side of an OSM route
   {"line": [[lon,lat],...], "side": "east"} same, for a hand-drawn polyline
+  {"osm_line": "file.json", "side": "north"} same, for ways saved in sources/osm/ (e.g. a river)
   {"lon_gt": x} {"lon_lt": x} {"lat_gt": y} {"lat_lt": y}   half-planes
   {"place": "East Peoria"}                 Census place boundary (IL)
   {"townships": ["Minonk"]}                Census county subdivisions (IL)
   {"townships_containing": [[lon,lat],..]} the townships holding these points
-  {"water_component": [lon,lat]}           county minus Census water, the piece holding the point
+  {"water_component": [lon,lat], "water_fips": "19115", "water_name": "Iowa Riv"}
+                                           county minus Census water (default Putnam IL), the piece holding the point
   {"county": true}                         the whole county
   {"and": [..]} {"or": [..]} {"minus": [a, b]}
   "rest"                                   county minus the group's other regions (wage specs only)
@@ -73,15 +75,21 @@ class Ctx:
         merged = linemerge(MultiLineString(lines))
         return merged
 
-    def water(self):
+    def water(self, county_fips="17155", name=None):
+        """Census AREAWATER polygons for one county (default Putnam IL), optionally only one named water body."""
+        key = (county_fips, name)
         if self._water is None:
+            self._water = {}
+        if key not in self._water:
             polys = []
-            for sr in _shp("tl_2024_17155_areawater.zip").iterShapeRecords():
+            for sr in _shp(f"tl_2024_{county_fips}_areawater.zip").iterShapeRecords():
+                if name and sr.record.as_dict().get("FULLNAME") != name:
+                    continue
                 g = shape(sr.shape.__geo_interface__)
-                if g.area > 5e-5:
+                if g.area > 5e-5 or name:
                     polys.append(g)
-            self._water = unary_union(polys)
-        return self._water
+            self._water[key] = unary_union(polys)
+        return self._water[key]
 
 
 def _extend_dead_ends(line, county, reach=0.6, back=0.02):
@@ -139,8 +147,14 @@ def evaluate(expr, county, ctx: Ctx, siblings=None):
         return evaluate(a, county, ctx, siblings).difference(evaluate(b, county, ctx, siblings))
     if expr.get("county"):
         return county
-    if "route" in expr or "line" in expr:
-        line = ctx.route(expr["route"]) if "route" in expr else LineString(expr["line"])
+    if "route" in expr or "line" in expr or "osm_line" in expr:
+        if "route" in expr:
+            line = ctx.route(expr["route"])
+        elif "osm_line" in expr:  # ways saved from OpenStreetMap, e.g. a river centerline
+            els = json.loads((ROOT / "sources" / "osm" / expr["osm_line"]).read_text(encoding="utf-8"))["elements"]
+            line = linemerge(MultiLineString([LineString([(p["lon"], p["lat"]) for p in e["geometry"]]) for e in els if e.get("geometry")]))
+        else:
+            line = LineString(expr["line"])
         pieces = [p for p in _pieces(county, line) if _side_ok(p, line, expr["side"])]
         return unary_union(pieces) if pieces else county.difference(county)
     for k, mk in (("lon_gt", lambda v: box(v, 30, v + BIG, 50)), ("lon_lt", lambda v: box(v - BIG, 30, v, 50)),
@@ -155,7 +169,8 @@ def evaluate(expr, county, ctx: Ctx, siblings=None):
         pts = [Point(p) for p in expr["townships_containing"]]
         return unary_union([g for c, t, g in ctx.townships if any(g.contains(p) for p in pts)]).intersection(county)
     if "water_component" in expr:
-        land = county.difference(ctx.water().buffer(0.0005))
+        water = ctx.water(expr.get("water_fips", "17155"), expr.get("water_name"))
+        land = county.difference(water.buffer(0.0005))
         p = Point(expr["water_component"])
         parts = getattr(land, "geoms", [land])
         hit = [g for g in parts if g.contains(p)]

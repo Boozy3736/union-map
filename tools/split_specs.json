@@ -685,5 +685,59 @@
    "note": "North of Rt 116 and all of the Pontiac city limits.",
    "source": "Local 18 rate change notices, May/June 2026 (Areas 12, 158, 206, 544)"
   }
+ },
+ {
+  "kind": "union",
+  "county": "Lee",
+  "shape": {
+   "lon_lt": -89.15
+  },
+  "props": {
+   "union": "UBC",
+   "mode": "building",
+   "local": "Local 790",
+   "confidence": "Confirmed",
+   "note": "West of Brooklyn Road (Local 790 commercial agreement).",
+   "source": "MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Ogle",
+  "shape": {
+   "and": [
+    {
+     "lon_gt": -89.4014
+    },
+    {
+     "lat_gt": 42.073
+    }
+   ]
+  },
+  "props": {
+   "union": "UBC",
+   "mode": "highway",
+   "local": "Local 792",
+   "confidence": "Confirmed",
+   "note": "Highway work in northern Ogle: east of Winnebago County's west line extended and north of a line 4 miles north of Oregon.",
+   "source": "MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Louisa",
+  "shape": {
+   "osm_line": "iowa_river_louisa.json",
+   "side": "north"
+  },
+  "props": {
+   "union": "UBC",
+   "mode": "building",
+   "local": "Local 4",
+   "confidence": "Confirmed",
+   "note": "North of the Iowa River.",
+   "source": "MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)"
+  },
+  "state": "IA"
  }
 ]

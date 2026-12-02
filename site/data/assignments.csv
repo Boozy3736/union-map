@@ -86,7 +86,7 @@ LIUNA,IL,Montgomery,both,Local 1084,Confirmed,,https://midwestlaborers.org/conta
 LIUNA,IL,Monroe,both,Local 459,Confirmed,,https://midwestlaborers.org/contact-us/find-your-local-map/illinois/,2025-04,
 LIUNA,IL,Randolph,both,Local 459,Confirmed,,https://midwestlaborers.org/contact-us/find-your-local-map/illinois/,2025-04,
 LIUNA,IL,Washington,both,Local 459,Confirmed,,https://midwestlaborers.org/contact-us/find-your-local-map/illinois/,2025-04,
-LIUNA,IL,Stark,both,Local 538,Likely,West half of Stark. East half is Local 996 (per Local 996).,https://midwestlaborers.org/contact-us/find-your-local-map/illinois/,2025-04,
+LIUNA,IL,Stark,both,Local 538,Confirmed,West half of Stark (Local 538 2026 building sheet: 'w. ½ Stark'). East half is Local 996.,https://midwestlaborers.org/contact-us/find-your-local-map/illinois/,2026-05,
 LIUNA,IL,Tazewell,both,Local 231,Likely,Map lists 165 and 231. Old East Peoria city limits are Local 165 (NLRB 25-RC-113976); rest inferred 231.,https://midwestlaborers.org/contact-us/find-your-local-map/illinois/,2025-04,
 LIUNA,IL,Madison,both,Local 44,Confirmed,County is split among these locals; exact lines are not published. Call the district council.,https://midwestlaborers.org/contact-us/find-your-local-map/illinois/,2025-04,Southwestern Illinois Laborers' District Council
 LIUNA,IL,Madison,both,Local 218,Confirmed,County is split among these locals; exact lines are not published. Call the district council.,https://midwestlaborers.org/contact-us/find-your-local-map/illinois/,2025-04,Southwestern Illinois Laborers' District Council
@@ -210,20 +210,20 @@ LIUNA,IA,Dallas,both,Local 177,Confirmed,,https://midwestlaborers.org/contact-us
 LIUNA,IA,Madison,both,Local 177,Confirmed,,https://midwestlaborers.org/contact-us/find-your-local-map/iowa/,2026-10,
 LIUNA,IA,Warren,both,Local 177,Confirmed,,https://midwestlaborers.org/contact-us/find-your-local-map/iowa/,2026-10,
 LIUNA,IA,Marion,both,Local 177,Confirmed,,https://midwestlaborers.org/contact-us/find-your-local-map/iowa/,2026-10,
-UBC,IL,Rock Island,both,Local 4,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Henry,both,Local 4,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Mercer,both,Local 4,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Henderson,both,Local 4,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
+UBC,IL,Rock Island,both,Local 4,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Henry,both,Local 4,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Mercer,both,Local 4,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Henderson,both,Local 4,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
 UBC,IL,Will,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,Kendall,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,Grundy,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,Kankakee,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,Iroquois,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,LaSalle,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Bureau,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Putnam,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Marshall,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Stark,both,Local 174,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
+UBC,IL,LaSalle,both,Local 174,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Bureau,both,Local 174,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Putnam,both,Local 174,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Marshall,both,Local 174,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Stark,both,Local 174,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
 UBC,IL,Peoria,both,Local 237,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,Tazewell,both,Local 237,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,Woodford,both,Local 237,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
@@ -300,26 +300,37 @@ UBC,IL,Richland,both,Local 664,Confirmed,,https://www.carpentersunion.org/wp-con
 UBC,IL,Lawrence,both,Local 664,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,Edwards,both,Local 664,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,Wabash,both,Local 664,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Jo Daviess,both,Local 790,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Stephenson,both,Local 790,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Carroll,both,Local 790,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Whiteside,both,Local 790,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Lee,both,Local 790,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,DeKalb,both,Local 790,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Winnebago,both,Local 792,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Boone,both,Local 792,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IL,Ogle,both,Local 792,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
+UBC,IL,Jo Daviess,both,Local 790,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Stephenson,both,Local 790,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Carroll,both,Local 790,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Whiteside,both,Local 790,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Lee,building,Unknown,Unknown,East of Brooklyn Road; Local 790's commercial agreement covers only Lee County west of Brooklyn Road.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,Mid-America Carpenters Regional Council
+UBC,IL,Lee,highway,Local 790,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,DeKalb,building,Unknown,Unknown,DeKalb is no longer listed in Local 790's 2026 commercial (building) agreement.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,Mid-America Carpenters Regional Council
+UBC,IL,DeKalb,highway,Local 790,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Winnebago,both,Local 792,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Boone,both,Local 792,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IL,Ogle,building,Local 790,Likely,"Both agreements describe parts of Ogle bounded by N. Leaf River Rd, E. Brick Rd and Meridian Rd (Local 792's also by IL Route 72); the exact split isn't clear. Confirm.","MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,Mid-America Carpenters Regional Council
+UBC,IL,Ogle,building,Local 792,Likely,"Both agreements describe parts of Ogle bounded by N. Leaf River Rd, E. Brick Rd and Meridian Rd (Local 792's also by IL Route 72); the exact split isn't clear. Confirm.","MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,Mid-America Carpenters Regional Council
+UBC,IL,Ogle,highway,Local 790,Confirmed,"Southern Ogle. Northern Ogle (east of Winnebago County's west line, north of a line 4 miles north of Oregon) is Local 792.","MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
 UBC,IL,Kane,both,Local 1889,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,DuPage,both,Local 1889,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
 UBC,IL,Cook,both,Unknown,Unknown,"Cook County general locals are 1, 10, 13, 58 and 272; split not published.",https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,Mid-America Carpenters Regional Council
-UBC,IA,Scott,both,Local 4,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IA,Muscatine,both,Local 4,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IA,Louisa,both,Local 4,Confirmed,,https://www.carpentersunion.org/wp-content/uploads/2025/02/Carpenters-ILoutline.jpg,2025-02,
-UBC,IA,Linn,both,Local 308,Likely,Inferred from a 2013 strike report; not a published jurisdiction list.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,
-UBC,IA,Benton,both,Local 308,Likely,Inferred from a 2013 strike report; not a published jurisdiction list.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,
-UBC,IA,Jones,both,Local 308,Likely,Inferred from a 2013 strike report; not a published jurisdiction list.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,
-UBC,IA,Tama,both,Local 308,Likely,Inferred from a 2013 strike report; not a published jurisdiction list.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,
-UBC,IA,Johnson,both,Local 1260,Likely,Inferred from federal wage determination; not a published jurisdiction list.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,
+UBC,IA,Scott,both,Local 4,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Muscatine,building,Local 4,Confirmed,,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Muscatine,highway,Unknown,Unknown,The 2026 Iowa heavy & highway carpenter agreement covers Scott County only.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,Mid-America Carpenters Regional Council
+UBC,IA,Louisa,building,Unknown,Unknown,South of the Iowa River. North of the river is Local 4.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,Mid-America Carpenters Regional Council
+UBC,IA,Louisa,highway,Unknown,Unknown,The 2026 Iowa heavy & highway carpenter agreement covers Scott County only.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,Mid-America Carpenters Regional Council
+UBC,IA,Linn,building,Local 308,Confirmed,Eastern Iowa Joint (commercial) agreement.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Linn,highway,Local 308,Likely,The rate sheet is for building work; highway assumed the same local.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Benton,building,Local 308,Confirmed,Eastern Iowa Joint (commercial) agreement.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Benton,highway,Local 308,Likely,The rate sheet is for building work; highway assumed the same local.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Jones,building,Local 308,Confirmed,Eastern Iowa Joint (commercial) agreement.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Jones,highway,Local 308,Likely,The rate sheet is for building work; highway assumed the same local.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Tama,building,Local 308,Confirmed,Eastern Iowa Joint (commercial) agreement.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Tama,highway,Local 308,Likely,The rate sheet is for building work; highway assumed the same local.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Johnson,building,Local 1260,Confirmed,Eastern Iowa Joint (commercial) agreement.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Johnson,highway,Local 1260,Likely,The rate sheet is for building work; highway assumed the same local.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
 UBC,IA,Dubuque,both,Local 678,Likely,Inferred from federal wage determination; not a published jurisdiction list.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,
 UBC,IA,Polk,both,Local 106,Likely,Inferred (Des Moines metro); not a published jurisdiction list.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,
 UBC,IA,Woodbury,both,Local 948,Likely,Inferred from office location only.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,
@@ -456,7 +467,8 @@ UBC,IA,Butler,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list no
 UBC,IA,Calhoun,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
 UBC,IA,Carroll,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
 UBC,IA,Cass,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
-UBC,IA,Cedar,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
+UBC,IA,Cedar,building,Local 1260,Confirmed,Eastern Iowa Joint (commercial) agreement.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Cedar,highway,Local 1260,Likely,The rate sheet is for building work; highway assumed the same local.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
 UBC,IA,Cerro Gordo,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
 UBC,IA,Cherokee,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
 UBC,IA,Chickasaw,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
@@ -487,7 +499,8 @@ UBC,IA,Henry,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not
 UBC,IA,Howard,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
 UBC,IA,Humboldt,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
 UBC,IA,Ida,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
-UBC,IA,Iowa,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
+UBC,IA,Iowa,building,Local 1260,Confirmed,Eastern Iowa Joint (commercial) agreement.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
+UBC,IA,Iowa,highway,Local 1260,Likely,The rate sheet is for building work; highway assumed the same local.,"MACRC carpenter rate change notices, May/June 2026 (Locals 4, 174, 237, 308, 790, 792, 1260; IL & IA heavy/highway)",2026-05,
 UBC,IA,Jackson,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
 UBC,IA,Jasper,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council
 UBC,IA,Jefferson,both,Unknown,Unknown,Iowa joined MACRC in Jan 2026; county list not yet published.,https://www.carpentersunion.org/wp-content/uploads/2026/07/MACRC-LOCAL-UNION-OFFICES-AND-MEETING-LOCATION-INFO-2026.pdf,2026-07,Mid-America Carpenters Regional Council

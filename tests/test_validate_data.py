@@ -77,3 +77,17 @@ def test_local18_rate_sheets_2026_applied():
         assert [m for m, *_ in _rows("OPCMIA", "IA", c)] == ["building", "highway"], c
     assert ("highway", "Local 18 / Area 12", "Confirmed") in _rows("OPCMIA", "IL", "Fulton")
     assert [l for m, l, c in _rows("OPCMIA", "IL", "Fulton") if m == "highway"] == ["Local 18 / Area 12"]
+
+
+def test_carpenter_rate_sheets_2026_applied():
+    for c in ("Benton", "Jones", "Linn", "Tama"):
+        assert ("building", "Local 308", "Confirmed") in _rows("UBC", "IA", c), c
+    for c in ("Cedar", "Iowa", "Johnson"):
+        assert ("building", "Local 1260", "Confirmed") in _rows("UBC", "IA", c), c
+    assert _rows("UBC", "IA", "Scott") == [("both", "Local 4", "Confirmed")]
+    assert ("building", "Local 4", "Confirmed") in _rows("UBC", "IA", "Muscatine")
+    assert ("highway", "Unknown", "Unknown") in _rows("UBC", "IA", "Muscatine")
+    assert ("building", "Unknown", "Unknown") in _rows("UBC", "IL", "DeKalb")
+    assert ("highway", "Local 790", "Confirmed") in _rows("UBC", "IL", "DeKalb")
+    assert sorted(l for m, l, c in _rows("UBC", "IL", "Ogle") if m == "building") == ["Local 790", "Local 792"]
+    assert ("both", "Local 538", "Confirmed") in _rows("LIUNA", "IL", "Stark")

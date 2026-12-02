@@ -150,3 +150,21 @@ def test_fulton_highway_206_northwest_only():
 def test_henderson_544_is_highway_only():
     assert union_hits(-90.947, 40.932, "OPCMIA", "highway") == ["Local 18 / Area 544"]  # Oquawka
     assert union_hits(-90.947, 40.932, "OPCMIA", "building") == []
+
+
+# ---- Carpenters rate sheets 2026 (MACRC Locals 4, 790, 792, 308, 1260) ----
+def test_carpenters_lee_west_of_brooklyn_road_is_790_building():
+    assert union_hits(-89.33, 41.71, "UBC", "building") == ["Local 790"]  # Amboy
+    assert union_hits(-88.98, 41.69, "UBC", "building") == []  # Paw Paw, east of Brooklyn Rd: county row
+
+
+def test_carpenters_ogle_highway_north_is_792():
+    assert union_hits(-89.255, 42.127, "UBC", "highway") == ["Local 792"]  # Byron
+    assert union_hits(-89.332, 42.015, "UBC", "highway") == []  # Oregon: county row (790)
+
+
+def test_carpenters_louisa_north_of_iowa_river_is_local4_building():
+    assert county_at(-91.19, 41.27) == ("IA", "Louisa")
+    assert union_hits(-91.19, 41.27, "UBC", "building") == ["Local 4"]  # Grandview, north of the Iowa River
+    assert county_at(-91.25, 41.10) == ("IA", "Louisa")
+    assert union_hits(-91.25, 41.10, "UBC", "building") == []  # Morning Sun area, south of the river
