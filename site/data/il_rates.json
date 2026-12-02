@@ -1,0 +1,745 @@
+{
+"posted":"2026-11-18",
+"folder":"20261118",
+"index_url":"https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html",
+"regions_changed":[],
+"counties":{
+"Scott":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Scott.pdf",
+"hash":"cba31ede5ae372dc6c6630c790e50b86f7abd39603a053e6416769e80bcfeb0c",
+"regions":{}
+},
+"Wayne":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Wayne.pdf",
+"hash":"4f7f135303ca2fa8b3f4fbe3f8124caa338e6cebeaf31a51d6a639a41fcc17e7",
+"regions":{}
+},
+"Henderson":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Henderson.pdf",
+"hash":"9533a0ebd538adb627d0f31cad49e88df780d3e231d95fa28e719ef3295a591f",
+"regions":{}
+},
+"Jersey":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Jersey.pdf",
+"hash":"c39d61252bcdf98da7389cf2ea3c4fdbed0cf94618118fed747525c3cacf4df3",
+"regions":{}
+},
+"Alexander":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Alexander.pdf",
+"hash":"6d47040c233345f92593149620b5f83f40611c2fbf6d8f38b646be5178c0f216",
+"regions":{}
+},
+"DeKalb":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/DeKalb.pdf",
+"hash":"a7f56afe7dfdeb718a8ec80616df28be5c8c08fa9c2d5e87d470c6cefe1ceba3",
+"regions":{
+"IRON WORKERS (NORTHWEST)":"I-88 at the Kane County Line West to University Road. University Road South to Route 30. Route 30 West to Lee County Line.",
+"FENCE ERECTOR (NORTHWEST)":"Same as IRON WORKER above."
+}
+},
+"Vermilion":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Vermilion.pdf",
+"hash":"43516cb72b60f51396b188d1773e1d9eefaa7dcdafa250feca727635d4c6fe8f",
+"regions":{}
+},
+"Menard":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Menard.pdf",
+"hash":"65d8fa9ce4717af24f79022fc8f952b50ba24e1e3932aa725d85162cf34593f1",
+"regions":{}
+},
+"Randolph":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Randolph.pdf",
+"hash":"4b6d90519da21b6268f0a6dcef23f7048abf7fe33a74a34b612f33d2526bb818",
+"regions":{
+"ELECTRICIANS AND ELECTRONIC SYSTEMS TECHNICIAN (NORTHWEST)":"Township of Red Bud.",
+"PLUMBERS & PIPEFITTERS (NORTH)":"Towns of Red Bud, Prairie, and Ruma.",
+"PLUMBERS & PIPEFITTERS (SOUTHEAST)":"That part of the county East of a line between Ste. Genevieve, Mo. and Rt. 155 then south of a diagonal line to the North-East corner of the county.",
+"PLUMBERS & PIPEFITTERS (WEST)":"Towns of Roots, Kellog, Modoc and Prairie DuRocher."
+}
+},
+"LaSalle":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/LaSalle.pdf",
+"hash":"dbbfd0036a2f67695290f182932b26eb5ee12bfec876c357aaa464ac82395eaf",
+"regions":{
+"ELECTRICIANS (NORTH)":"Townships of Mendota, Meriden, Earl, Adams, Troy Grove, Ophir, Northville, Freedom, Serena, Mission, Dimmick, Waltham, Wallace, Dayton, Rutland, Miller, Manlius, Peru, LaSalle, Utica, Ottawa, South Ottawa, Eden, Vermilion, Deer Park, Farm Ridge.",
+"MILLWRIGHTS (EAST)":"The Eastern 1/3 of the county (approx.)."
+}
+},
+"Macon":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Macon.pdf",
+"hash":"be36141bef0e111375159a6b9ad931ddb65ee702e84250c2a69fe525fae87196",
+"regions":{
+"IRON WORKERS (WEST)":"West of a straight line just east of Route 51 to the southeast corner where Shelby, Macon and Moultrie counties meet.",
+"FENCE ERECTORS (EAST)":"East of a straight line just east of Route 51 to the southeast corner where Shelby, Macon and Moultrie counties meet."
+}
+},
+"Monroe":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Monroe.pdf",
+"hash":"2c705aab0ea5236ae3937ce81de09846c286515751fbc2d30374af4ff05c4b31",
+"regions":{}
+},
+"Kendall":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Kendall.pdf",
+"hash":"99621a27fdd446123e4dc751eecceb0ec684cb052f6bc3132b028d9b21a6b363",
+"regions":{}
+},
+"Cook":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Cook.pdf",
+"hash":"0fdf0ee85af8edae84417102eb824ad3cf14119af430bda885ca4d15e41c9790",
+"regions":{}
+},
+"Lake":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Lake.pdf",
+"hash":"8ce467e85092e2809d83a5d9c24535c4a8b7d675383f5520f7e758dd7d3e227e",
+"regions":{}
+},
+"Marion":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Marion.pdf",
+"hash":"2bf35f8d8b7b2ec196481792126098b82dc80344df075b8ccd8f0ab7d2024cd0",
+"regions":{}
+},
+"Jefferson":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Jefferson.pdf",
+"hash":"c34bce553f92fa11e135c7d087baca57b6ba4bbfab5181a6d826bddfc35c422c",
+"regions":{}
+},
+"Stephenson":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Stephenson.pdf",
+"hash":"d5f7205717b122b535b223f7e2de9fedbc9a016408aa32f2c8925c12162b505a",
+"regions":{}
+},
+"Hancock":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Hancock.pdf",
+"hash":"eae76627708f226a3d058d58bf210fc03e9a53c82aeaaf724b88f1a7621c7bc7",
+"regions":{
+"PLUMBERS & PIPEFITTERS (WEST)":"That part of the county West of Rt. 94 excluding the City of Carthage by one mile."
+}
+},
+"Schuyler":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Schuyler.pdf",
+"hash":"6ae401df48cb888d8f6426711e0f9c33e39c6affe5df5c2748f95ce67af724a9",
+"regions":{
+"PLUMBERS & PIPEFITTERS (EAST)":"Townships of Frederick, Browning and Hickory (Eastern extension)."
+}
+},
+"Mercer":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Mercer.pdf",
+"hash":"cd91796fc7aa7725151a5b161a8cd6c16d16baf48395d5ab0d728eae6aaff5f9",
+"regions":{
+"ELECTRICIAN (SOUTHEAST)":"Townships of Ohio Grove, Suez, and North Henderson."
+}
+},
+"McDonough":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/McDonough.pdf",
+"hash":"24914f82e0b1fbea02aafcdd0187696cb7d7cef082326f80b1e71159325fa4b7",
+"regions":{
+"ELECTRICIANS (NORTH)":"Blandinville, Bushnell, Chalmers, Colchester, Emmet, Hire, Macomb, Mound, New Sales, Prairie City, Scotland, Sciota, Tennessee, and Walnut Grove.",
+"ELECTRICIANS (SOUTH)":"Bethel, Eldorado, Industry and Lamoine."
+}
+},
+"Rock Island":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Rock Island.pdf",
+"hash":"665ef5c6f80e3d54eb9cab06c6728675171e05f4588e55f91d77dee34eefb62b",
+"regions":{
+"MILLWRIGHT (SOUTH)":"South of Interstate 80."
+}
+},
+"Kankakee":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Kankakee.pdf",
+"hash":"7b30bcb7a81dc2ea0a7e1abcfdd03494782b913f956024408b99b4cd8e4ac4a7",
+"regions":{}
+},
+"Woodford":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Woodford.pdf",
+"hash":"24de6ed9d1e96a923b1fdf7aa075c0c841cd1127925ba37ebefc0fee0ade21be",
+"regions":{
+"CEMENT MASONS AND PLASTERERS (NORTHEAST)":"That part of the county including the town of Minonk.",
+"CEMENT MASONS AND PLASTERERS (SOUTHEAST)":"Eastern part North to and including Benson and West to, but not including Roanoke.",
+"CEMENT MASONS AND PLASTERERS (WEST)":"That part of the county West of Rt. 116 and 116A including the towns of Benson, Roanoke and Congerville.",
+"ELECTRICIANS (NORTHEAST)":"Townships of Linn, Clayton, Minonk, Roanoke, Green and Panola.",
+"ELECTRICIANS (SOUTHEAST)":"Townships of Palestine, El Paso and Kansas.",
+"ELECTRICIANS (WEST)":"Townships of Partridge, Cazenovia, Spring Bay, Worth, Metamora, Cruger, Olio, and Montgomery.",
+"PLUMBERS & PIPEFITTERS (SOUTHEAST)":"That part of the county South of Rt. 116 and East of Rte. 116A including Goodfield.",
+"PLUMBERS & PIPEFITTERS (NORTHEAST)":"The part of the county North of Illinois Highway 116 and East of Illinois Highway 251.",
+"TRUCK DRIVERS (EAST)":"That part of the county East of Route 51 and north of Route 24."
+}
+},
+"Lee":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Lee.pdf",
+"hash":"ce7007b8752060105d912eee23fe29176492c6c1ffab28608aee2c7d5f3b5437",
+"regions":{
+"IRONWORKERS (SOUTH)":"That part of the county South of Route 30.",
+"FENCE ERECTORS (NORTH)":"That part of the county North of Route 30.",
+"TRUCK DRIVERS (EAST)":"That part of the county East of U.S. 251 and North of Route 30."
+}
+},
+"Clinton":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Clinton.pdf",
+"hash":"2e49a6e284cc5f094fa95bd40dc49421d6d699a02c4f65b0a07aa3d5da0a40f7",
+"regions":{
+"ELECTRICIANS & ELECTRONIC SYSTEMS TECHNICIAN (WEST)":"Townships of St. Rose, Wheatfield, Sugar Creek, Breese, Wade, Carlyle, Looking Glass, and Germantown.",
+"ELECTRICIANS & ELECTRONIC SYSTEMS TECHNICIAN (EAST)":"Townships not included in WEST.",
+"PLUMBERS & PIPEFITTERS (EAST)":"That part of the county East of a North-South line 2.5 miles East of Rt. 127.",
+"PLUMBERS & PIPEFITTERS (SOUTHWEST)":"That part of the county South of New Route 50 and West of Route 127 inclusive. Laborers and Asbestos Abatement - GEN -",
+"NORTHWEST":"All that part of Clinton County lying westerly and northerly of the following described line: Commencing at the Northwest Corner of Clinton County, said corner is approximately 1 mile west of State Highway 160 and 0.5 miles couth of Rose Road; thence easterly along the North Line of Clinton County 4.8 miles to the intersection of Lee Road and Russland Road and the Point of Beginning of the line to be described; thence southerly and easterly along Russland Road 3.3 miles to Old U.S. Highway 50; thence westerly along Old U.S. Highway 50 a distance of 0.5 miles to Poettker Road; thence southerly along Poettker Road 0.2 miles to the Illinois Central Railroad Line (now part of CSX Railroad); thence easterly along said railroad 0.8 miles to South Clinton Street; thence southerly along Clinton Street 0.8 miles to an intersection with Rocky Ford Road, where Clinton Street becomes Aviston Road; thence continuing southerly and westerly along Aviston Road 2.1 miles to Wesclin Road; thence westerly along Wesclin Road (also known as County Road 1000 North) 5.0 miles to the West Line of Clinton County and there termination, said West Line of Clinton County is also Clinton County Line Road.",
+"SOUTHWEST":"All that part of Clinton County lying southerly and westerly of the following described line: Beginning on the West Line of Clinton County, approximately 6 miles South of the Northwest Corner thereof, said Point of Beginning being the intersection of Clinton County Line Road and Wesclin Road; thence easterly along Wesclin Road (also known as County Road 1000 North) 5.0 miles to Aviston Road; thence southerly along Aviston Road (also known as County Road 8) 1.3 miles to an intersection with Susan Drive, where Aviston Road becomes Commercial Street; thence continuing southerly along Commercial Street 0.7 miles to an intersection with Heimann Road, where Commercial Street becomes Albers Road (still known as County Road 8); thence continuing southerly 2.7 miles to an intersection with Interstate 64; thence continuing south on the same bearing as previous course, 1.8 miles to the South Line of Clinton County and there terminating, said termination point being the Kaskaskia River.",
+"EAST":"All that part of Clinton County lying easterly of the following described line: Commencing at the Northwest Corner of Clinton County, said corner is approximately 1 mile west of State Highway 160 and 0.5 miles south of Rose Road; thence easterly along the North Line of Clinton County 4.8 miles to the intersection of Lee Road and Russland Road and the Point of Beginning of the line to be described: thence southerly and easterly along Russland Road 3.3 miles to Old U.S. Highway 50; thence westerly along Old U.S. Highway 50 a distance of 0.5 miles to Poettker Road; thence southerly along Poettker Road 0.2 miles to the Illinois Central Railroad (now part of CSX Railroad); thence easterly along said railroad 0.8 miles to South Clinton Street; thence southerly along South Clinton Street 0.8 miles to an intersection with Rocky Ford Road, where Clinton Street becomes Aviston Road; thence continuing southerly and westerly along Aviston Road 2.1 miles to an intersection with Wesclin Road; thence continuing southerly along Aviston Road (also known as County Road 8) 1.3 miles to an intersection with Susan Drive, where Aviston Road becomes Commercial Street; thence continuing southerly along Commercial Street 0.7 miles to an intersection with Heimann Road, where Commercial Street becomes Albers Road (still known as County Road 8); thence continuing southerly 2.7 miles to an intersection with Interstate 64; thence continuing south on the same bearing as previous course, 1.8 miles to the South Line of Clinton County and there terminating, said termination point being the Kaskaskia River."
+}
+},
+"Carroll":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Carroll.pdf",
+"hash":"ebd9ea6c8cba67ae71ff2521ea896f5b2058b6d1a158de251c08262596d72d38",
+"regions":{
+"COMMUNICATIONS TECHNICIAN (EAST)":"Townships of Cherry Grove, Rock Creek, Shannon, Wysox, Lima, and Elkhorn Grove.",
+"ELECTRICIANS (EAST)":"Townships of Cherry Grove, Shannon, Rock Creek, Lima, Wysox, and Elkhorn Grove.",
+"IRONWORKERS (EAST)":"That part of the county East of a line between Fair Haven and Derinda Center (JoDaviess County).",
+"FENCE ERECTORS (EAST)":"Same as Iron Workers above.",
+"PLUMBERS & PIPEFITTERS (EAST)":"That part of the county East of Rt. 78 and including Mt. Carroll. ELECTRONIC SYSTEMS TECHNICIAN -(WEST) - Portion west of Cherry Grove, Rock Creek and Wysox Townships."
+}
+},
+"Moultrie":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Moultrie.pdf",
+"hash":"b22161a9652b86965671284f019574b4e28a64ad95e8a65bcd17a9864038ac06",
+"regions":{
+"CARPENTERS (NORTHWEST)":"That part of the county North and West from a line between Pierson Station (Piatt County) and Rt. 133, West on 133 to the Okaw River following the river to the Moweaqua Road (Shelby County) to the West county line (Includes PILEDRIVERS, AND LATHERS).",
+"LABORERS (SOUTH)":"South of Route 121 including all of the City of Sullivan.",
+"TRUCK DRIVERS (SOUTHEAST)":"Southeast of a line from the northeast corner of Moultrie in a southwesterly direction to the point where such line continuing on to Findlay in Shelby County intersects the Moultrie-Shelby Counties line."
+}
+},
+"Winnebago":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Winnebago.pdf",
+"hash":"4f3cbd5c19aec80b3de849333985a174cfcfb81f1f9ab886b0047e761fab64e9",
+"regions":{}
+},
+"Champaign":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Champaign.pdf",
+"hash":"3a8ba2b1d4a88448b016940f8dbbf62c2ce0686c4ccdfce4ad46bc0ea8f3d547",
+"regions":{}
+},
+"Brown":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Brown.pdf",
+"hash":"ac6994f25949b516d72b91f07497083dfc76001b1a45fb0e4b33d21722c76378",
+"regions":{}
+},
+"Clay":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Clay.pdf",
+"hash":"7535e94e36082ebb70cc3ea7271a16dad7b085c73a550b65a0f754e88cf7fa97",
+"regions":{}
+},
+"Whiteside":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Whiteside.pdf",
+"hash":"1efaad789e9d844ca9150145e6224ef07011c4183cdf7fc29cdd3bddcd70e198",
+"regions":{
+"ELECTRICIAN AND COMMUNICATION TECHNICIAN(EAST)":"Townships of Genessee, Jordan, Hopkins, Sterling, Hume, Montmorency, Tampico, and Hahnaman.",
+"ELECTRONIC SYSTEMS TECHNICIAN (WEST)":"Portion west of Genesee, Hume, Mount Pleasant, and Tampico Townships.",
+"IRONWORKERS (WEST)":"South along Yorktown Road to Highway 30. Go East along Highway 30 to Matznik Road. Go South until the Whiteside / Bureau County Line (Osage Road). Go West along the Whiteside / Bureau County Line to the Henry County Line.",
+"IRON WORKERS (SOUTHEAST)":"Route 30 at Yorktown Road East to the Lee County Line including all of the City of Rock Falls.",
+"FENCE ERECTORS":"Same as Iron Workers above.",
+"OPERATING ENGINEERS (WEST)":"From the fifth sectional line east of Morrison, running directly north and south.",
+"ROOFERS (EAST)":"The cities of Sterling and Rock Falls only."
+}
+},
+"Cass":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Cass.pdf",
+"hash":"2dfa7f1976ae87bd458c354b578810428ce66b421c12743df71e22a1604d7f5d",
+"regions":{}
+},
+"Jo Daviess":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Jo Daviess.pdf",
+"hash":"8884e87bc1e79ad6ed92346e4060dc6a3c8c6ac180b262a64d1db0a8c85e6f9e",
+"regions":{
+"ELECTRICIANS (EAST)":"Townships of Warren, Rush, Nora, Stockton, Wards Grove, Pleasant Valley and Berrenman.",
+"IRONWORKERS (EAST)":"That part of the county East of a North-South line from the North county line through Elizabeth, and East of a diagonal line from Elizabeth through Derinda Center to the South county line.",
+"FENCE ERECTORS (EAST)":"Same as Iron Workers above.",
+"TRUCK DRIVERS (WEST)":"That part of the county West of Rt. 78 including Stockton."
+}
+},
+"Gallatin":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Gallatin.pdf",
+"hash":"80ef65719cf65945460921923bf90e7db71108345437855081653825900c4592",
+"regions":{}
+},
+"Logan":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Logan.pdf",
+"hash":"7452d85dfbe47e6b6267a0212e418baf752f54cda5ce4019342602a29d3f1dbb",
+"regions":{}
+},
+"Tazewell":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Tazewell.pdf",
+"hash":"61d6c7123d8346c9e23619095c80bb67d7301e686d8769544c4ef09dffea1293",
+"regions":{
+"ASBESTOS":"See Laborers",
+"CARPENTERS (NORTH)":"That part of the county North including the towns of Marquette Hts., Morton, Creve Coeur and Deer Creek.",
+"LABORERS (NORTHWEST)":"The area bounded by the old city limits of East Peoria.",
+"MILLWRIGHTS":"See Carpenters PILEDRIVERS - See Carpenters"
+}
+},
+"Ford":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Ford.pdf",
+"hash":"dd4d8479778e28f0fb605cdc084ee6f9b9d4d4cf1741706da9d2670975e8858d",
+"regions":{
+"BRICKMASON, MARBLE, TERRAZZO, AND TILE MASON (SOUTH)":"That part of the county South of Roberts.",
+"CARPENTERS & PILEDRIVERS (SOUTH)":"That part of the county South of an East-West line between the Southwest corner of Iroquois County to Rt. 54 North of Gibson City.",
+"COMMUNICATIONS TECHNICIAN (NORTH)":"Rogers, Mona, Pella, and Brenton Townships.",
+"ELECTRICIAN (SOUTH)":"Sullivant, Peach Orchard, Lyman, Wall, Dix, Drummer, Patton, and Button.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTH)":"All townships EXCEPT Rogers, Mona, Pella, and Brenton Townships.",
+"IRONWORKERS (NORTH)":"That part of the county North of an East-West line including Melvin and Sibley.",
+"TRUCK DRIVERS (NORTH)":"That part of the county in the \"neck\" area North of Roberts."
+}
+},
+"Pike":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Pike.pdf",
+"hash":"1e948b0be4456d50948a07a7c0563f9a30043e1d0a96a5f8d41c418894edca25",
+"regions":{
+"GLAZIERS (SOUTHWEST)":"That part of the county Southwest of a diagonal line from Hannibal, MO. through Independence to the county line."
+}
+},
+"DuPage":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/DuPage.pdf",
+"hash":"0405d6933efaca8d24d9fe547ef6d372348a0c612cc68aab788a43c59b70cde3",
+"regions":{
+"IRON WORKERS AND FENCE ERECTOR (WEST)":"West of Route 53."
+}
+},
+"Williamson":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Williamson.pdf",
+"hash":"b7217d061b2fc858956a29dd791c718d87cdb1e9b0b5f65b76f50eea4fe0698a",
+"regions":{}
+},
+"Christian":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Christian.pdf",
+"hash":"3a8e0aad7bb81a4d89ad77fe7232ba8be4179dec17f22c21cceedf9136c6e376",
+"regions":{
+"PLUMBERS & PIPEFITTERS (WEST)":"That area lying west of a north/south line running from the western edge of Macon County to the town of Ohlman (Montgomery County)."
+}
+},
+"White":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/White.pdf",
+"hash":"df2348f52678ab7a78ff64e4a13ed56bfac98026b21f9dbda71b6ec266b2690f",
+"regions":{}
+},
+"Pulaski":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Pulaski.pdf",
+"hash":"b09dfe26aa7d20fdb5c44cceebeb8ff6e6deca308d6f46ae74ac5d2366f59939",
+"regions":{}
+},
+"Bureau":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Bureau.pdf",
+"hash":"096d10c8d1e512effef0111a5de59dc9db8d59e113a7ab06d0943fb1e9edcc8d",
+"regions":{
+"OPERATING ENGINEERS (EAST)":"That part of the county East of Route 26."
+}
+},
+"Hardin":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Hardin.pdf",
+"hash":"caf0511a4ec79aa5bc982d7c52447da28bd5edf3f98870225651c0377e87b655",
+"regions":{}
+},
+"Massac":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Massac.pdf",
+"hash":"e8797474cc50b0372d39a83269ab71beca844f0b1dd917876ce2ad8c75175921",
+"regions":{}
+},
+"Madison":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Madison.pdf",
+"hash":"ea9441e668718a3171dd2152d4c5d5cc21e19b6dfc50ec0aea71506c9b912259",
+"regions":{
+"ELECTRICIANS AND ELECTRIC SYSTEMS TECHNICIAN (NORTHWEST)":"Townships of Godfrey, Foster and Wood River, and the western one mile of Moro, Ft. Russell and Edwardsville, south to the north side of Hwy. 66 and west to the Mississippi River. This includes SIU-Edwardsville Dental Facility and Alton Mental Health Hospital.",
+"ELECTRICIANS AND ELECTRIC SYSTEMS TECHNICIAN (SOUTHEAST)":"Remainder of county not covered by ELECTRICIANS AND ELECTRIC SYSTEMS TECHNICIAN (NW) including SIU-Edwardsville Main Campus.",
+"LABORERS and ASBESTOS ABATEMENT":"GEN",
+"NORTHWEST":"All that part of Madison County lying westerly of the following described Line 1: Line 1: Commencing at the Northwest Corner of Madison County, said corner is approximately 0.1 miles west of Airport Road and 0.8 miles north of Jones Road; thence easterly along the North Line of Madison County 15.2 miles to the intersection of the North Line of Madison County and an abandoned railroad grade and the Point of Beginning of the line to be described, said Point of Beginning is approximately 0.2 miles west of Zimmerman Road; thence southwesterly 2.0 miles to a point on Seiler Road, said point located 0.2 miles East along Seiler Road from the intersection of Seiler Road and Bertels Road: thence southwesterly 2.1 miles to the intersection of E Golike Lane and Bethalto Road; thence southwesterly 1.2 miles to the intersection of Cody Lane and Kaleb Court; thence southwesterly 3.2 miles to the intersection of College Avenue (also known as Illinois State Highway 111/140) and Powder Mill Road; thence southwesterly 2.2 miles to the intersection of East Broadway and Illinois State Highway 3: thence southwesterly along the west bank of the Wood River 1.8 miles to the South Line of Madison County and there terminating, said South Line of the County being the Mississippi River.",
+"NORTH":"All that part of Madison County lying easterly of Line 1 described above and westerly of Line 2 as described below: Line 2: Commencing at the Northwest Corner of Madison County, said corner is approximately 0.1 miles west of Airport Road and 0.8 miles north of Jones Road; thence easterly along the North Line of Madison County 16.6 miles to a point on the North Line of Madison County and the Point of Beginning of the line to be described, said Point of Beginning is approximately 0.3 miles west of Illinois State Highway 159; thence southeasterly 2.7 miles to the intersection of Renken Road and St. James Drive; thence southwesterly 2.5 miles to the intersection of Midway Drive and Lake Street; thence southwesterly 5.3 miles to the intersection of Bangert Drive and Rock Hill Road; thence southwesterly 4.4 miles to the intersection of Illinois State Highway 255 and the South bank of the Cahokia Diversion (drainage) Channel; thence westerly along the South bank of the Cahokia Diversion (drainage) Channel 4.0 miles to the West Line of Madison County and there terminating, said West Line of the County being the Mississippi River.",
+"NORTHEAST":"All of Madison County except those parts lying westerly of Line 2 described above and southerly of Line 3 as described below: Line 3: Commencing at the Southeast Corner of Madison County, said corner is approximately the intersection of Lee Road and Schumacher Road; thence westerly along the South Line of Madison County which is also Lee Road 2.8 miles to a tee intersection of Lee Road and St. Clair County Road 330 E; thence continuing west along the South Line of Madison County 3.3 miles to the Point of Beginning of the line to be described, said Point of Beginning lies 0.5 miles south of Rose Road and 1.0 miles West of Illinois State Highway 160; thence northwesterly 6.1 miles to a point on Hickory Flat Road (also known as County Road 600 N), said point located 0.2 miles west along Hickory Flat Road from the intersection of Hickory Flat Road and Deer Creek Trail; thence westerly along Hickory Flat Road 2.5 miles to an intersection with Marine Road; thence continuing westerly 1.7 miles to the intersection of 4 Corners Lane and Triad Road; thence northwesterly 4.5 miles to the intersection of Goshen Road and Illinois State Highway 143; thence southwesterly 3.2 miles to the intersection of Mont Road and Ridge View Road, hereinafter referred to as POINT A; thence westerly 4.7 miles to the intersection of Supporting Services Drive and University Drive; thence westerly 2.0 miles to the intersection of Sand Road and Wanda Road; thence westerly along Wanda Road 0.4 miles to a corner of Wanda Road; thence southeryly 4.2 miles to the intersection of Illinois State Highway 162 and Old Edwardsville Road; thence southerly 1.3 miles to the intersection of Douglas Lane and Kelly Drive; thence southwesterly 0.8 miles to the intersection of Horseshoe Lake Road and Hanfelder Road; thence southwesterly 3.1 miles to a point on the South Line of Madison County and there terminating, said point of termination located 0.5 miles West along Collinsville Road from the intersection of Collinsville Road and Sand Prairie Road.",
+"SOUTHEAST":"All that part of Madison County lying southerly of Line 3 above and easterly of Line 4 as described below: Line 4: Beginning at the aforementioned POINT A: thence southwesterly 1.4 miles to the intersection of Old Troy Road and Glen Crossing Road; thence south along Old Troy Road 0.8 miles to an intersection with Illinois State Highway 162; thence continuing south 1.6 miles to Troy Road; thence westerly along Troy Road 0.1 mile to the intersection of Troy Road and North Wilson Heights Road; thence southeasterly 3.6 miles to the intersection of Lebanon Road and South Liberty Road; thence southwesterly 1.2 miles to the intersection of the South Line of Madison County and Heck Road and there terminating, said point of termination located approximately 0.1 mile north of the intersection of Witte Road and Heck Road.",
+"SOUTH":"All that part of Madison County lying southery of Line 3 above and westerly of Line 4 as described above.",
+"PLUMBERS AND PIPEFITTERS (SOUTH)":"That part of the county South of a line between Mitchell and Highland including the town of Glen Carbon."
+}
+},
+"Piatt":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Piatt.pdf",
+"hash":"cea026d7c6c6b4a8fda9f4aec0b7ffb62119409040e57a70fe3f08e66bc41b56",
+"regions":{
+"ASBESTOS":"SEE LABORERS",
+"CARPENTERS (SOUTHWEST)":"Commencing at the southeastern corner where Piatt County line meets the Douglas and Moultrie county lines, proceeding north on Piatt County line to County Road 1475 East, then proceeding north to County Road 500 North, then north to County Road 525 North and then west to County Road 1425 East and then north and west to County Road 1400 East and proceeding north to County Road 1000 North, then proceeding west to County Road 500 East, then north to County Road 1300 North, then west to County Road 300 East, then proceeding north to Old Highway 48 and then west to Old Route 48 to the Piatt County Line. ELECTRICIANS (NORTHEAST) - Townships of Blue Ridge, Sangamon and Monticello (Northeast quadrant).",
+"PLUMBERS & PIPEFITTERS (EAST)":"That part of the county East of an extension of Rt. 105 from the Northern to the Southern boundary of the county.",
+"TRUCK DRIVERS (NORTHEAST)":"East of a line starting at the intersection of the DeWitt-Piatt Counties line and Route 10 in a southerasterly direction to the southeast corner of Piatt County."
+}
+},
+"Hamilton":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Hamilton.pdf",
+"hash":"1cfe4c39f933787452fa3fc47e143e0be2126be9cd772cd2cfb213d1acc4b719",
+"regions":{}
+},
+"Marshall":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Marshall.pdf",
+"hash":"3cdc5be3880aea2a6e3337bf0b3590dc2e028595bca2e5d3049106f7b2241dda",
+"regions":{
+"CEMENT MASON (EAST)":"The part east of a line which runs south from the point where Marshall, Putnam and LaSalle Counties meet to Route 166 just south and west of Benson, Illinois (in Woodford County).",
+"ELECTRICIANS (EAST)":"Townships of Roberts, Evans, Bill Plain, and Bennington.",
+"IRONWORKERS (SOUTHWEST)":"That part of the county Southwest of a diagonal line through Toluca, Varba and Bradford (Stark County).",
+"PLUMBERS & PIPEFITTERS (NORTH)":"That part of the county North of Route 17."
+}
+},
+"Montgomery":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Montgomery.pdf",
+"hash":"e3d777f3941d7245652666df22869dc240c3cd7fa54611e0f2f41a3d0d60a492",
+"regions":{
+"CARPENTERS AND PILEDRIVERS (NORTH)":"The area north of Route 108, running east to Route 55, then north to Routes 48/127, east following Route 48 from Raymond to Harvel.",
+"ELECTRICIANS (EAST)":"Townships of Audubon, East Fork, Fillmore, Irving, Nikomis, Roundtree, South Fillmore and Witt.",
+"ELECTRICIANS (NW)":"Townships of Bois D'Arc, Pitman, and Harvel (Northern projection).",
+"ELECTRICIANS (SW)":"Townships of Zanesville, Raymond, North and South Litchfield, Butler Grove, Hillsboro, Walshville and Grishman.",
+"ELECTRONIC SYSTEMS TECHNICIAN (EAST)":"The entirety of Montgomery County except for the portions defined as the Southwest and Northwest regions.",
+"ELECTRONIC SYSTEMS TECHNICIAN (NORTHWEST)":"Townships of Bois D'Arc, Pitman, and Harvel.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTHWEST)":"Townships of Zanesville, Raymond, North and South Litchfield, Butler Grove, Hillsboro, Walshville and Grisham.",
+"ELECTRIC POWER LINEMAN, GROUNDMAN, EQUIPMENT OPERATOR, TRUCK DRIVER (NE)":"Entire county except Butler Grove, Grisham, Hillsboro, North and South Litchfield, Raymond, Walshville, and Zanesville Townships.",
+"IRONWORKERS (NORTH)":"That part of the county north of a diagonal line through Taylor Springs and Chapman.",
+"PLUMBERS & PIPEFITTERS (SW)":"That part of the county South and West of Route 127.",
+"ELECTRONIC SYSTEMS TECHNICIAN (WEST)":"Townships of Zanesville, Raymond, North Litchfield, Butler Grove, South Litchfield, Hillsboro, Walshville and Grisham."
+}
+},
+"Sangamon":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Sangamon.pdf",
+"hash":"6cd238569545788af09d681f11b7dcc32c7490ca77ea71deae2c163510e9cb0e",
+"regions":{}
+},
+"Greene":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Greene.pdf",
+"hash":"3a2c8292c2915f3c1ffcb616d8b22390441588331dd6af52fa50d3b2e41ed32c",
+"regions":{}
+},
+"Clark":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Clark.pdf",
+"hash":"4a1f864ff07beb3627707b618df5b7d81ca2004dce70e5d02a31075a6cdaac89",
+"regions":{}
+},
+"Edwards":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Edwards.pdf",
+"hash":"65bedaf63b73e335c66529fc24f417ad231b4c2b65948a2ac089d68d3427e030",
+"regions":{}
+},
+"St. Clair":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/St. Clair.pdf",
+"hash":"9c30dda7161bdba9790a75105edf297ca15b1bd9c573e2b37e01644d6d0b192b",
+"regions":{
+"LABORERS and ASBESTOS ABATEMENT":"GEN (NORTHWEST) - All that part of St. Clair County lying northerly and westerly of the following described Line 1 and westerly of the following described Line 4: Line 1: Beginning at the intersection of the East Line of St. Clair County and the Kaskaskia River, said Point of Beginning is approximately 1.9 miles due South from the intersection of Zinck Road and Clinton County Line Road; thence westerly 4.8 miles to the intersection of Seibert Road and Illinois State Highway 4; thence westerly along Seibert Road 1.1 miles to Brickyard Road; thence northwesterly and northerly along Brickyard Road 2.1 miles to Jefferson Road; thence westerly and northwesterly along Jefferson Road (also known as Illinois State Highway 20) a distance of 3.4 miles to Reinneck Road; thence northerly and westerly along Reinneck Road 1.8 miles to Rentchler Road; thence westerly and southwesterly along Rentchler Road 0.8 miles to Plum Hill School Road; thence westerly and northerly along Plum Hill School Road 2.8 miles to Illinois State Highway 158; thence easterly along Highway 158 a distance of 0.7 miles to Radio Range Road; thence northerly along Radio Range Road 1.0 miles to Illinois State Highway 161; thence westerly along said Highway 161 a distance of 0.5 miles to Shiloh Station Road; thence northerly along Shiloh Station Road 1.0 miles to Shiloh Station West Road, a point hereinafter referred to as POINT A; thence westerly along Shiloh Station West Road 0.9 miles to Willman Lane; thence northwesterly 1.1 miles to the intersection of Lebanon Avenue and North Green Mount Road; thence northerly along North Green Mount Road 0.5 miles to its intersection with Piper Hills Drive; thence northwesterly 1.5 miles to the intersection of Hartman Lane and Thouvenot Lane; thence westerly along Thouvenot Lane 0.6 miles to a point on Thouvenot Lane 0.05 miles East of Bristol Hill Drive; thence northerly parallel to said Bristol Hill Drive 0.5 miles; thence westerly, parallel to the nearby Arley Hill Drive 0.4 miles to Old Collinsville Road; thence northerly along Old Collinsville Road 0.5 miles to Ashland Avenue; thence westerly along Ashland Avenue 0.7 miles to Judy Lane; thence northerly along Judy Lane 0.5 miles to Lincoln Highway; thence westerly along Lincoln Highway 0.3 miles to North Illinois Street, a point hereinafter referred to as POINT B, thence southerly along North Illinois Street (also known as Illinois State Highway 159) a distance of 0.5 miles to Longacre Drive; thence westerly along Longacre Drive 1.0 miles to its intersection with Union Hill Road; thence southwesterly 2.0 miles to the intersection of Lebanon Road and Illinois State Highway 161; thence westerly along Lebanon Road 1.1 miles to West Main Street; thence westerly along West Main Street 0.2 miles to Illinois State Highway 157; thence southwesterly along said Highway 157 a distance 0.1 miles to Red Bud Lane; thence southeasterly 0.4 miles to the intersection of Baltimore Street and Wondell Woods Drive; thence westerly and southwesterly along Baltimore Street 0.2 miles to an intersection with South 98th Street and Superior Drive; thence easterly along South 95th Street 0.1 miles to Signal Park Lane; thence southerly along Signal Park Lane and its continued trail 0.5 miles to Foley Drive; thence northwesterly along Foley Drive 0.5 miles to a point on Foley Drive distant 0.1 miles westerly of Powder Creek Drive; thence due West 1.3 miles to North 88th Street (also known as Illinois State Highway 157) to a point on North 88th Street distant 0.1 miles northerly of Pocket Road; thence southwesterly along 88th Street 1.2 miles to its intersection with Old St. Louis Road; thence southwesterly 0.6 miles to the intersection of Millstadt Road and Booker T. Washington Road, said intersection is also of Millstadt Road and Cemetery Road; thence southwesterly along Cemetery Road 0.8 miles to its end; thence southwesterly 1.3 miles to the intersection of Mullins Road and Canyon Acres; thence southwesterly 1.2 miles to the intersection of Imbs Station Road and Wagner Road; thence South along Wagner Road 1.0 miles to its intersection with Hertel Road; thence southerly 2.9 miles to the intersection of Stemler Road and Triple Lakes Road; thence southerly along Triple Lakes Road 1.0 miles to its intersection with Old Farm Road; thence southerly to the South Line of St. Clair County and there terminating, said termination point being the intersection of Gilmore Lake Road and EE Road. Line 4: Beginning at the aforementioned POINT B; thence northerly along Illinois Street 1.3 miles to Milburn School Road; thence continuing northerly along Illinois Street (also known as Illinois State Highway 159) a distance of 3.4 miles to its intersection with the North Line of St. Clair County and there terminating, said termination point is approximately 0.1 miles northerly of Cherokee Street on said Highway 159. (NORTH) - All that part of St. Clair County lying northwesterly of the following described Line 3, and easterly of the above described Line 4: Line 3: Commencing at the aforementioned POINT B; thence northerly along Illinois Street 1.3 miles to Milburn School Road and the Point of Beginning of the Line to be described; thence easterly along Milburn School Road 1.1 miles to Old Collinsville Road; thence northerly along Old Collinsville Road 0.3 miles to Far Oaks Drive; thence northeasterly 3.0 miles to the intersection of Witte Road and Kings Ridge Boulevard; thence thortheasterly 0.6 miles to a point on the North Line of St. Clair County and there terminating, said point of termination located approximately 0.1 mile north of the intersection of Witte Road and Heck Road. (NORTHEAST) - All that part of St. Clair County lying northerly and easterly of Line 1 described above, easterly of Line 3 described above, and northerly of Line 2 described below: Line 2: Beginning at the aforementioned POINT A; thence easterly along Shiloh Station East Road 0.8 miles to Illinois State Highway 158; thence northerly along said Highway 158 a distance of 1.0 miles to Seibert Road; thence easterly along Seibert Road 0.5 miles to Old Illinois 158; thence northerly along said Old Illinois 158 a distance of 0.9 miles to Wherry Road; thence easterly along Wherry Road 1.3 miles to its intersection with Rieder Road; thence continuing east on the same bearing 1.0 miles to Silver Creek; thence northerly along Silver Creek 1.2 miles to its intersection with the extension westerly of Pister Road; thence east 1.3 miles to a point on Illinois State Route 4 distant 0.1 miles south of Oak Grove School Road; thence southerly along said State Route 4 a distance of 1.0 miles to Faust Road; thence easterly along Faust Road 3.0 miles to Summerfield South Road (also known as Illinois State Highway 50); thence north along Summerfield South Road 0.5 miles to Luettinger Road; thence easterly along Luettinger Road 2.6 miles to the East Line of St. Clair County and there terminating, said termination point being the intersection of Luettinger Road and Clinton County Road. (EAST) - All that part of St. Clair County lying northerly and easterly of the above described Line 1 and Southerly of the above described Line 2. (SOUTH) - All that part of St. Clair County lying southerly of the above described Line 1.",
+"PLUMBERS & PIPEFITTERS (SOUTHEAST)":"That part of the county bordered by Rt. 50 on the North and West including Belleville.",
+"PLUMBERS (NORTHWEST)":"Towns of Aloraton, Brooklyn, Cahokia, Caseyville, Centreville, Dupo, East Carondelet, E. St. Louis, Fairview Heights, French Village, National City, O'Fallon, Sauget, and Washington Park."
+}
+},
+"Edgar":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Edgar.pdf",
+"hash":"8f6ed81daa10a84f9e21bbba72f0598232addea9942a09bbefaf32882419b660",
+"regions":{}
+},
+"Pope":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Pope.pdf",
+"hash":"647b4eca684468ce795b5fe80a13fd1587ed57a7963e17ac98fc8861717f5b9c",
+"regions":{}
+},
+"Will":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Will.pdf",
+"hash":"bb27e620805677fb97d0db326a08f81eca53ff3725a1c99a8b5d8c1f914eeb04",
+"regions":{}
+},
+"Warren":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Warren.pdf",
+"hash":"0bf1446aeeee0d061a5b667e463f9d6965da64ca96b1c59d7cd276f42a774749",
+"regions":{}
+},
+"Lawrence":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Lawrence.pdf",
+"hash":"893c00de15238cb1db8c88f49e6a3f118ecdb329ea57c5265488537fbbe4b6e4",
+"regions":{}
+},
+"Saline":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Saline.pdf",
+"hash":"cc2d79c4bd0bfe439be6b2373499dc87e843ba040a08ad34ab0a7e7a9271395f",
+"regions":{}
+},
+"Washington":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Washington.pdf",
+"hash":"1817296190845126510c46b036cc1695b96e54e27f2ba24da885f9bbb3af1ac2",
+"regions":{
+"ELECTRICIANS (NORTHWEST)":"Township of Venedy.",
+"PLUMBERS & PIPEFITTERS (WEST)":"That part of the county West of a line 2.5 miles East of Rt. 127 including the towns of Posin, Beacoup and New Minden.",
+"PLUMBERS & PIPEFITTERS (EAST)":"That part of the county East of a North-South line 2.5 miles East of Rt. 127."
+}
+},
+"Ogle":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Ogle.pdf",
+"hash":"98cac338f43729b9eac004716e4a795bdf04d29a689557402274665de1c3e344",
+"regions":{
+"CARPENTER, LATHER, MILLWRIGHT, PILEDRIVER AND TILE LAYER (NORTH)":"That part of Ogle County East from the Winnebago County western boundary and North of an imaginary line running east and west located 4 miles north of the City of Oregon.",
+"TRUCK DRIVER (EAST)":"That part of the county East of Rt. 251, including all portions of the city of Rochelle, and South of Rt. 72.",
+"TRUCK DRIVER (SOUTH)":"That part of the county West of Rt. 251 and South of Rt. 72. TRUCK DRIVER (NORTH) - That part of the county North of Route 72."
+}
+},
+"Wabash":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Wabash.pdf",
+"hash":"a397b1a232a297cd5d1c21762b62a5341263306c9f9b9e084cdd6b43e7866ea1",
+"regions":{}
+},
+"Jasper":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Jasper.pdf",
+"hash":"d2d54aa7764a0d117eaa1e06b4aa1335e3759238b46a338638a22c7ed6f89b56",
+"regions":{}
+},
+"Effingham":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Effingham.pdf",
+"hash":"41664caf21ed24483174ecfb4b413d45b4663e4378f27364a4bbd818b24c1bf4",
+"regions":{
+"ELECTRICIANS AND ELECTRONIC SYSTEMS TECHNICIAN (NORTH)":"Townships of Banner, Bishop, Douglas, Liberty, Lucas, Moccasin, St. Francis, Summit and Teutopolis.",
+"ELECTRICIANS AND ELECTRONIC SYSTEMS TECHNICIAN (SOUTH)":"Those townships not included in NORTH."
+}
+},
+"Richland":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Richland.pdf",
+"hash":"a0c735fbfdc18a799f19227ef87cd2d3165347b834e21534df0eced13bd73a0d",
+"regions":{}
+},
+"McLean":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/McLean.pdf",
+"hash":"2d5ec1b115cf7d18bde19b31df4ce7e3fd820e810bb2ada4e634ad70b522fc1e",
+"regions":{
+"ELECTRICIAN (EAST)":"Townships of Cropsey, Anchor, Cheneys Grove, and Ballflower",
+"ELECTRICIAN (WEST)":"The entirety of McLean County except for the portions defined as the East region.",
+"ELECTRONIC SYSTEMS TECHINICIAN (EAST)":"Townships of Cropsey, Anchor, Cheneys Grove, and Ballflower",
+"ELECTRONIC SYSTEMS TECHINICIAN (WEST)":"The entirety of McLean County except for the portions defined as the East region.",
+"FENCE ERECTOR":"See Ironworkers.",
+"IRONWORKERS (EAST)":"That part of the county East of a diagonal line from Heyworth to a point half way between Chenoa and Weston.",
+"TEAMSTERS (NORTH)":"North of a straight line starting on the west side where Route 24 crosses McClean County line in a southeasterly direction to the most south-southwestern corner of Livingston County."
+}
+},
+"Shelby":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Shelby.pdf",
+"hash":"2fe8b3a5dd53fb6a17af4525a75267b96716cdf62572e892adfcec8fabc1367d",
+"regions":{
+"IRON WORKERS WEST":"At the point where the Macon / Shelby County line, Shelby County Road Number E 3000North Rd intersects with N 1600 East Rd.will be the farthest north point. The line will then travel south to E 2600 North Rd. At this point the line turns to the east until it reaches N 1700 East Rd. The line then goes south until 2100 North Rd. It will turn to the east to N 1900 East Rd. At this point it travels south, and turns into N 1880 East Rd and then N 1875 East Rd. Go west on E 1600 north Rd until 1870 East Rd. Going south from this point, the road will turn into N 1860 Rd continue south to 1550 North Rd. Going west this road curves south and becomes N 1850 East Rd. Continue going southeast until the road turns into Broadway St, then travel south to the intersection of W Main St. also known as IL Rt. 16. Going east from this point to N 2220 East Rd. Then the line goes south to E 1100 North Rd. The line travels east to N 2300 East Rd then south to E 900 North Rd. Going east from this point to N. 2325 Rand Rd. Then going south to E 700 North Rd. At that point to east, the road will curve to the south turning into E 675 North Rd. Continue Southeast to N 2375 East Rd until it intersects E 600 North Rd. Traveling East to N 2500 East Rd. At this point travel south to E 300 North Rd. Then travel east to N 2600 East Rd. Travel south from that point to E 000 North Rd, the southern point on the Shelby / Effingham County Line.",
+"TRUCK DRIVERS (EAST)":"East of a line starting where such line from the northeast corner of Moultrie County in a southwesterly direction to Findlay intersects the Moultrie-Shelby Counties line, to Findlay, continuing in a southerly direction to a point approximately 2-1/2 miles south of Middlesworth, continuing to a point on the Shelby-Cumberland Counties line approximately one mile south of the Trowbridge Neoga Road."
+}
+},
+"Jackson":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Jackson.pdf",
+"hash":"098a506e7f085340c8ee02c6f5e7d37035aa451901e91333d5f9e233073c1b02",
+"regions":{}
+},
+"Henry":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Henry.pdf",
+"hash":"0102ddba45da4149d598a990a2dd65ec8e92083b5b7cd5f62857ab986d1c40db",
+"regions":{
+"COMMUNICATIONS TECHNICIAN (SE)":"Townships of Annawan, Cambridge, Burns, Kewanee, Weller, Galva, and Wethersfield.",
+"ELECTRICIANS AND ELECTRONIC SYSTEMS TECHNICIAN (NW)":"That portion North and West of Annawan, Burns, Cambridge, and Weller Townships.",
+"MILLWRIGHT (NORTH)":"North of interstate 80.",
+"OPERATING ENGINEERS (EAST)":"The eastern half of the county divided by highway 82 excluding Geneseo."
+}
+},
+"Kane":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Kane.pdf",
+"hash":"1408cd6e66ab1a1c4ac59e8580253d09a93cb91df50a4a2360b320e8804e79d9",
+"regions":{
+"ELECTRICIANS AND COMMUNICATIONS TECHNICIAN (NORTH)":"Townships of Burlington, Campton, Dundee, Elgin, Hampshire, Plato, Rutland, St. Charles (except the West half of Sec. 26, all of Secs. 27, 33, and 34, South half of Sec. 28, West half of Sec. 35), Virgil and Valley View CCC and Elgin Mental Health Center."
+}
+},
+"Morgan":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Morgan.pdf",
+"hash":"5534d2149517b15c70bf801ace843ed21dbf0db207050d99ba691a064df8f47a",
+"regions":{}
+},
+"Johnson":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Johnson.pdf",
+"hash":"d84fd845bf04ec5f48e61654f8ea1081300c6ddfece30602f1cb3a15f94c969c",
+"regions":{}
+},
+"Franklin":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Franklin.pdf",
+"hash":"5e48bcc65588bedb98abdda6056e958abe774aaaabbd642d00d9011154d629ea",
+"regions":{}
+},
+"Douglas":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Douglas.pdf",
+"hash":"a779237c4511f172d27f99a24b5be8f862b698d08da0b36a2ca4819757cacde1",
+"regions":{
+"CARPENTERS (SOUTH)":"That part of the county South of Rt. 36 (Includes LATHERS & PILEDRIVERS).",
+"ELECTRICIAN (NORTH)":"Townships of Newman, Murdock, Camargo, and East of the central tracks including all of the Town of Tuscola."
+}
+},
+"Calhoun":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Calhoun.pdf",
+"hash":"b584a7c92399db32838fd0d3495d2fd6dcf7f0c132046100e5bb4d55228a7fd1",
+"regions":{}
+},
+"Livingston":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Livingston.pdf",
+"hash":"163efbf00eb0f09168ad01a172e71871778bb72c9958456469bc72a01e463a70",
+"regions":{
+"CEMENT MASONS & PLASTERER":"N That part of the county north of Illinois Route 116 and including all of the City of Pontiac.",
+"IRONWORKERS":"E East of I-55 from the northern boundary through Cayuga then East of a North-South line to a point East of Weston.",
+"PLUMBERS & PIPEFITTERS":"S That part of the county South of Rt. 116 including the City of Pontiac.",
+"TRUCK DRIVERS":"NW Townships of Reading, New Town, Sunbury, Nevada, Long Point and Amity."
+}
+},
+"Macoupin":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Macoupin.pdf",
+"hash":"cf75a16aca8acef859bcbee97348f4f08865519fa29fbf958fa99f92ce5f558d",
+"regions":{
+"BRICKLAYERS (SOUTH)":"Approximately the Southern 1/3 of the county including Hornsby (approx.).",
+"CARPENTERS & PILEDRIVERS (NORTH)":"North of Route 108.",
+"ELECTRICIAN (NORTH)":"Townships of Scottsville, North Palmyra, North Otter, Virden, Girard, Barr, South Palmyra, South Otter and Nilwood.",
+"ELECTRICIAN (SOUTHWEST)":"Township of Brighton.",
+"ELECTRICIAN (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRONIC SYSTEMS TECHNICIAN (NORTH)":"Townships of Scottsville, North Palmyra, North Otter, Virden, Girard, Barr, South Palmyra, South Otter and Nilwood.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTHWEST)":"Township of Brighton.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRIC POWER LINEMAN (NORTH)":"The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships.",
+"ELECTRIC POWER LINEMAN (SOUTHWEST)":"Township of Brighton.",
+"ELECTRIC POWER LINEMAN (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRIC POWER EQUIPMENT OPERATOR (NORTH)":"The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships.",
+"ELECTRIC POWER EQUIPMENT OPERATOR (SOUTHWEST)":"Township of Brighton.",
+"ELECTRIC POWER EQUIPMENT OPERATOR (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRIC POWER GROUNDMAN (NORTH)":"The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships.",
+"ELECTRIC POWER GROUNDMAN (SOUTHWEST)":"Township of Brighton.",
+"ELECTRIC POWER GROUNDMAN (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRIC POWER TRUCK DRIVER (NORTH)":"The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships.",
+"ELECTRIC POWER TRUCK DRIVER (SOUTHWEST)":"Township of Brighton.",
+"ELECTRIC POWER TRUCK DRIVER (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"GLAZIER (SOUTH)":"South of Highway 108.",
+"IRONWORKERS (SOUTH)":"That part of the county South of a diagonal line between Rockbridge (Greene County) and Litchfield (Montgomery County).",
+"PLUMBERS AND PIPEFITTERS (NORTH)":"That part of the county North of Route 108."
+}
+},
+"Perry":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Perry.pdf",
+"hash":"5d39cfe7289ddef9cd0e8aa1d8b9e01b717a0792453d5fd5944ccc86d1411fb1",
+"regions":{}
+},
+"Boone":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Boone.pdf",
+"hash":"81dc710b6275833d9312eeb63d2ee86c43c9ca13686465b58036ad9a5ea37cb5",
+"regions":{}
+},
+"De Witt":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Dewitt.pdf",
+"hash":"ce4091831202606a3d4fb6ac97e2b3f91fa4237599ddd78cdd19bb1cb39928a9",
+"regions":{
+"IRONWORKERS (EAST)":"That part of the county East including Clinton.",
+"CEMENT MASON & PLASTERERS (SOUTH)":"That part of the county South including Clinton.",
+"TRUCK DRIVERS (NORTH)":"That part of the county north of Route 10."
+}
+},
+"Cumberland":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Cumberland.pdf",
+"hash":"c0db8017b33708aaf8aa8bcf7888f9b5c04753171a20a59ad735b5a63b11125c",
+"regions":{}
+},
+"Mason":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Mason.pdf",
+"hash":"ae4301403e0615f20a21502bd92162e5152a2574cb0b9900a16654e335a4b1df",
+"regions":{
+"ELECTRICIAN (SOUTH)":"Townships of Lynchburg, Bath, Kilbourne, Crane Creek, Salt Creek and Mason.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTH)":"Townships of Lynchburg, Bath, Kilbourne, Crane Creek, Salt Creek and Mason.",
+"ELECTRONIC SYSTEMS TECHNICIAN (NORTH)":"The entirety of Mason County except for the portions defined as the South region.",
+"IRONWORKERS (NORTH)":"That part of the county North including the towns of Easton and Teheran.",
+"PLUMBERS & PIPEFITTERS (SOUTH)":"That part of the county South of Rt. 136 including the City of Havana."
+}
+},
+"Fayette":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Fayette.pdf",
+"hash":"9431f1829ec5aa339b8c2acc1591dbb4a51a2ea13da496219ef386d9ba13878d",
+"regions":{
+"ELECTRICIANS (NORTH)":"Townships of Bowling Green, Carson, Hurrican, Loudon, Ramsey, and South Hurricane.",
+"GLAZIERS (SOUTHWEST)":"That part of the county South and West of diagonal line running between the Bond, Montgomery, Fayette junction and North of Farina."
+}
+},
+"Bond":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Bond.pdf",
+"hash":"4d1a89c533bc06bcbb3104fe8a3d719e5eb7f2df2e361816160428eb3dd9313e",
+"regions":{
+"ELECTRICIANS AND ELECTRONIC SYSTEMS TECHNICIAN (EAST)":"Townships of Mulberry Grove, Pleasant Mount & Tamalco.",
+"ELECTRICIANS AND ELECTRONIC SYSTEMS TECHNICIAN (WEST)":"Townships of Shoal Creek, LaGrange, Old Ripley, Central, Burgess & Mills",
+"LABORERS and ASBESTOS":"GEN - North and South of the following: Commencing at the Northwest Corner of Bond County, said corner being near the intersection of Double Arches Road and Bentlage Road; thence southerly along the West Line of Bond County which is also along Bentlage Road, 2.5 miles to an intersection with Mill Avenue: thence continuing southerly along said West Line of the County 0.9 miles to an intersection with Silver Creek Avenue and the Point of Beginning of the Line to be described: thence easterly and northerly along Silver Creek Avenue 1.0 miles to Ripson Bridge Avenue: thence easterly along Ripson Bridge Avenue 0.3 miles to Elevator Road; thence northerly along Elevator Road 0.1 miles to an intersection with Ripson Bridge Avenue: thence easterly along Ripson Bridge Avenue 2.8 miles to an intersection with Old Ripley Avenue: thence continuing easterly on Ripson Bridge Avenue 2.1 miles to Prairie Road; thernce southerly and easterly along Prairie Road 0.8 miles to Baumberger Avenue; thence easterly along Baumberger Avenue 3.5 miles to State Highway 127; thence northerly along State Highway 127 a distance of 1.8 miles to Sorento Avenue; thence easterly along Sorento Avenue 4.8 miles to Red Ball Trail; thence southerly along Red Ball Trail 0.5 miles to Hastings Cemetery Avenue; thence easterly along Hastings Cemetery Avenue 2.7 miles to an intersection with Woborn Road; thence continuing easterly along Hastings Cemetery Avenue 3.4 miles to an intersection with Mulberry Grove Road; thence continuing easterly on the same bearing as the previous course, 0.8 miles to the East Line of Bond County and there terminating, said termination point on the East Line of Bond County is approximately 0.1 miles north of the intersection of N 00 Street and E 1600 Avenue."
+}
+},
+"Grundy":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Grundy.pdf",
+"hash":"bfdefdc1303a0822fe078eb62cd4d01612292f05d4b2fd06f4d86edba2f9e923",
+"regions":{
+"PLUMBERS & PIPEFITTERS (WEST)":"That part of the county West of Rt. 47 excluding the City of Morris."
+}
+},
+"Knox":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Knox.pdf",
+"hash":"68a20cd0637f5b7994a265321ec75dacc0e26a257348715f354cd316b4934100",
+"regions":{
+"IRONWORKERS (SOUTHWEST)":"That part of the county West of Rt. 41.",
+"IRONWORKERS (SOUTHEAST)":"That part of the county South and East of a line from Tolona (Stark County) North of Victoria to (but excluding) Galesburg looping East and South of the city to Rt. 41 South to the county line."
+}
+},
+"Iroquois":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Iroquois.pdf",
+"hash":"c84c0176c14055fda6d5564892f4db3d8341a54bf6423556d5f0ca8eb5a650ae",
+"regions":{
+"ELECTRICIANS (SOUTHWEST)":"Townships of Artesia, Loda and Pigeon Grove.",
+"IRON WORKERS (SOUTH)":"Starting at the southernmost point of the jurisdictional line on the Vermillion Co. \\ Iroquois Co. Line at the Indiana \\ Illinois State line go north on 3200 E. to 100 N. Then the line continues west on 100 N to 2600 E, turning north on 2600 E. to 300 N. Then it will turn South on 2300 E. to 300 N. The line then turns west on 300 N. to 2000 E, at 2000 E it will turn north to 500 N then continuing west on 500 N to 1600 E. The line turns north on 1600 E to 600 N, traveling west on 600 N to 1300 E. It then turns north on 1000 E to 800 N, At 800 N turn west to 600 E. It then moves north on 600 E to 800 N. Traveling west on 800 N to 300 E. At 300 E go north to 1000 N. Then the line travels west on 1000 N to the intersection of the Ford Co. / Iroquois Co. Line.",
+"TRUCK DRIVER (SOUTHEAST)":"Pigeon Grove, Fountain Creek, Lovejoy, Prairie Green, Milford and Stockland Townships."
+}
+},
+"Fulton":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Fulton.pdf",
+"hash":"7b318cf9987e998e5c2afcc31facf4051f06d7f3230e1ff1cb977b7eb31bf83e",
+"regions":{
+"CEMENT MASONS (NORTHWEST)":"That part of the county West of a North-South line West of Farmington and Canton and North of an East-West line North of Cuba."
+}
+},
+"Adams":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Adams.pdf",
+"hash":"848d0846e5cdf1efbcfc5aeba0d041e1fb23abcc9319452756ee212c094951d8",
+"regions":{}
+},
+"Coles":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Coles.pdf",
+"hash":"6be0f27fdaad79ab2b3d68fe1f048fc3ce44b094821fcfedf75017f5d807b0e3",
+"regions":{}
+},
+"Peoria":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Peoria.pdf",
+"hash":"88cb5126657802d6b7d58786bbff91d4979e62b506df886c3cf266d0d8028f6e",
+"regions":{}
+},
+"Crawford":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Crawford.pdf",
+"hash":"788fd5bd175135cb45b1b9bf77d0b4fda216dedf38101a94330e34916ef00051",
+"regions":{}
+},
+"Putnam":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Putnam.pdf",
+"hash":"979b64da4cfb4158881d093d6ba084383d1e35171b425c0b721fc883d4d3bf23",
+"regions":{
+"OPERATING ENGINEERS (EAST)":"That part of the county east of the Illinois River."
+}
+},
+"McHenry":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/McHenry.pdf",
+"hash":"309b68d6109a67fc390b37399a58504abe5149b6dbc3d7a88bb12617d5371cc0",
+"regions":{
+"IRON WORKERS (EAST)":"Starting at the Wisconsin Line at Route 47 South to Route 14. Then Route 14 Southeast to Virginia Road. Then Virginia Road Southeast to Route 31, Route 31 South to Kane County Line.",
+"FENCE ERECTOR (EAST)":"Same as IRON WORKER ABOVE.",
+"ORNAMENTAL IRON WORKER (EAST)":"Same as IRON WORKER ABOVE.",
+"STEEL ERECTOR (EAST)":"Same as IRON WORKER ABOVE."
+}
+},
+"Union":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Union.pdf",
+"hash":"01a34a9d8b6f51c7147e94a979fe3a8f700769743de34f0a0f7d0f5b6628aa55",
+"regions":{}
+},
+"Stark":{
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Stark.pdf",
+"hash":"0f0c0594765f6dfb542c1925469e535239bf02349bf44a172295090a33e53538",
+"regions":{
+"ELECTRICIANS AND ELECTRONIC SYSTEMS TECHNICIAN (SOUTH)":"West Jersey, Essex and Valley Townships.",
+"IRONWORKERS (SOUTHWEST)":"That part of the county South of a diagonal line through Toulon and Bradford.",
+"LABORERS & ASBESTOS (EAST)":"That part east of a north/south line parallel to the east border of Stark County running through the center of Wyoming on Route 91 and continuing north and south through Stark County."
+}
+}
+}
+}
