@@ -153,3 +153,9 @@ def test_force_reparses_and_identical_output_changes_nothing(data_dir):
     after = {p.name: p.read_bytes() for p in (data_dir / "rates").glob("*.json")}
     assert after == before
     assert json.loads((data_dir / "il_rates.json").read_text()) == idx_before
+
+
+def test_output_files_use_lf_line_endings(data_dir):
+    run(data_dir, Fake())
+    for p in [data_dir / "il_rates.json", data_dir / "rates_status.json", *(data_dir / "rates").glob("*.json")]:
+        assert b"\r\n" not in p.read_bytes(), p.name

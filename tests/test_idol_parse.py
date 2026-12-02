@@ -112,3 +112,9 @@ def test_mixed_case_heading_starts_definition():
     lab = defs["Laborers and Asbestos Abatement"]
     assert "SOUTHWEST - All that part of Clinton County" in lab
     assert "Laborers" not in defs["PLUMBERS & PIPEFITTERS (SOUTHWEST)"]
+
+
+def test_definition_headings_accept_en_and_em_dashes():
+    text = fx_text = (FX / "Henry.txt").read_text(encoding="utf-8", errors="replace")
+    alt = text.replace("OPERATING ENGINEERS (EAST) - ", "OPERATING ENGINEERS (EAST) – ").replace("MILLWRIGHT (NORTH) - ", "MILLWRIGHT (NORTH) — ")
+    assert parse_county(alt)["regions"] == parse_county(text)["regions"]

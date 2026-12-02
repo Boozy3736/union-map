@@ -6,7 +6,7 @@ ROW = re.compile(rf"^(?P<trade>[A-Z][A-Z0-9 ,/&.'()-]*?) (?P<rg>{REGIONS}) (?P<t
 NO_TRADE = re.compile(rf"^(?P<rg>{REGIONS}) (?P<type>[A-Z&]{{2,4}}) (?:(?P<cls>\d+) )?(?P<nums>\d+\.\d+(?: \d+\.\d+)+)\s*$")
 POSTED =re.compile(r"posted on (\d{1,2})/(\d{1,2})/(\d{4})")
 HEADER = re.compile(r"County Prevailing Wage Rates posted on")
-DEF_START = re.compile(r"^([A-Z][A-Za-z0-9 ,&/'.]*?(?:\s*\([A-Za-z ]+\))?)\s+-\s+(.*)$")
+DEF_START = re.compile(r"^([A-Z][A-Za-z0-9 ,&/'.]*?(?:\s*\([A-Za-z ]+\))?)\s+[-–—]\s+(.*)$")
 DIRECTIONS = {"NORTH", "SOUTH", "EAST", "WEST", "NORTHEAST", "NORTHWEST", "SOUTHEAST", "SOUTHWEST", "CENTRAL"}
 GROUPS = ("LABORER", "CARPENTER", "CEMENT MASON", "OPERATING ENGINEER")
 MULTIPLIERS = {1.0, 1.5, 2.0, 2.5, 3.0}
@@ -73,7 +73,7 @@ def _definitions(lines):
 def _class_text(lines):
     out, key = {}, None
     for line in lines:
-        head = line.split(" - ")[0]
+        head = re.split(r" [-–—] ", line)[0]
         if head and not re.search(r"[a-z]", head) and re.match(r"^[A-Z]", head) and len(head) > 3:
             key = head.strip()
             body = line[len(head):].lstrip(" -")

@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://labor.illinois.gov"
 INDEX_URL = SITE + "/laws-rules/conmed/current-prevailing-rates.html"
 LIST_URL = SITE + "/content/soi/idol/en/laws-rules/conmed/current-prevailing-rates/jcr:content/responsivegrid/container/container_293684588/container/list.model.json"
-PARSER_VERSION = 2  # bump whenever parse.py output changes, to force a re-parse
+PARSER_VERSION = 3  # bump whenever parse.py output changes, to force a re-parse
 NAME_MAP = {"Dewitt": "De Witt", "DeWitt": "De Witt", "St Clair": "St. Clair", "Jo Daviess": "Jo Daviess"}
 
 
@@ -55,7 +55,7 @@ def _load(path, default):
 
 def _dump(path, obj):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, indent=0, separators=(",", ":")), encoding="utf-8")
+    path.write_text(json.dumps(obj, indent=0, separators=(",", ":")), encoding="utf-8", newline="\n")
 
 
 def _il_counties(data_dir: Path) -> list[str]:
@@ -158,7 +158,7 @@ def _fill_region_text(data_dir: Path, counties: dict) -> None:
         key = p.get("definition_key")
         if key and key in defs:
             p["definition_text"] = defs[key]
-    path.write_text(json.dumps(fc, separators=(",", ":")), encoding="utf-8")
+    path.write_text(json.dumps(fc, separators=(",", ":")), encoding="utf-8", newline="\n")
 
 
 def write_issue(result: dict, path: Path) -> Path:

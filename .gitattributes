@@ -1,0 +1,5 @@
+site/data/** text eol=lf
+archive/** text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.yml text eol=lf
