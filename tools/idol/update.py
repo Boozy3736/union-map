@@ -63,7 +63,7 @@ def _il_counties(data_dir: Path) -> list[str]:
     return sorted(f["properties"]["county"] for f in fc["features"] if f["properties"]["state"] == "IL")
 
 
-def run(data_dir: Path, fetch=requests_fetch, pdftotext=run_pdftotext, archive_dir: Path | None = None) -> dict:
+def run(data_dir: Path, fetch=requests_fetch, pdftotext=run_pdftotext, archive_dir: Path | None = None, force: bool = False) -> dict:
     data_dir = Path(data_dir)
     archive_dir = Path(archive_dir) if archive_dir else data_dir.parent / "archive"
     issues = []
@@ -89,7 +89,7 @@ def run(data_dir: Path, fetch=requests_fetch, pdftotext=run_pdftotext, archive_d
         except Exception as e:  # noqa: BLE001
             issues.append(f"{county}: download failed ({e})")
 
-    changed = not old or old.get("parser_version") != PARSER_VERSION or old.get("folder") != idx["folder"] or any(
+    changed = force or not old or old.get("parser_version") != PARSER_VERSION or old.get("folder") != idx["folder"] or any(
         old["counties"].get(c, {}).get("hash") != h for c, h in hashes.items())
     if not changed and not issues:
         _dump(data_dir / "rates_status.json", status)
@@ -170,9 +170,9 @@ def write_issue(result: dict, path: Path) -> Path:
 
 
 def main(data_dir=ROOT / "site" / "data", archive_dir=ROOT / "archive" / "idol",
-         issue_path=ROOT / "build" / "issues.md", fetch=requests_fetch, pdftotext=run_pdftotext):
+         issue_path=ROOT / "build" / "issues.md", fetch=requests_fetch, pdftotext=run_pdftotext, force=False):
     try:
-        res = run(data_dir, fetch=fetch, pdftotext=pdftotext, archive_dir=archive_dir)
+        res = run(data_dir, fetch=fetch, pdftotext=pdftotext, archive_dir=archive_dir, force=force)
     except Exception as e:  # noqa: BLE001 — e.g. IDOL renamed/removed the PDF list feed
         res = {"changed": False, "published": False,
                "issues": [f"The rate check failed before reading any PDFs: {type(e).__name__}: {e}. "
@@ -184,4 +184,4 @@ def main(data_dir=ROOT / "site" / "data", archive_dir=ROOT / "archive" / "idol",
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(force="--force" in sys.argv))

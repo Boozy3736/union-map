@@ -142,3 +142,14 @@ def test_feed_failure_still_writes_issue(data_dir, tmp_path):
     assert code == 0
     text = issue.read_text()
     assert "NOT published" in text and "404" in text
+
+
+def test_force_reparses_and_identical_output_changes_nothing(data_dir):
+    run(data_dir, Fake())
+    before = {p.name: p.read_bytes() for p in (data_dir / "rates").glob("*.json")}
+    idx_before = json.loads((data_dir / "il_rates.json").read_text())
+    res = update.run(data_dir, fetch=Fake().fetch, pdftotext=Fake().pdftotext, force=True)
+    assert res["published"] is True
+    after = {p.name: p.read_bytes() for p in (data_dir / "rates").glob("*.json")}
+    assert after == before
+    assert json.loads((data_dir / "il_rates.json").read_text()) == idx_before

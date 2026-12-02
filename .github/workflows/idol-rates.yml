@@ -3,7 +3,12 @@ name: IL prevailing wage rates
 on:
   schedule:
     - cron: "17 11 * * *"   # daily, 11:17 UTC (~5-6 AM Central)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-read every PDF even if nothing changed"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,7 +35,7 @@ jobs:
           pip install -q -r requirements.txt
 
       - name: Check IDOL for new rates
-        run: mkdir -p build && python -m tools.idol.update
+        run: mkdir -p build && python -m tools.idol.update ${{ inputs.force && '--force' || '' }}
 
       - name: Commit changes
         run: |
