@@ -1,0 +1,662 @@
+[
+ {
+  "kind": "union",
+  "county": "Stark",
+  "shape": {
+   "lon_gt": -89.774
+  },
+  "props": {
+   "union": "LIUNA",
+   "mode": "both",
+   "local": "Local 996",
+   "confidence": "Likely",
+   "note": "East half of Stark County (Local 996). Line drawn through the center of Wyoming; approximate.",
+   "source": "https://unionhall.aflcio.org/bloomington-normal-trades-and-labor-assembly/about-us-0/office-locations"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Tazewell",
+  "shape": {
+   "place": "East Peoria"
+  },
+  "props": {
+   "union": "LIUNA",
+   "mode": "both",
+   "local": "Local 165",
+   "confidence": "Likely",
+   "note": "Old city limits of East Peoria (drawn from current city limits; approximate).",
+   "source": "https://www.nlrb.gov/case/25-RC-113976"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Mercer",
+  "shape": {
+   "and": [
+    {
+     "route": "IL 17",
+     "side": "south"
+    },
+    {
+     "route": "IL 94",
+     "side": "east"
+    }
+   ]
+  },
+  "props": {
+   "union": "OPCMIA",
+   "mode": "building",
+   "local": "Local 18 / Area 12",
+   "confidence": "Likely",
+   "note": "South of Rt 17 and east of Rt 94 (approximate).",
+   "source": "https://gpcsa.org/wp-content/uploads/CM-Contract-2030.pdf"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Mercer",
+  "shape": {
+   "and": [
+    {
+     "route": "IL 17",
+     "side": "south"
+    },
+    {
+     "route": "IL 94",
+     "side": "east"
+    }
+   ]
+  },
+  "props": {
+   "union": "OPCMIA",
+   "mode": "highway",
+   "local": "Local 18 / Area 206",
+   "confidence": "Likely",
+   "note": "South of Rt 17 and east of Rt 94 (approximate).",
+   "source": "https://www.agcil.org/uploads/1/3/7/5/137500015/cba_5.1.25_-_4.30.30_local_18_hhu_areas_12_152_152d_206_539.pdf"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Henderson",
+  "shape": {
+   "route": "US 34",
+   "side": "north"
+  },
+  "props": {
+   "union": "OPCMIA",
+   "mode": "both",
+   "local": "Local 18 / Area 544",
+   "confidence": "Likely",
+   "note": "North of US 34 (approximate).",
+   "source": "https://apps.dot.illinois.gov/eplan/DESENV/042905/64A71-021/PLA%20Agreements/CementMasons.pdf"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Fulton",
+  "shape": {
+   "and": [
+    {
+     "route": "IL 8",
+     "side": "south"
+    },
+    {
+     "route": "IL 78",
+     "side": "east"
+    }
+   ]
+  },
+  "props": {
+   "union": "OPCMIA",
+   "mode": "highway",
+   "local": "Local 18 / Area 12",
+   "confidence": "Likely",
+   "note": "Highway work south of Rt 8 and east of Rt 78 (approximate).",
+   "source": "https://www.agcil.org/uploads/1/3/7/5/137500015/cba_5.1.25_-_4.30.30_local_18_hhu_areas_12_152_152d_206_539.pdf"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Fulton",
+  "shape": {
+   "and": [
+    {
+     "route": "IL 9",
+     "side": "north"
+    },
+    {
+     "route": "IL 78",
+     "side": "west"
+    }
+   ]
+  },
+  "props": {
+   "union": "OPCMIA",
+   "mode": "highway",
+   "local": "Local 18 / Area 206",
+   "confidence": "Likely",
+   "note": "Highway work north of Rt 9 and west of Rt 78 (approximate).",
+   "source": "https://www.agcil.org/uploads/1/3/7/5/137500015/cba_5.1.25_-_4.30.30_local_18_hhu_areas_12_152_152d_206_539.pdf"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Woodford",
+  "shape": {
+   "line": [
+    [
+     -89.19,
+     40.4
+    ],
+    [
+     -89.19,
+     40.8
+    ],
+    [
+     -89.131,
+     40.853
+    ],
+    [
+     -89.131,
+     41.1
+    ]
+   ],
+   "side": "west"
+  },
+  "props": {
+   "union": "OPCMIA",
+   "mode": "both",
+   "local": "Local 18 / Area 12",
+   "confidence": "Likely",
+   "note": "North and west of Rt 116 (drawn east of Roanoke, along 116 to Benson, then north; approximate).",
+   "source": "https://www.agcil.org/cement-masons-current-agreements.html"
+  }
+ },
+ {
+  "kind": "union",
+  "county": "Montgomery",
+  "shape": {
+   "townships_containing": [
+    [
+     -89.285,
+     39.301
+    ],
+    [
+     -89.218,
+     39.343
+    ],
+    [
+     -89.265,
+     39.395
+    ]
+   ]
+  },
+  "props": {
+   "union": "OPCMIA",
+   "mode": "highway",
+   "local": "Local 18 / Area 539",
+   "confidence": "Likely",
+   "note": "Northeast Montgomery County (Nokomis, Ohlman, Wenonah) for highway work; drawn by township, approximate.",
+   "source": "https://www.agcil.org/uploads/1/3/7/5/137500015/cba_5.1.25_-_4.30.30_local_18_hhu_areas_12_152_152d_206_539.pdf"
+  }
+ },
+ {
+  "kind": "union",
+  "state": "IA",
+  "county": "Jones",
+  "shape": {
+   "lon_gt": -91.132
+  },
+  "props": {
+   "union": "OPCMIA",
+   "mode": "both",
+   "local": "Local 11 / Area 587",
+   "confidence": "Likely",
+   "note": "East half of Jones County (approximate).",
+   "source": "https://www.opcmialocal11.com/members/resources/wages-and-reporting/"
+  }
+ },
+ {
+  "kind": "union",
+  "state": "IA",
+  "county": "Cedar",
+  "shape": {
+   "county": true
+  },
+  "props": {
+   "union": "IUOE",
+   "mode": "highway",
+   "local": "Local 150 \u00e2\u20ac\u201c District 8",
+   "confidence": "Likely",
+   "note": "Building work is Local 150. Highway coverage here is unverified \u00e2\u20ac\u201d may be Local 234.",
+   "source": "https://www.nlrb.gov/case/25-RD-195949"
+  }
+ },
+ {
+  "kind": "union",
+  "state": "IA",
+  "county": "Clinton",
+  "shape": {
+   "county": true
+  },
+  "props": {
+   "union": "IUOE",
+   "mode": "highway",
+   "local": "Local 150 \u00e2\u20ac\u201c District 8",
+   "confidence": "Likely",
+   "note": "Building work is Local 150. Highway coverage here is unverified \u00e2\u20ac\u201d may be Local 234.",
+   "source": "https://www.nlrb.gov/case/25-RD-195949"
+  }
+ },
+ {
+  "kind": "union",
+  "state": "IA",
+  "county": "Muscatine",
+  "shape": {
+   "county": true
+  },
+  "props": {
+   "union": "IUOE",
+   "mode": "highway",
+   "local": "Local 150 \u00e2\u20ac\u201c District 8",
+   "confidence": "Likely",
+   "note": "Building work is Local 150. Highway coverage here is unverified \u00e2\u20ac\u201d may be Local 234.",
+   "source": "https://www.nlrb.gov/case/25-RD-195949"
+  }
+ },
+ {
+  "kind": "union",
+  "state": "IA",
+  "county": "Louisa",
+  "shape": {
+   "county": true
+  },
+  "props": {
+   "union": "IUOE",
+   "mode": "highway",
+   "local": "Local 150 \u00e2\u20ac\u201c District 8",
+   "confidence": "Likely",
+   "note": "Building work is Local 150. Highway coverage here is unverified \u00e2\u20ac\u201d may be Local 234.",
+   "source": "https://www.nlrb.gov/case/25-RD-195949"
+  }
+ },
+ {
+  "kind": "union",
+  "state": "IA",
+  "county": "Des Moines",
+  "shape": {
+   "county": true
+  },
+  "props": {
+   "union": "IUOE",
+   "mode": "highway",
+   "local": "Local 150 \u00e2\u20ac\u201c District 8",
+   "confidence": "Likely",
+   "note": "Building work is Local 150. Highway coverage here is unverified \u00e2\u20ac\u201d may be Local 234.",
+   "source": "https://www.nlrb.gov/case/25-RD-195949"
+  }
+ },
+ {
+  "kind": "union",
+  "state": "IA",
+  "county": "Lee",
+  "shape": {
+   "county": true
+  },
+  "props": {
+   "union": "IUOE",
+   "mode": "highway",
+   "local": "Local 150 \u00e2\u20ac\u201c District 8",
+   "confidence": "Likely",
+   "note": "Building work is Local 150. Highway coverage here is unverified \u00e2\u20ac\u201d may be Local 234.",
+   "source": "https://www.nlrb.gov/case/25-RD-195949"
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Bureau",
+  "trade_group": "OPERATING ENGINEER",
+  "region": "E",
+  "definition_key": "OPERATING ENGINEERS (EAST)",
+  "shape": {
+   "route": "IL 26",
+   "side": "east"
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Bureau",
+  "trade_group": "OPERATING ENGINEER",
+  "region": "W",
+  "definition_key": "OPERATING ENGINEERS (EAST)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Ford",
+  "trade_group": "CARPENTER",
+  "region": "S",
+  "definition_key": "CARPENTERS & PILEDRIVERS (SOUTH)",
+  "shape": {
+   "lat_lt": 40.4856
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Ford",
+  "trade_group": "CARPENTER",
+  "region": "N",
+  "definition_key": "CARPENTERS & PILEDRIVERS (SOUTH)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Fulton",
+  "trade_group": "CEMENT MASON",
+  "region": "NW",
+  "definition_key": "CEMENT MASONS (NORTHWEST)",
+  "shape": {
+   "and": [
+    {
+     "lon_lt": -90.06
+    },
+    {
+     "lat_gt": 40.51
+    }
+   ]
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Fulton",
+  "trade_group": "CEMENT MASON",
+  "region": "SE",
+  "definition_key": "CEMENT MASONS (NORTHWEST)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Henry",
+  "trade_group": "OPERATING ENGINEER",
+  "region": "E",
+  "definition_key": "OPERATING ENGINEERS (EAST)",
+  "shape": {
+   "minus": [
+    {
+     "route": "IL 82",
+     "side": "east"
+    },
+    {
+     "place": "Geneseo"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Henry",
+  "trade_group": "OPERATING ENGINEER",
+  "region": "W",
+  "definition_key": "OPERATING ENGINEERS (EAST)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Livingston",
+  "trade_group": "CEMENT MASON",
+  "region": "N",
+  "definition_key": "CEMENT MASONS & PLASTERER",
+  "shape": {
+   "or": [
+    {
+     "route": "IL 116",
+     "side": "north"
+    },
+    {
+     "place": "Pontiac"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Livingston",
+  "trade_group": "CEMENT MASON",
+  "region": "S",
+  "definition_key": "CEMENT MASONS & PLASTERER",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Marshall",
+  "trade_group": "CEMENT MASON",
+  "region": "E",
+  "definition_key": "CEMENT MASON (EAST)",
+  "shape": {
+   "line": [
+    [
+     -89.1636,
+     41.2
+    ],
+    [
+     -89.1622,
+     41.1045
+    ],
+    [
+     -89.14,
+     40.8
+    ]
+   ],
+   "side": "east"
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Marshall",
+  "trade_group": "CEMENT MASON",
+  "region": "W",
+  "definition_key": "CEMENT MASON (EAST)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Moultrie",
+  "trade_group": "LABORER",
+  "region": "S",
+  "definition_key": "LABORERS (SOUTH)",
+  "shape": {
+   "or": [
+    {
+     "route": "IL 121",
+     "side": "south"
+    },
+    {
+     "place": "Sullivan"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Moultrie",
+  "trade_group": "LABORER",
+  "region": "N",
+  "definition_key": "LABORERS (SOUTH)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Ogle",
+  "trade_group": "CARPENTER",
+  "region": "N",
+  "definition_key": "CARPENTER, LATHER, MILLWRIGHT, PILEDRIVER AND TILE LAYER (NORTH)",
+  "shape": {
+   "and": [
+    {
+     "lon_gt": -89.4014
+    },
+    {
+     "lat_gt": 42.073
+    }
+   ]
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Ogle",
+  "trade_group": "CARPENTER",
+  "region": "S",
+  "definition_key": "CARPENTER, LATHER, MILLWRIGHT, PILEDRIVER AND TILE LAYER (NORTH)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Putnam",
+  "trade_group": "OPERATING ENGINEER",
+  "region": "E",
+  "definition_key": "OPERATING ENGINEERS (EAST)",
+  "shape": {
+   "water_component": [
+    -89.3,
+    41.2
+   ]
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Putnam",
+  "trade_group": "OPERATING ENGINEER",
+  "region": "W",
+  "definition_key": "OPERATING ENGINEERS (EAST)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Stark",
+  "trade_group": "LABORER",
+  "region": "E",
+  "definition_key": "LABORERS & ASBESTOS (EAST)",
+  "shape": {
+   "lon_gt": -89.774
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Stark",
+  "trade_group": "LABORER",
+  "region": "W",
+  "definition_key": "LABORERS & ASBESTOS (EAST)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Tazewell",
+  "trade_group": "LABORER",
+  "region": "NW",
+  "definition_key": "LABORERS (NORTHWEST)",
+  "shape": {
+   "place": "East Peoria"
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Tazewell",
+  "trade_group": "LABORER",
+  "region": "SE",
+  "definition_key": "LABORERS (NORTHWEST)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Whiteside",
+  "trade_group": "OPERATING ENGINEER",
+  "region": "W",
+  "definition_key": "OPERATING ENGINEERS (WEST)",
+  "shape": {
+   "lon_lt": -89.868
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Whiteside",
+  "trade_group": "OPERATING ENGINEER",
+  "region": "E",
+  "definition_key": "OPERATING ENGINEERS (WEST)",
+  "shape": "rest"
+ },
+ {
+  "kind": "wage",
+  "county": "Woodford",
+  "trade_group": "CEMENT MASON",
+  "region": "NE",
+  "definition_key": "CEMENT MASONS AND PLASTERERS (NORTHEAST)",
+  "shape": {
+   "minus": [
+    {
+     "townships": [
+      "Minonk"
+     ]
+    },
+    {
+     "line": [
+      [
+       -89.19,
+       40.4
+      ],
+      [
+       -89.19,
+       40.8
+      ],
+      [
+       -89.131,
+       40.853
+      ],
+      [
+       -89.131,
+       41.1
+      ]
+     ],
+     "side": "west"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Woodford",
+  "trade_group": "CEMENT MASON",
+  "region": "NW",
+  "definition_key": "CEMENT MASONS AND PLASTERERS (WEST)",
+  "shape": {
+   "line": [
+    [
+     -89.19,
+     40.4
+    ],
+    [
+     -89.19,
+     40.8
+    ],
+    [
+     -89.131,
+     40.853
+    ],
+    [
+     -89.131,
+     41.1
+    ]
+   ],
+   "side": "west"
+  }
+ },
+ {
+  "kind": "wage",
+  "county": "Woodford",
+  "trade_group": "CEMENT MASON",
+  "region": "SE",
+  "definition_key": "CEMENT MASONS AND PLASTERERS (SOUTHEAST)",
+  "shape": "rest"
+ }
+]

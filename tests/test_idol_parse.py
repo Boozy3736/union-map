@@ -98,3 +98,17 @@ def test_trade_group():
 def test_wrapped_trade_title_joined():
     r = fx("Cook")
     assert one(r, trade="COMMUNICATION ELECTRICIAN", type="BLD")["base"] == 53.64
+
+
+def test_subregion_lines_stay_in_their_definition():
+    defs = fx("Madison")["regions"]
+    lab = defs["LABORERS and ASBESTOS ABATEMENT"]
+    assert "NORTHWEST - All that part of Madison County" in lab and "SOUTH - All that part" in lab
+    assert "NORTHWEST" not in defs and "SOUTH" not in defs
+
+
+def test_mixed_case_heading_starts_definition():
+    defs = fx("Clinton")["regions"]
+    lab = defs["Laborers and Asbestos Abatement"]
+    assert "SOUTHWEST - All that part of Clinton County" in lab
+    assert "Laborers" not in defs["PLUMBERS & PIPEFITTERS (SOUTHWEST)"]

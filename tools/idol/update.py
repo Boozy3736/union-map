@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://labor.illinois.gov"
 INDEX_URL = SITE + "/laws-rules/conmed/current-prevailing-rates.html"
 LIST_URL = SITE + "/content/soi/idol/en/laws-rules/conmed/current-prevailing-rates/jcr:content/responsivegrid/container/container_293684588/container/list.model.json"
+PARSER_VERSION = 2  # bump whenever parse.py output changes, to force a re-parse
 NAME_MAP = {"Dewitt": "De Witt", "DeWitt": "De Witt", "St Clair": "St. Clair", "Jo Daviess": "Jo Daviess"}
 
 
@@ -88,7 +89,7 @@ def run(data_dir: Path, fetch=requests_fetch, pdftotext=run_pdftotext, archive_d
         except Exception as e:  # noqa: BLE001
             issues.append(f"{county}: download failed ({e})")
 
-    changed = not old or old.get("folder") != idx["folder"] or any(
+    changed = not old or old.get("parser_version") != PARSER_VERSION or old.get("folder") != idx["folder"] or any(
         old["counties"].get(c, {}).get("hash") != h for c, h in hashes.items())
     if not changed and not issues:
         _dump(data_dir / "rates_status.json", status)
@@ -135,7 +136,7 @@ def run(data_dir: Path, fetch=requests_fetch, pdftotext=run_pdftotext, archive_d
     post = posted.most_common(1)[0][0] if posted else None
     for c, v in counties.items():
         _dump(data_dir / "rates" / f"{c}.json", {"county": c, **{k: v[k] for k in ("posted", "pdf", "rows", "regions", "class_text")}})
-    rates = {"posted": post, "folder": idx["folder"], "index_url": INDEX_URL,
+    rates = {"posted": post, "folder": idx["folder"], "parser_version": PARSER_VERSION, "index_url": INDEX_URL,
              "regions_changed": sorted(regions_changed),
              "counties": {c: {k: v[k] for k in ("pdf", "hash", "regions")} for c, v in counties.items()}}
     _dump(data_dir / "il_rates.json", rates)

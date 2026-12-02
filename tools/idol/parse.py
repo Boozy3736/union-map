@@ -7,6 +7,7 @@ NO_TRADE = re.compile(rf"^(?P<rg>{REGIONS}) (?P<type>[A-Z&]{{2,4}}) (?:(?P<cls>\
 POSTED =re.compile(r"posted on (\d{1,2})/(\d{1,2})/(\d{4})")
 HEADER = re.compile(r"County Prevailing Wage Rates posted on")
 DEF_START = re.compile(r"^([A-Z][A-Za-z0-9 ,&/'.]*?(?:\s*\([A-Za-z ]+\))?)\s+-\s+(.*)$")
+DIRECTIONS = {"NORTH", "SOUTH", "EAST", "WEST", "NORTHEAST", "NORTHWEST", "SOUTHEAST", "SOUTHWEST", "CENTRAL"}
 GROUPS = ("LABORER", "CARPENTER", "CEMENT MASON", "OPERATING ENGINEER")
 MULTIPLIERS = {1.0, 1.5, 2.0, 2.5, 3.0}
 
@@ -61,7 +62,7 @@ def _definitions(lines):
     defs, key = {}, None
     for line in lines:
         m = DEF_START.match(line)
-        if m and m.group(1).split()[0].isupper():
+        if m and m.group(1).strip().upper() not in DIRECTIONS and m.group(1)[0].isupper() and m.group(1).split()[0][1:2].isalpha():
             key = m.group(1).strip()
             defs[key] = m.group(2).strip()
         elif key:

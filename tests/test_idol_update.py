@@ -124,3 +124,11 @@ def test_issue_file_written(data_dir, tmp_path):
     assert res["issues"]
     out = update.write_issue(res, tmp_path / "issues.md")
     assert "Knox" in out.read_text()
+
+
+def test_parser_version_bump_republishes(data_dir, monkeypatch):
+    run(data_dir, Fake())
+    monkeypatch.setattr(update, "PARSER_VERSION", update.PARSER_VERSION + 1)
+    res = run(data_dir, Fake())
+    assert res["published"] is True
+    assert json.loads((data_dir / "il_rates.json").read_text())["parser_version"] == update.PARSER_VERSION
