@@ -1,0 +1,4 @@
+pytest
+shapely
+pyshp
+requests
