@@ -1,11 +1,14 @@
-<!-- Paste into a Squarespace "Code" block (Edit page → Add block → Code), with "Display source" OFF.
-     Replace the src once the GitHub Pages address is live. -->
-<iframe
-  src="https://boozy3736.github.io/union-map/"
-  title="Union Jurisdiction Lookup"
-  style="width:100%;height:1000px;border:0;border-radius:8px"
-  loading="lazy"
-  referrerpolicy="strict-origin-when-cross-origin"></iframe>
-<p style="font-size:13px;margin-top:6px">
-  <a href="https://boozy3736.github.io/union-map/" target="_blank" rel="noopener">Open the lookup full screen ↗</a>
-</p>
+<!-- Union Jurisdiction Lookup: paste into a Squarespace "Code" block (Edit page → Add block → Code), "Display Source" OFF.
+     The wrapper breaks out of the page's content column so the map spans the full browser width
+     (10 px margin each side). If your page's content column is already full width, it simply fills it. -->
+<div style="position:relative;left:50%;transform:translateX(-50%);width:calc(100vw - 20px);max-width:1800px;">
+  <iframe
+    src="https://boozy3736.github.io/union-map/"
+    title="Union Jurisdiction Lookup"
+    style="display:block;width:100%;height:max(720px, 90vh);border:0;border-radius:8px"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <p style="font-size:13px;margin:6px 0 0">
+    <a href="https://boozy3736.github.io/union-map/" target="_blank" rel="noopener">Open the lookup full screen ↗</a>
+  </p>
+</div>

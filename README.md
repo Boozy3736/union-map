@@ -67,7 +67,13 @@ Visitors pick which unions to show from the **Unions** menu at the top. Their ch
 2. Paste the contents of [`docs/squarespace-embed.html`](docs/squarespace-embed.html).
 3. Turn **Display Source** off, then save.
 
-The block shows the map in a frame about 1000 px tall and links to a full-screen version. Code blocks with iframes work on current Squarespace plans. If yours says scripts aren't allowed, use an **Embed** block with the same `<iframe>` instead.
+**Width:** Squarespace keeps blocks inside the page's content column, usually about 900–1000 px wide. The snippet's wrapper breaks out of that column so the map spans the full browser width, minus 10 px each side, up to 1,800 px. It's about 90% of the window tall.
+
+If your template clips it, so it still looks column-width:
+- Stretch the Code block to the full width of the section grid, and set the section to full width in its Format settings.
+- The page also rearranges itself for narrow frames, with the map on top and full-width cards below.
+
+If your plan says scripts aren't allowed in Code blocks, use an **Embed** block with the same snippet.
 
 ## How the data is organized (`site/data/`)
 
