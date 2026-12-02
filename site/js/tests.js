@@ -1,7 +1,7 @@
 // Minimal in-browser test runner for the js/ modules. Open tests.html via a local server.
 import { pointInPolygon, findContaining, nearestFeature, distanceToBoundaryMeters } from "./geo.js";
 import { parseCsv, decodeText } from "./csv.js";
-import { locateCounty, resolveUnion, resolveRates, tradeGroup, latestGuard, nearbyCounties, resolveUnionAt } from "./lookup.js";
+import { locateCounty, resolveUnion, resolveRates, tradeGroup, latestGuard, nearbyCounties, resolveUnionAt, DEFAULT_UNIONS, unionTrades, resolveUnionRates } from "./lookup.js";
 import { geocodeAddress } from "./geocode.js";
 import { createRatesLoader } from "./rates.js";
 import { pickUnions, pickerLabel } from "./picker.js";
@@ -299,6 +299,43 @@ await test("pickerLabel summarizes the selection", () => {
   eq(pickerLabel(["LIUNA"], us), "Laborers");
   eq(pickerLabel(["IUOE", "UBC"], us), "2 of 3 unions");
   eq(pickerLabel([], us), "No unions selected");
+});
+
+// ---------- every trade on the IDOL sheets ----------
+const multiRates = {
+  rows: [row("ELECTRICIAN", "All", "BLD", 48.8), row("ELECTRONIC SYSTEM TECH", "All", "BLD", 31), row("PLUMBER", "All", "BLD", 50),
+         row("SIGN HANGER", "All", "BLD", 30), row("FENCE ERECTOR", "All", "BLD", 35), row("LABORER", "All", "BLD", 37)],
+  regions: {},
+};
+const ibew = { key: "IBEW", name: "Electricians", idol_trades: ["ELECTRICIAN", "ELECTRONIC SYSTEM TECH"], jurisdiction: false };
+const ua = { key: "UA", name: "Plumbers", idol_trades: ["PLUMBER"], jurisdiction: false };
+const other = { key: "OTHER", name: "Other trades", idol_catch_all: true, jurisdiction: false };
+const allUnions = [...DEFAULT_UNIONS, ibew, ua, other];
+
+await test("resolveUnionRates: one section per trade in the union", () => {
+  const r = resolveUnionRates([-89.2, 41.5], east, ibew, "building", multiRates, { ...rdata, unions: allUnions });
+  eq([r.status, r.sections.map((x) => x.trade), r.sections.map((x) => x.regions[0].rows[0].base)],
+     ["ok", ["ELECTRICIAN", "ELECTRONIC SYSTEM TECH"], [48.8, 31]]);
+});
+
+await test("resolveUnionRates: catch-all union gets every trade no other union claims", () => {
+  const r = resolveUnionRates([-89.2, 41.5], east, other, "building", multiRates, { ...rdata, unions: allUnions });
+  eq(r.sections.map((x) => x.trade), ["SIGN HANGER", "FENCE ERECTOR"]);
+});
+
+await test("resolveUnionRates: one trade's regions don't split another trade (Henry millwrights)", () => {
+  const cr = { rows: [row("CARPENTER", "All", "BLD", 35.25), row("MILLWRIGHT", "N", "BLD", 53.28), row("MILLWRIGHT", "S", "BLD", 40.92)], regions: {} };
+  const ubc = { key: "UBC", name: "Carpenters", idol_trades: ["CARPENTER", "MILLWRIGHT"] };
+  const r = resolveUnionRates([-89.2, 41.5], east, ubc, "building", cr, { ...rdata, unions: [ubc] });
+  eq(r.sections.map((x) => [x.trade, x.status]), [["CARPENTER", "single"], ["MILLWRIGHT", "split"]]);
+});
+
+await test("resolveUnionRates: nothing listed -> none", () => {
+  eq(resolveUnionRates([-89.2, 41.5], east, ua, "highway", multiRates, { ...rdata, unions: allUnions }).status, "none");
+});
+
+await test("unionTrades: explicit list, single primary trade, or none", () => {
+  eq([unionTrades(ibew), unionTrades({ idol_trade: "LABORER" }), unionTrades({})], [["ELECTRICIAN", "ELECTRONIC SYSTEM TECH"], ["LABORER"], []]);
 });
 
 // ---------- report ----------

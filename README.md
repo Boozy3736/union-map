@@ -14,6 +14,16 @@ A **Building / Highway-Heavy** toggle switches both the union answer and the rat
 
 ---
 
+## Unions and trades on the page
+
+`site/data/unions.json` lists **17 groups covering every trade on the IDOL schedules**.
+
+- **Operating Engineers, Laborers, Carpenters and Cement Masons** have local-union (jurisdiction) data.
+- **Every other group** shows its Illinois prevailing wages with the note "Local union information isn't available yet for this trade" (`"jurisdiction": false`).
+- **"Other trades"** catches any IDOL title not listed under a union, so a new title IDOL adds still shows up. That includes trades I didn't want to guess a union for: fence erector, sign hanger, concrete specialist, material tester, survey worker and traffic safety worker.
+
+To move a trade, put its exact IDOL title in that union's `idol_trades` list. To give a union jurisdiction data, remove `"jurisdiction": false` and add its rows (below).
+
 ## Adding another union
 
 The unions the site covers are listed in **`site/data/unions.json`**. The picker, cards, shading menu, data checker and daily rate reader all read this one file.
@@ -36,7 +46,8 @@ The unions the site covers are listed in **`site/data/unions.json`**. The picker
    |---|---|
    | `key` | Short code used in `assignments.csv`, `locals.csv` and links (`?unions=IBEW`) |
    | `name` | What visitors see |
-   | `idol_trade` | The trade title as IDOL prints it (e.g. `ELECTRICIAN`, `IRON WORKER`, `PLUMBER`). Titles that start with it count too (e.g. `LABORER, SKILLED`). Use `null` if there's no IDOL trade. |
+   | `idol_trades` | Every IDOL trade title this union covers, exactly as IDOL prints it (e.g. `["PLUMBER", "PIPEFITTER"]`). Each trade gets its own rate table on the card. |
+   | `jurisdiction` | `false` until you've added the union's county rows; the card then says local-union information isn't available yet. |
    | `idol_definition_keyword` | A word that appears in that trade's region descriptions in the IDOL PDFs (e.g. `ELECTRIC` matches "ELECTRICIANS (EAST)") |
    | `all_counties` | `true` makes the data checker require a row for every IL and IA county. Leave it `false` while you're filling it in; counties without rows show "No information yet". |
    | `idol_required` | `true` makes the daily rate check refuse to publish if a county schedule is missing this trade. Leave it `false` for new unions. |

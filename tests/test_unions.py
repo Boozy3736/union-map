@@ -10,7 +10,8 @@ A, L, C = DATA / "assignments.csv", DATA / "locals.csv", DATA / "counties.geojso
 
 def test_load_unions_from_data_file():
     us = load_unions()
-    assert [u["key"] for u in us] == ["IUOE", "LIUNA", "UBC", "OPCMIA"]
+    assert [u["key"] for u in us][:4] == ["IUOE", "LIUNA", "UBC", "OPCMIA"]
+    assert us[-1]["key"] == "OTHER" and us[-1]["idol_catch_all"] is True
     assert idol_groups(us) == ["OPERATING ENGINEER", "LABORER", "CARPENTER", "CEMENT MASON"]
 
 
@@ -41,3 +42,24 @@ def test_trade_group_uses_configured_trades():
     assert trade_group("ELECTRICIAN", ["ELECTRICIAN", "LABORER"]) == "ELECTRICIAN"
     assert trade_group("ELECTRICIAN") is None  # default list = unions.json trades
     assert trade_group("LABORER, SKILLED") == "LABORER"
+
+
+def test_every_idol_trade_belongs_to_exactly_one_union():
+    import glob
+    us = load_unions()
+    listed = {r["trade"] for f in glob.glob(str(DATA / "rates" / "*.json")) for r in json.load(open(f, encoding="utf-8"))["rows"]}
+    claims = {}
+    for u in us:
+        for t in u.get("idol_trades", []):
+            claims.setdefault(t, []).append(u["key"])
+    assert not {t: k for t, k in claims.items() if len(k) > 1}, "trade claimed twice"
+    assert not set(claims) - listed, f"titles not on any IDOL sheet: {set(claims) - listed}"
+    other = sorted(listed - set(claims))
+    assert other == sorted(["CONCRETE SPECIALIST", "CONCRETE SPECIALIST WELDER", "FENCE ERECTOR", "MATERIAL TESTER I",
+                            "MATERIALS TESTER II", "SIGN HANGER", "SURVEY WORKER", "TRAFFIC SAFETY WORKER I",
+                            "TRAFFIC SAFETY WORKER II"]), other
+
+
+def test_unions_without_jurisdiction_need_no_rows():
+    from tools.validate_data import validate
+    assert validate(A, L, C) == []

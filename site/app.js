@@ -1,6 +1,6 @@
 // Page wiring: load data, map, search, render.
 import { parseCsv, decodeText } from "./js/csv.js";
-import { locateCounty, resolveRates, resolveUnionAt, nearbyCounties, latestGuard, DEFAULT_UNIONS } from "./js/lookup.js";
+import { locateCounty, resolveUnionRates, resolveUnionAt, nearbyCounties, latestGuard, DEFAULT_UNIONS } from "./js/lookup.js";
 import { pickUnions, pickerLabel } from "./js/picker.js";
 import { createRatesLoader } from "./js/rates.js";
 import { geocodeAddress } from "./js/geocode.js";
@@ -56,7 +56,7 @@ function buildPicker() {
   selected = pickUnions({ param: new URLSearchParams(location.search).get("unions"), stored, all: data.unions.map((u) => u.key) });
   $("unionpick-list").innerHTML = data.unions.map((u) =>
     `<label><input type="checkbox" value="${esc(u.key)}"${selected.includes(u.key) ? " checked" : ""}> ${esc(u.name)}</label>`).join("");
-  $("shade").innerHTML = `<option value="">None</option>` + data.unions.map((u) => `<option value="${esc(u.key)}">${esc(u.name)}</option>`).join("");
+  $("shade").innerHTML = `<option value="">None</option>` + data.unions.filter((u) => u.jurisdiction !== false).map((u) => `<option value="${esc(u.key)}">${esc(u.name)}</option>`).join("");
   const sync = () => {
     $("unionpick-label").textContent = pickerLabel(selected, data.unions);
     $("unionpick-list").querySelectorAll("input").forEach((i) => { i.checked = selected.includes(i.value); });
@@ -100,13 +100,13 @@ async function lookup(pt, label, provider) {
   const m = mode();
   const nearby = nearbyCounties(pt, data.counties, place);
   const shown = selectedUnions();
-  const unions = Object.fromEntries(shown.map((u) => [u.key, resolveUnionAt(pt, place, nearby, u.key, m, data)]));
+  const unions = Object.fromEntries(shown.filter((u) => u.jurisdiction !== false).map((u) => [u.key, resolveUnionAt(pt, place, nearby, u.key, m, data)]));
   let rates = null, cr = null;
   if (place.state === "IL") {
     $("cards").innerHTML = `<p class="hint">Loading rates…</p>`;
     cr = await ratesLoader.load(place.county, data.ratesIndex);
     if (!guard.isCurrent(token)) return; // a newer lookup started while this one waited
-    if (cr && !cr.error) rates = Object.fromEntries(shown.filter((u) => u.idol_trade).map((u) => [u.key, resolveRates(pt, place, u.idol_trade, m, cr, data)]));
+    if (cr && !cr.error) rates = Object.fromEntries(shown.map((u) => [u.key, resolveUnionRates(pt, place, u, m, cr, data)]));
   }
   const nearIL = nearby.filter((c) => c.state === "IL");
   renderCards($("cards"), unions, rates, cr, place.state, m, nearIL, shown);

@@ -65,7 +65,7 @@ export function ratesTable(rows, withTrade = false) {
   const addOt = rows.some((r) => r.add_ot_15 || r.add_ot_20);
   const head = `<tr>${withTrade ? "<th>Trade</th><th>Rg</th><th>Type</th>" : ""}<th>${withTrade ? "C" : "Class"}</th><th>Base</th><th>Foreman</th><th>H/W</th><th>Pension</th><th>Vac</th><th>Trng</th><th>Other</th><th>Total pkg</th>${addOt ? '<th title="Additional amount owed per overtime hour at 1.5x / 2.0x">Add OT 1.5x</th><th>Add OT 2.0x</th>' : ""}</tr>`;
   const body = rows.map((r) => `<tr>${withTrade ? `<td>${esc(r.trade)}</td><td>${esc(r.region)}</td><td>${esc(r.type)}</td>` : ""}
-    <td>${withTrade ? esc(r.cls ?? "") : esc((r.cls ? "Class " + r.cls : r.trade) + (TYPE_LABEL[r.type] ? ` (${TYPE_LABEL[r.type]})` : ""))}</td><td>${money(r.base)}</td><td>${money(r.foreman)}</td>
+    <td>${withTrade ? esc(r.cls ?? "") : esc((r.cls ? "Class " + r.cls : "Journeyman") + (TYPE_LABEL[r.type] ? ` (${TYPE_LABEL[r.type]})` : ""))}</td><td>${money(r.base)}</td><td>${money(r.foreman)}</td>
     <td>${money(r.hw)}</td><td>${money(r.pension)}</td><td>${money(r.vac)}</td><td>${money(r.trng)}</td><td>${money(r.other_ins)}</td><td>${money(total(r))}</td>${addOt ? `<td>${money(r.add_ot_15)}</td><td>${money(r.add_ot_20)}</td>` : ""}</tr>`).join("");
   return `<div class="tablewrap"><table><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
@@ -78,15 +78,24 @@ function ratesBlock(rr, countyRates, classText) {
     "definition-changed": "IDOL changed this county's region description since the map lines were drawn. Every region is shown until the lines are reviewed.",
     "outside-drawn": "This county is split into wage regions. Check which applies.",
   }[rr.reason];
-  const regs = rr.regions.map((g) => `${rr.regions.length > 1 || g.region !== "All" ? `<h4>${esc(REGION_NAMES[g.region] || g.region)} region ${g.region !== "All" ? badge(g.confidence) : ""}</h4>` : ""}${ratesTable(g.rows)}`).join("");
+  const regs = rr.regions.map((g) => `${rr.regions.length > 1 || g.region !== "All" ? `<h5>${esc(REGION_NAMES[g.region] || g.region)} region ${g.region !== "All" ? badge(g.confidence) : ""}</h5>` : ""}${ratesTable(g.rows)}`).join("");
   const def = rr.regions[0]?.definition;
   return `<div class="rates">
     ${why ? `<div class="flag">${esc(why)}</div>` : ""}
     ${regs}
     ${def ? `<details><summary>State's region description</summary><p class="deftext">${esc(def)}</p></details>` : ""}
     ${classText ? `<details><summary>Class descriptions</summary><p class="deftext">${esc(classText)}</p></details>` : ""}
-    <div class="meta">${link(countyRates.pdf, "IDOL county rate schedule (PDF)")} · Total pkg = base + H/W + pension + vacation + training + other.</div>
   </div>`;
+}
+
+const titleCase = (t) => t.toLowerCase().replace(/\b([a-z])/g, (c) => c.toUpperCase()).replace(/\bOe\b/, "OE").replace(/\bPwr\b/, "Power").replace(/\bEqmt\b/, "Equipment").replace(/\bAbt-Gen\b/, "Abatement (General)").replace(/\bAbt-Mec\b/, "Abatement (Mechanical)").replace(/\bIi\b/g, "II");
+
+// All of a union's trades: one block per trade (headed when the union has more than one).
+function unionRatesBlock(ur, countyRates, mode) {
+  const foot = `<div class="meta">${link(countyRates.pdf, "IDOL county rate schedule (PDF)")} · Total pkg = base + H/W + pension + vacation + training + other.</div>`;
+  if (!ur || ur.status === "none") return `<div class="rates"><p class="meta">No IDOL rate listed for these trades and this type of work.</p>${foot}</div>`;
+  const many = ur.sections.length > 1;
+  return ur.sections.map((sec) => `${many ? `<h4 class="trade-title">${esc(titleCase(sec.trade))}</h4>` : ""}${ratesBlock(sec, countyRates, classTextFor(countyRates, sec.trade.split(/[ ,]/)[0], mode))}`).join("") + foot;
 }
 
 function classTextFor(countyRates, group, mode) {
@@ -105,19 +114,24 @@ export function renderCards(el, unionResults, rateResults, countyRates, state, m
   }
   const lineNote = nearIL.length
     ? `<div class="flag">This spot is within a few hundred feet of the ${nearIL.map((c) => esc(c.county)).join(" / ")} County line. If the job is across the line, that county's rates apply.</div>` : "";
-  el.innerHTML = unions.map((u) => {
+  // The catch-all "Other trades" card only appears when this county lists unmatched trades.
+  const showable = unions.filter((u) => !u.idol_catch_all || (state === "IL" && rateResults?.[u.key]?.status === "ok"));
+  el.innerHTML = showable.map((u) => {
     let rates = "";
-    if (state === "IL" && !u.idol_trade) rates = `<div class="rates"><p class="meta">No Illinois prevailing wage trade is set for this union.</p></div>`;
+    if (state === "IL" && !u.idol_trades && !u.idol_trade && !u.idol_catch_all) rates = `<div class="rates"><p class="meta">No Illinois prevailing wage trade is set for this union.</p></div>`;
     else if (state === "IL" && countyRates?.error) rates = RATES_UNAVAILABLE;
     else if (state === "IL" && !countyRates) rates = `<div class="rates"><p class="meta">IDOL has no rate schedule listed for this county.</p></div>`;
-    else if (state === "IL") rates = lineNote + ratesBlock(rateResults?.[u.key], countyRates, classTextFor(countyRates, u.idol_trade, mode));
+    else if (state === "IL") rates = lineNote + unionRatesBlock(rateResults?.[u.key], countyRates, mode);
     else if (state === "IA") rates = `<div class="rates"><p class="meta">Iowa has no state prevailing wage law. Federally funded (Davis-Bacon) projects use federal wage determinations on SAM.gov. ${link("https://sam.gov/wage-determinations", "SAM.gov")}</p></div>`;
     const work = mode === "highway" ? "Highway / Heavy" : "Building";
     const title = state === "IL"
       ? `Illinois Prevailing Wage — ${esc(u.name)} <span class="meta">(${work}${countyRates?.posted ? `, posted ${esc(countyRates.posted)}` : ""})</span>`
       : "Prevailing Wage";
     const ratesSection = rates ? `<section class="pw"><h4 class="pw-title">${title}</h4>${rates}</section>` : "";
-    return `<article class="card"><h3>${esc(u.name)}</h3>${unionBlock(unionResults[u.key])}${ratesSection}</article>`;
+    const who = u.jurisdiction === false
+      ? `<div class="match"><p class="note unavailable">Local union information isn't available yet for this trade.${u.idol_catch_all ? " These are trades the state lists that aren't matched to a union on this page." : ""}</p></div>`
+      : unionBlock(unionResults[u.key]);
+    return `<article class="card"><h3 title="${esc(u.full_name || u.name)}">${esc(u.name)}</h3>${who}${ratesSection}</article>`;
   }).join("");
 }
 

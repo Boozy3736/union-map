@@ -59,7 +59,37 @@ export function resolveRates(pt, place, group, mode, countyRates, data) {
   const unions = data.unions || DEFAULT_UNIONS;
   const groups = groupsOf(unions);
   const keyword = (unions.find((u) => u.idol_trade === group)?.idol_definition_keyword || group).toUpperCase();
-  const rows = (countyRates?.rows || []).filter((r) => tradeGroup(r.trade, groups) === group && TYPES[mode].includes(r.type));
+  return rateFor(pt, place, (t) => tradeGroup(t, groups) === group, group, keyword, mode, countyRates, data);
+}
+
+// The IDOL trade titles a union covers: an explicit list, or its single primary title.
+export function unionTrades(u) {
+  return u.idol_trades || (u.idol_trade ? [u.idol_trade] : []);
+}
+
+// A drawn wage region for trade group "LABORER" also applies to "LABORER, SKILLED" etc.
+const featureFits = (tradeGroupName, trade) => trade === tradeGroupName || trade.startsWith(tradeGroupName + ",") || trade.startsWith(tradeGroupName + " ");
+
+// Rates for every trade of a union, each resolved on its own (one trade's regions never split another).
+export function resolveUnionRates(pt, place, union, mode, countyRates, data) {
+  const unions = data.unions || DEFAULT_UNIONS;
+  const listed = [...new Set((countyRates?.rows || []).map((r) => r.trade))];
+  let trades;
+  if (union.idol_catch_all) {
+    const claimed = new Set(unions.filter((u) => !u.idol_catch_all).flatMap(unionTrades));
+    trades = listed.filter((t) => !claimed.has(t));
+  } else {
+    const mine = unionTrades(union);
+    trades = mine.filter((t) => listed.includes(t));
+  }
+  const sections = trades
+    .map((t) => ({ trade: t, ...rateFor(pt, place, (x) => x === t, t, t.split(/[ ,/-]/)[0].slice(0, 6).toUpperCase(), mode, countyRates, data) }))
+    .filter((s) => s.status !== "none");
+  return { status: sections.length ? "ok" : "none", sections };
+}
+
+function rateFor(pt, place, tradeMatches, group, keyword, mode, countyRates, data) {
+  const rows = (countyRates?.rows || []).filter((r) => tradeMatches(r.trade) && TYPES[mode].includes(r.type));
   if (!rows.length) return { status: "none", regions: [] };
   const regionCodes = [...new Set(rows.map((r) => r.region))];
   const defs = Object.entries(countyRates.regions || {}).filter(([k]) => k.toUpperCase().includes(keyword));
@@ -69,7 +99,7 @@ export function resolveRates(pt, place, group, mode, countyRates, data) {
   if (regionCodes.length === 1 && regionCodes[0] === "All") {
     return { status: "single", regions: [{ region: "All", rows, definition: "", confidence: "Confirmed" }] };
   }
-  const feats = data.wageRegions.features.filter((f) => f.properties.county === place.county && f.properties.trade_group === group);
+  const feats = data.wageRegions.features.filter((f) => f.properties.county === place.county && featureFits(f.properties.trade_group, group));
   const all = () => regionCodes.filter((r) => r !== "All").sort().map((r) => entry(r));
   if (!feats.length) return { status: "split", regions: all(), reason: "not-drawn" };
 

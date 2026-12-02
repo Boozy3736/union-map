@@ -117,9 +117,12 @@ a { color: var(--accent); }
 .pw-title .meta { font-weight: 400; }
 .pw .rates { margin-top: 4px; }
 .rates { margin-top: 10px; }
-.rates h4 { font-size: 13px; margin: 8px 0 4px; }
+.rates h5 { font-size: 13px; margin: 8px 0 4px; }
+.trade-title { font-size: 13.5px; margin: 14px 0 2px; padding-top: 8px; border-top: 1px dashed var(--line); }
+.pw-title + .trade-title { border-top: 0; padding-top: 0; margin-top: 6px; }
+.note.unavailable { color: var(--muted); font-style: italic; }
 table { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
-th, td { padding: 4px 5px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th, td { padding: 4px 3px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
 th:first-child, td:first-child { text-align: left; }
 thead th { color: var(--muted); font-weight: 600; }
 .tablewrap { overflow-x: auto; }

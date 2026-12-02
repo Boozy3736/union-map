@@ -4,6 +4,7 @@
     "name": "Operating Engineers",
     "full_name": "International Union of Operating Engineers",
     "idol_trade": "OPERATING ENGINEER",
+    "idol_trades": ["OPERATING ENGINEER", "OE RIVER 1", "OE RIVER 2"],
     "idol_definition_keyword": "OPERATING",
     "all_counties": true,
     "idol_required": true
@@ -13,6 +14,7 @@
     "name": "Laborers",
     "full_name": "Laborers' International Union of North America",
     "idol_trade": "LABORER",
+    "idol_trades": ["LABORER", "LABORER, SKILLED", "ASBESTOS ABT-GEN"],
     "idol_definition_keyword": "LABOR",
     "all_counties": true,
     "idol_required": true
@@ -20,8 +22,9 @@
   {
     "key": "UBC",
     "name": "Carpenters",
-    "full_name": "United Brotherhood of Carpenters",
+    "full_name": "United Brotherhood of Carpenters (incl. millwrights, pile drivers, floor layers, lathers)",
     "idol_trade": "CARPENTER",
+    "idol_trades": ["CARPENTER", "MILLWRIGHT", "PILEDRIVER", "FLOOR LAYER", "LATHER"],
     "idol_definition_keyword": "CARPENT",
     "all_counties": true,
     "idol_required": true
@@ -31,8 +34,104 @@
     "name": "Cement Masons",
     "full_name": "Operative Plasterers' and Cement Masons' International Association",
     "idol_trade": "CEMENT MASON",
+    "idol_trades": ["CEMENT MASON", "PLASTERER"],
     "idol_definition_keyword": "CEMENT",
     "all_counties": true,
     "idol_required": true
+  },
+  {
+    "key": "BAC",
+    "name": "Bricklayers & Tile/Marble/Terrazzo",
+    "full_name": "International Union of Bricklayers and Allied Craftworkers",
+    "idol_trades": ["BRICK MASON", "STONE MASON", "TUCKPOINTER", "MARBLE MASON", "MARBLE SETTER", "MARBLE FINISHER",
+                    "TILE MASON", "TILE LAYER", "CERAMIC TILE LAYER", "CERAMIC TILE FINISHER",
+                    "TERRAZZO MASON", "TERRAZZO MECHANIC", "TERRAZZO FINISHER"],
+    "jurisdiction": false
+  },
+  {
+    "key": "IBEW",
+    "name": "Electricians & Linemen",
+    "full_name": "International Brotherhood of Electrical Workers",
+    "idol_trades": ["ELECTRICIAN", "ELECTRONIC SYSTEM TECH", "COMMUNICATION TECHNICIAN", "COMMUNICATION ELECTRICIAN",
+                    "COMMUNICATIONS SYSTEMS TECH", "ELECTRIC PWR LINEMAN", "ELECTRIC PWR EQMT OP",
+                    "ELECTRIC PWR GRNDMAN", "ELECTRIC PWR TRK DRV"],
+    "jurisdiction": false
+  },
+  {
+    "key": "UA",
+    "name": "Plumbers, Pipefitters & Sprinkler Fitters",
+    "full_name": "United Association of Plumbers, Fitters, Welders & Service Techs",
+    "idol_trades": ["PLUMBER", "PIPEFITTER", "SPRINKLER FITTER"],
+    "jurisdiction": false
+  },
+  {
+    "key": "IW",
+    "name": "Iron Workers",
+    "full_name": "International Association of Bridge, Structural, Ornamental and Reinforcing Iron Workers",
+    "idol_trades": ["IRON WORKER", "STEEL ERECTOR", "ORNAMENTAL IRON WORKER", "MACHINERY MOVER"],
+    "jurisdiction": false
+  },
+  {
+    "key": "IUPAT",
+    "name": "Painters & Glaziers",
+    "full_name": "International Union of Painters and Allied Trades",
+    "idol_trades": ["PAINTER", "PAINTER OVER 30 FT.", "PAINTER PWR EQMT", "PAINTER - SIGNS", "GLAZIER"],
+    "jurisdiction": false
+  },
+  {
+    "key": "SMART",
+    "name": "Sheet Metal Workers",
+    "full_name": "SMART (Sheet Metal, Air, Rail and Transportation Workers)",
+    "idol_trades": ["SHEETMETAL WORKER"],
+    "jurisdiction": false
+  },
+  {
+    "key": "RWAW",
+    "name": "Roofers",
+    "full_name": "United Union of Roofers, Waterproofers and Allied Workers",
+    "idol_trades": ["ROOFER"],
+    "jurisdiction": false
+  },
+  {
+    "key": "IBT",
+    "name": "Teamsters (Truck Drivers)",
+    "full_name": "International Brotherhood of Teamsters",
+    "idol_trades": ["TRUCK DRIVER"],
+    "jurisdiction": false
+  },
+  {
+    "key": "IBB",
+    "name": "Boilermakers",
+    "full_name": "International Brotherhood of Boilermakers",
+    "idol_trades": ["BOILERMAKER"],
+    "jurisdiction": false
+  },
+  {
+    "key": "IUEC",
+    "name": "Elevator Constructors",
+    "full_name": "International Union of Elevator Constructors",
+    "idol_trades": ["ELEVATOR CONSTRUCTOR"],
+    "jurisdiction": false
+  },
+  {
+    "key": "HFIAW",
+    "name": "Insulators (Heat & Frost, Mechanical Asbestos)",
+    "full_name": "International Association of Heat and Frost Insulators and Allied Workers",
+    "idol_trades": ["HEAT/FROST INSULATOR", "ASBESTOS ABT-MEC"],
+    "jurisdiction": false
+  },
+  {
+    "key": "IAM",
+    "name": "Machinists",
+    "full_name": "International Association of Machinists and Aerospace Workers",
+    "idol_trades": ["MACHINIST"],
+    "jurisdiction": false
+  },
+  {
+    "key": "OTHER",
+    "name": "Other trades",
+    "full_name": "IDOL trades not matched to a union here (e.g. fence erector, sign hanger, concrete specialist, material tester, survey worker, traffic safety worker)",
+    "idol_catch_all": true,
+    "jurisdiction": false
   }
 ]
