@@ -4,6 +4,7 @@ import { parseCsv, decodeText } from "./csv.js";
 import { locateCounty, resolveUnion, resolveRates, tradeGroup, latestGuard, nearbyCounties, resolveUnionAt } from "./lookup.js";
 import { geocodeAddress } from "./geocode.js";
 import { createRatesLoader } from "./rates.js";
+import { pickUnions, pickerLabel } from "./picker.js";
 
 const results = [];
 async function test(name, fn) {
@@ -272,6 +273,32 @@ await test("parseCsv reports missing required columns", () => {
   const { rows, missing } = parseCsv("union,state,county\nLIUNA,IL,Knox\n", ["union", "state", "county", "confidence"]);
   eq([rows.length, missing], [1, ["confidence"]]);
   eq(parseCsv("a,b\n1,2\n", ["a"]).missing, []);
+});
+
+// ---------- configurable unions + picker ----------
+await test("tradeGroup and resolveRates follow the configured union list", () => {
+  const unions = [{ key: "IBEW", name: "Electricians", idol_trade: "ELECTRICIAN", idol_definition_keyword: "ELECTRIC" }];
+  eq([tradeGroup("ELECTRICIAN", ["ELECTRICIAN"]), tradeGroup("ELECTRICIAN")], ["ELECTRICIAN", null]);
+  const cr = { rows: [row("ELECTRICIAN", "All", "BLD", 48.8)], regions: { "ELECTRICIANS (EAST)": "east" } };
+  const r = resolveRates([-89.2, 41.5], east, "ELECTRICIAN", "building", cr, { ...rdata, unions });
+  eq([r.status, r.regions[0].rows[0].base], ["single", 48.8]);
+});
+
+await test("pickUnions: URL beats saved choice beats all; unknown keys dropped", () => {
+  const all = ["IUOE", "LIUNA", "UBC", "OPCMIA"];
+  eq(pickUnions({ param: "UBC,LIUNA,XYZ", stored: '["IUOE"]', all }), ["LIUNA", "UBC"]);
+  eq(pickUnions({ param: null, stored: '["IUOE","OPCMIA"]', all }), ["IUOE", "OPCMIA"]);
+  eq(pickUnions({ param: null, stored: "not json", all }), all);
+  eq(pickUnions({ param: null, stored: null, all }), all);
+  eq(pickUnions({ param: "", stored: null, all }), all);
+});
+
+await test("pickerLabel summarizes the selection", () => {
+  const us = [{ key: "IUOE", name: "Operating Engineers" }, { key: "LIUNA", name: "Laborers" }, { key: "UBC", name: "Carpenters" }];
+  eq(pickerLabel(["IUOE", "LIUNA", "UBC"], us), "All unions (3)");
+  eq(pickerLabel(["LIUNA"], us), "Laborers");
+  eq(pickerLabel(["IUOE", "UBC"], us), "2 of 3 unions");
+  eq(pickerLabel([], us), "No unions selected");
 });
 
 // ---------- report ----------

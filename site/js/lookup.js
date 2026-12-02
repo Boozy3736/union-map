@@ -1,19 +1,19 @@
 // Union and wage-rate resolution for a point. Pure functions over loaded data.
 import { findContaining, nearestFeature, distanceToBoundaryMeters } from "./geo.js";
 
-export const UNIONS = [
-  { key: "IUOE", name: "Operating Engineers", group: "OPERATING ENGINEER" },
-  { key: "LIUNA", name: "Laborers", group: "LABORER" },
-  { key: "UBC", name: "Carpenters", group: "CARPENTER" },
-  { key: "OPCMIA", name: "Cement Masons", group: "CEMENT MASON" },
+// The four original unions; the page loads the real list from data/unions.json (data.unions).
+export const DEFAULT_UNIONS = [
+  { key: "IUOE", name: "Operating Engineers", idol_trade: "OPERATING ENGINEER", idol_definition_keyword: "OPERATING" },
+  { key: "LIUNA", name: "Laborers", idol_trade: "LABORER", idol_definition_keyword: "LABOR" },
+  { key: "UBC", name: "Carpenters", idol_trade: "CARPENTER", idol_definition_keyword: "CARPENT" },
+  { key: "OPCMIA", name: "Cement Masons", idol_trade: "CEMENT MASON", idol_definition_keyword: "CEMENT" },
 ];
-const GROUPS = ["LABORER", "CARPENTER", "CEMENT MASON", "OPERATING ENGINEER"];
-const DEF_KEYWORD = { LABORER: "LABOR", CARPENTER: "CARPENT", "CEMENT MASON": "CEMENT", "OPERATING ENGINEER": "OPERATING" };
+const groupsOf = (unions) => unions.map((u) => u.idol_trade).filter(Boolean);
 export const SPLIT_DISTANCE_M = 1609; // 1 mile
 const COUNTY_SNAP_M = 500;
 
-export function tradeGroup(trade) {
-  for (const g of GROUPS) if (trade === g || trade.startsWith(g + ",") || trade.startsWith(g + " ")) return g;
+export function tradeGroup(trade, groups = groupsOf(DEFAULT_UNIONS)) {
+  for (const g of groups) if (trade === g || trade.startsWith(g + ",") || trade.startsWith(g + " ")) return g;
   return null;
 }
 
@@ -56,10 +56,13 @@ export function resolveUnion(pt, place, union, mode, data) {
 export const TYPES = { building: ["BLD", "ALL"], highway: ["HWY", "ALL", "O&C", "FLT", "RIV"] };
 
 export function resolveRates(pt, place, group, mode, countyRates, data) {
-  const rows = (countyRates?.rows || []).filter((r) => tradeGroup(r.trade) === group && TYPES[mode].includes(r.type));
+  const unions = data.unions || DEFAULT_UNIONS;
+  const groups = groupsOf(unions);
+  const keyword = (unions.find((u) => u.idol_trade === group)?.idol_definition_keyword || group).toUpperCase();
+  const rows = (countyRates?.rows || []).filter((r) => tradeGroup(r.trade, groups) === group && TYPES[mode].includes(r.type));
   if (!rows.length) return { status: "none", regions: [] };
   const regionCodes = [...new Set(rows.map((r) => r.region))];
-  const defs = Object.entries(countyRates.regions || {}).filter(([k]) => k.toUpperCase().includes(DEF_KEYWORD[group]));
+  const defs = Object.entries(countyRates.regions || {}).filter(([k]) => k.toUpperCase().includes(keyword));
   const defText = defs.map(([k, v]) => `${k} — ${v}`).join("\n\n");
   const entry = (region, extra = {}) => ({ region, rows: rows.filter((r) => r.region === region || r.region === "All"), definition: defText, confidence: "Approximate", ...extra });
 

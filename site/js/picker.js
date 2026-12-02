@@ -1,0 +1,25 @@
+// Which unions to show. Priority: ?unions= in the URL, then the viewer's saved choice, then all.
+
+export function pickUnions({ param, stored, all }) {
+  const keep = (keys) => all.filter((k) => keys.includes(k));
+  if (param) {
+    const fromUrl = keep(param.split(",").map((s) => s.trim().toUpperCase()));
+    if (fromUrl.length) return fromUrl;
+  }
+  if (stored) {
+    try {
+      const saved = JSON.parse(stored);
+      if (Array.isArray(saved)) return keep(saved);
+    } catch {
+      // ignore a corrupt saved value
+    }
+  }
+  return [...all];
+}
+
+export function pickerLabel(selected, unions) {
+  if (!selected.length) return "No unions selected";
+  if (selected.length === unions.length) return `All unions (${unions.length})`;
+  if (selected.length === 1) return unions.find((u) => u.key === selected[0])?.name || selected[0];
+  return `${selected.length} of ${unions.length} unions`;
+}

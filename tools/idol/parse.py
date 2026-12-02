@@ -8,12 +8,14 @@ POSTED =re.compile(r"posted on (\d{1,2})/(\d{1,2})/(\d{4})")
 HEADER = re.compile(r"County Prevailing Wage Rates posted on")
 DEF_START = re.compile(r"^([A-Z][A-Za-z0-9 ,&/'.]*?(?:\s*\([A-Za-z ]+\))?)\s+[-–—]\s+(.*)$")
 DIRECTIONS = {"NORTH", "SOUTH", "EAST", "WEST", "NORTHEAST", "NORTHWEST", "SOUTHEAST", "SOUTHWEST", "CENTRAL"}
-GROUPS = ("LABORER", "CARPENTER", "CEMENT MASON", "OPERATING ENGINEER")
+from tools.unions import idol_groups
+
+GROUPS = tuple(idol_groups())  # from site/data/unions.json
 MULTIPLIERS = {1.0, 1.5, 2.0, 2.5, 3.0}
 
 
-def trade_group(trade: str):
-    for g in GROUPS:
+def trade_group(trade: str, groups=None):
+    for g in (GROUPS if groups is None else groups):
         if trade == g or trade.startswith(g + ",") or trade.startswith(g + " "):
             return g
     return None

@@ -1,0 +1,38 @@
+[
+  {
+    "key": "IUOE",
+    "name": "Operating Engineers",
+    "full_name": "International Union of Operating Engineers",
+    "idol_trade": "OPERATING ENGINEER",
+    "idol_definition_keyword": "OPERATING",
+    "all_counties": true,
+    "idol_required": true
+  },
+  {
+    "key": "LIUNA",
+    "name": "Laborers",
+    "full_name": "Laborers' International Union of North America",
+    "idol_trade": "LABORER",
+    "idol_definition_keyword": "LABOR",
+    "all_counties": true,
+    "idol_required": true
+  },
+  {
+    "key": "UBC",
+    "name": "Carpenters",
+    "full_name": "United Brotherhood of Carpenters",
+    "idol_trade": "CARPENTER",
+    "idol_definition_keyword": "CARPENT",
+    "all_counties": true,
+    "idol_required": true
+  },
+  {
+    "key": "OPCMIA",
+    "name": "Cement Masons",
+    "full_name": "Operative Plasterers' and Cement Masons' International Association",
+    "idol_trade": "CEMENT MASON",
+    "idol_definition_keyword": "CEMENT",
+    "all_counties": true,
+    "idol_required": true
+  }
+]

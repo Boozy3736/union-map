@@ -20,6 +20,16 @@
     <button type="submit">Look up</button>
   </form>
   <div class="controls">
+    <details class="unionpick" id="unionpick">
+      <summary><span class="unionpick-k">Unions:</span> <span id="unionpick-label">All unions</span></summary>
+      <div class="unionpick-menu">
+        <div class="unionpick-actions">
+          <button type="button" data-pick="all">Select all</button>
+          <button type="button" data-pick="none">Clear</button>
+        </div>
+        <div id="unionpick-list" role="group" aria-label="Unions to show"></div>
+      </div>
+    </details>
     <div class="mode" role="radiogroup" aria-label="Type of work">
       <label><input type="radio" name="mode" value="building" checked> Building</label>
       <label><input type="radio" name="mode" value="highway"> Highway / Heavy</label>
@@ -37,10 +47,6 @@
       <label for="shade">Shade territories for</label>
       <select id="shade">
         <option value="">None</option>
-        <option value="IUOE">Operating Engineers</option>
-        <option value="LIUNA">Laborers</option>
-        <option value="UBC">Carpenters</option>
-        <option value="OPCMIA">Cement Masons</option>
       </select>
     </div>
   </section>

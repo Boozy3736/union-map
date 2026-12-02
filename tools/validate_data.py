@@ -10,7 +10,6 @@ from shapely.geometry import shape
 from shapely.ops import unary_union
 
 ROOT = Path(__file__).resolve().parent.parent
-UNIONS = ("IUOE", "LIUNA", "UBC", "OPCMIA")
 MODES = ("building", "highway", "both")
 CONFIDENCE = ("Confirmed", "Likely", "Unknown")
 FULL_COVER = 0.98
@@ -59,7 +58,11 @@ def _overridden_rows(assignments: Path, counties_fc, special_path: Path) -> list
     return out
 
 
-def validate(assignments: Path, locals_: Path, counties: Path) -> list[str]:
+def validate(assignments: Path, locals_: Path, counties: Path, unions: Path | None = None) -> list[str]:
+    from tools.unions import load_unions
+    union_list = load_unions(unions or Path(counties).parent / "unions.json")
+    UNIONS = [u["key"] for u in union_list]
+    FULL = {u["key"] for u in union_list if u.get("all_counties")}
     errors = []
     fc = json.loads(Path(counties).read_text(encoding="utf-8"))
     names = {(f["properties"]["state"], f["properties"]["county"]) for f in fc["features"]}
@@ -93,6 +96,8 @@ def validate(assignments: Path, locals_: Path, counties: Path) -> list[str]:
     errors += _overridden_rows(assignments, fc, Path(counties).parent / "special_areas.geojson")
     full150 = _local150_full(fc)
     for union in UNIONS:
+        if union not in FULL:
+            continue  # partial-coverage union: counties without rows show as 'no information yet'
         for st, county in sorted(names):
             if union == "IUOE" and (st, county) in full150:
                 continue

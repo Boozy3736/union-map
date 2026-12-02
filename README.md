@@ -14,6 +14,42 @@ A **Building / Highway-Heavy** toggle switches both the union answer and the rat
 
 ---
 
+## Adding another union
+
+The unions the site covers are listed in **`site/data/unions.json`**. The picker, cards, shading menu, data checker and daily rate reader all read this one file.
+
+1. Add an entry to `site/data/unions.json`:
+
+   ```json
+   {
+     "key": "IBEW",
+     "name": "Electricians",
+     "full_name": "International Brotherhood of Electrical Workers",
+     "idol_trade": "ELECTRICIAN",
+     "idol_definition_keyword": "ELECTRIC",
+     "all_counties": false,
+     "idol_required": false
+   }
+   ```
+
+   | Field | What it does |
+   |---|---|
+   | `key` | Short code used in `assignments.csv`, `locals.csv` and links (`?unions=IBEW`) |
+   | `name` | What visitors see |
+   | `idol_trade` | The trade title as IDOL prints it (e.g. `ELECTRICIAN`, `IRON WORKER`, `PLUMBER`). Titles that start with it count too (e.g. `LABORER, SKILLED`). Use `null` if there's no IDOL trade. |
+   | `idol_definition_keyword` | A word that appears in that trade's region descriptions in the IDOL PDFs (e.g. `ELECTRIC` matches "ELECTRICIANS (EAST)") |
+   | `all_counties` | `true` makes the data checker require a row for every IL and IA county. Leave it `false` while you're filling it in; counties without rows show "No information yet". |
+   | `idol_required` | `true` makes the daily rate check refuse to publish if a county schedule is missing this trade. Leave it `false` for new unions. |
+
+2. Add county rows to `site/data/assignments.csv` (`union` = your key) and the locals to `site/data/locals.csv`, the same way as for the existing unions.
+3. Optional: partial-county splits go in `tools/split_specs.json` (then run `python -m tools.splits`).
+
+Commit, and the union shows up in the **Unions** menu at the top of the page.
+
+## The Unions menu
+
+Visitors pick which unions to show from the **Unions** menu at the top. Their choice is remembered in their browser and added to the page link, so a link like `…/union-map/?unions=LIUNA,OPCMIA` opens with just Laborers and Cement Masons.
+
 ## Embedding it in Squarespace
 
 1. Edit the Squarespace page and click **Add Block**, then **Code**.

@@ -12,7 +12,10 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-from tools.idol.parse import GROUPS, parse_county, trade_group
+from tools.idol.parse import parse_county, trade_group
+from tools.unions import idol_groups
+
+REQUIRED_GROUPS = idol_groups(required_only=True)  # trades every county schedule must list
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://labor.illinois.gov"
@@ -103,7 +106,7 @@ def run(data_dir: Path, fetch=requests_fetch, pdftotext=run_pdftotext, archive_d
             issues.append(f"{county}: could not read PDF ({e})")
             continue
         groups = {trade_group(r["trade"]) for r in parsed["rows"]}
-        lacking = [g for g in GROUPS if g not in groups]
+        lacking = [g for g in REQUIRED_GROUPS if g not in groups]
         if not parsed["rows"] or lacking:
             issues.append(f"{county}: parsed rates are incomplete (missing {', '.join(lacking) or 'all rows'})")
             continue

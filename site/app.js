@@ -1,6 +1,7 @@
 // Page wiring: load data, map, search, render.
 import { parseCsv, decodeText } from "./js/csv.js";
-import { locateCounty, resolveRates, resolveUnionAt, nearbyCounties, latestGuard, UNIONS } from "./js/lookup.js";
+import { locateCounty, resolveRates, resolveUnionAt, nearbyCounties, latestGuard, DEFAULT_UNIONS } from "./js/lookup.js";
+import { pickUnions, pickerLabel } from "./js/picker.js";
 import { createRatesLoader } from "./js/rates.js";
 import { geocodeAddress } from "./js/geocode.js";
 import { renderPlace, renderCards, renderAllTrades, banner, colorFor, esc } from "./js/ui.js";
@@ -35,6 +36,44 @@ async function getCsv(path) {
 
 const data = {};
 const ratesLoader = createRatesLoader(getJson);
+const PICK_KEY = "union-map:unions";
+let selected = [];
+const selectedUnions = () => data.unions.filter((u) => selected.includes(u.key));
+
+function saveSelection() {
+  try { localStorage.setItem(PICK_KEY, JSON.stringify(selected)); } catch { /* storage blocked: fine */ }
+  try {
+    const url = new URL(location.href);
+    if (selected.length === data.unions.length) url.searchParams.delete("unions");
+    else url.searchParams.set("unions", selected.join(","));
+    history.replaceState(null, "", url);
+  } catch { /* ignore */ }
+}
+
+function buildPicker() {
+  let stored = null;
+  try { stored = localStorage.getItem(PICK_KEY); } catch { /* ignore */ }
+  selected = pickUnions({ param: new URLSearchParams(location.search).get("unions"), stored, all: data.unions.map((u) => u.key) });
+  $("unionpick-list").innerHTML = data.unions.map((u) =>
+    `<label><input type="checkbox" value="${esc(u.key)}"${selected.includes(u.key) ? " checked" : ""}> ${esc(u.name)}</label>`).join("");
+  $("shade").innerHTML = `<option value="">None</option>` + data.unions.map((u) => `<option value="${esc(u.key)}">${esc(u.name)}</option>`).join("");
+  const sync = () => {
+    $("unionpick-label").textContent = pickerLabel(selected, data.unions);
+    $("unionpick-list").querySelectorAll("input").forEach((i) => { i.checked = selected.includes(i.value); });
+    saveSelection();
+    if (current) lookup(current.pt, current.label, current.provider);
+  };
+  $("unionpick-list").addEventListener("change", () => {
+    selected = [...$("unionpick-list").querySelectorAll("input:checked")].map((i) => i.value);
+    sync();
+  });
+  document.querySelectorAll("[data-pick]").forEach((b) => b.addEventListener("click", () => {
+    selected = b.dataset.pick === "all" ? data.unions.map((u) => u.key) : [];
+    sync();
+  }));
+  document.addEventListener("click", (e) => { if (!$("unionpick").contains(e.target)) $("unionpick").open = false; });
+  $("unionpick-label").textContent = pickerLabel(selected, data.unions);
+}
 const guard = latestGuard();
 let map, marker, outline, shadeLayer, legend;
 let current = null; // {pt, label, provider}
@@ -60,16 +99,17 @@ async function lookup(pt, label, provider) {
   renderPlace($("place"), { place, label, provider });
   const m = mode();
   const nearby = nearbyCounties(pt, data.counties, place);
-  const unions = Object.fromEntries(UNIONS.map((u) => [u.key, resolveUnionAt(pt, place, nearby, u.key, m, data)]));
+  const shown = selectedUnions();
+  const unions = Object.fromEntries(shown.map((u) => [u.key, resolveUnionAt(pt, place, nearby, u.key, m, data)]));
   let rates = null, cr = null;
   if (place.state === "IL") {
     $("cards").innerHTML = `<p class="hint">Loading rates…</p>`;
     cr = await ratesLoader.load(place.county, data.ratesIndex);
     if (!guard.isCurrent(token)) return; // a newer lookup started while this one waited
-    if (cr && !cr.error) rates = Object.fromEntries(UNIONS.map((u) => [u.key, resolveRates(pt, place, u.group, m, cr, data)]));
+    if (cr && !cr.error) rates = Object.fromEntries(shown.filter((u) => u.idol_trade).map((u) => [u.key, resolveRates(pt, place, u.idol_trade, m, cr, data)]));
   }
   const nearIL = nearby.filter((c) => c.state === "IL");
-  renderCards($("cards"), unions, rates, cr, place.state, m, nearIL);
+  renderCards($("cards"), unions, rates, cr, place.state, m, nearIL, shown);
   renderAllTrades($("alltrades"), cr && !cr.error ? cr : null, m);
 }
 
@@ -157,6 +197,8 @@ async function init() {
     banner(banners, "bad", `The map data could not be loaded (${esc(e.message)}). Please try again later.`);
     return;
   }
+  try { data.unions = await getJson("data/unions.json"); } catch { data.unions = DEFAULT_UNIONS; }
+  buildPicker();
   try { data.ratesIndex = await getJson("data/il_rates.json"); } catch { data.ratesIndex = null; }
   try { data.ratesStatus = await getJson("data/rates_status.json"); } catch { data.ratesStatus = null; }
 

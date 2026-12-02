@@ -1,5 +1,4 @@
 // Rendering helpers. All text from data files is escaped.
-import { UNIONS } from "./lookup.js";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const money = (n) => (n == null ? "" : n.toFixed(2));
@@ -24,6 +23,9 @@ export function renderPlace(el, p) {
 }
 
 function unionBlock(res) {
+  if (res.status === "unknown" && !res.matches.length) {
+    return `<div class="match"><div class="local">No information yet ${badge("Unknown")}</div><p class="note">This union's jurisdiction hasn't been added for this county yet.</p></div>`;
+  }
   if (res.status === "unknown") {
     const m = res.matches[0];
     const c = m?.contactInfo;
@@ -87,25 +89,28 @@ function ratesBlock(rr, countyRates, classText) {
   </div>`;
 }
 
-const CLASS_KEYS = { "OPERATING ENGINEER": "OPERATING ENGINEER", LABORER: "LABORER", CARPENTER: "CARPENTER", "CEMENT MASON": "CEMENT MASON" };
-
 function classTextFor(countyRates, group, mode) {
   const want = mode === "highway" ? /HIGHWAY|HEAVY/ : /BUILDING/;
-  const entries = Object.entries(countyRates?.class_text || {}).filter(([k]) => k.includes(CLASS_KEYS[group]));
+  const entries = Object.entries(countyRates?.class_text || {}).filter(([k]) => group && k.includes(group));
   const pick = entries.filter(([k]) => want.test(k));
   return (pick.length ? pick : entries).map(([k, v]) => `${k} — ${v}`).join("\n\n");
 }
 
 const RATES_UNAVAILABLE = `<div class="rates"><div class="flag">The IDOL rates for this county couldn't be loaded. Try again in a moment, or see the <a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL county schedules</a>.</div></div>`;
 
-export function renderCards(el, unionResults, rateResults, countyRates, state, mode, nearIL = []) {
+export function renderCards(el, unionResults, rateResults, countyRates, state, mode, nearIL = [], unions = []) {
+  if (!unions.length) {
+    el.innerHTML = `<p class="hint">No unions selected. Use the Unions menu at the top to pick one or more.</p>`;
+    return;
+  }
   const lineNote = nearIL.length
     ? `<div class="flag">This spot is within a few hundred feet of the ${nearIL.map((c) => esc(c.county)).join(" / ")} County line. If the job is across the line, that county's rates apply.</div>` : "";
-  el.innerHTML = UNIONS.map((u) => {
+  el.innerHTML = unions.map((u) => {
     let rates = "";
-    if (state === "IL" && countyRates?.error) rates = RATES_UNAVAILABLE;
+    if (state === "IL" && !u.idol_trade) rates = `<div class="rates"><p class="meta">No Illinois prevailing wage trade is set for this union.</p></div>`;
+    else if (state === "IL" && countyRates?.error) rates = RATES_UNAVAILABLE;
     else if (state === "IL" && !countyRates) rates = `<div class="rates"><p class="meta">IDOL has no rate schedule listed for this county.</p></div>`;
-    else if (state === "IL") rates = lineNote + ratesBlock(rateResults?.[u.key], countyRates, classTextFor(countyRates, u.group, mode));
+    else if (state === "IL") rates = lineNote + ratesBlock(rateResults?.[u.key], countyRates, classTextFor(countyRates, u.idol_trade, mode));
     else if (state === "IA") rates = `<div class="rates"><p class="meta">Iowa has no state prevailing wage law. Federally funded (Davis-Bacon) projects use federal wage determinations on SAM.gov. ${link("https://sam.gov/wage-determinations", "SAM.gov")}</p></div>`;
     const work = mode === "highway" ? "Highway / Heavy" : "Building";
     const title = state === "IL"
