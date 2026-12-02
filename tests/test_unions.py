@@ -44,20 +44,20 @@ def test_trade_group_uses_configured_trades():
     assert trade_group("LABORER, SKILLED") == "LABORER"
 
 
-def test_every_idol_trade_belongs_to_exactly_one_union():
+def test_every_idol_trade_is_its_own_entry():
     import glob
     us = load_unions()
     listed = {r["trade"] for f in glob.glob(str(DATA / "rates" / "*.json")) for r in json.load(open(f, encoding="utf-8"))["rows"]}
     claims = {}
     for u in us:
+        assert len(u.get("idol_trades", [])) <= 1, f"{u['key']} groups several trades"
         for t in u.get("idol_trades", []):
             claims.setdefault(t, []).append(u["key"])
-    assert not {t: k for t, k in claims.items() if len(k) > 1}, "trade claimed twice"
-    assert not set(claims) - listed, f"titles not on any IDOL sheet: {set(claims) - listed}"
-    other = sorted(listed - set(claims))
-    assert other == sorted(["CONCRETE SPECIALIST", "CONCRETE SPECIALIST WELDER", "FENCE ERECTOR", "MATERIAL TESTER I",
-                            "MATERIALS TESTER II", "SIGN HANGER", "SURVEY WORKER", "TRAFFIC SAFETY WORKER I",
-                            "TRAFFIC SAFETY WORKER II"]), other
+    assert not {t: k for t, k in claims.items() if len(k) > 1}, "trade listed twice"
+    assert set(claims) == listed, (listed - set(claims), set(claims) - listed)
+    by = {u["key"]: u for u in us}
+    assert by["UBC"]["idol_trades"] == ["CARPENTER"] and by["LIUNA"]["idol_trades"] == ["LABORER"]
+    assert [u["key"] for u in us if u.get("default")] == ["IUOE", "LIUNA", "UBC", "OPCMIA"]
 
 
 def test_unions_without_jurisdiction_need_no_rows():

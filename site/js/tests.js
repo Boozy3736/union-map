@@ -295,10 +295,17 @@ await test("pickUnions: URL beats saved choice beats all; unknown keys dropped",
 
 await test("pickerLabel summarizes the selection", () => {
   const us = [{ key: "IUOE", name: "Operating Engineers" }, { key: "LIUNA", name: "Laborers" }, { key: "UBC", name: "Carpenters" }];
-  eq(pickerLabel(["IUOE", "LIUNA", "UBC"], us), "All unions (3)");
+  eq(pickerLabel(["IUOE", "LIUNA", "UBC"], us), "All (3)");
   eq(pickerLabel(["LIUNA"], us), "Laborers");
-  eq(pickerLabel(["IUOE", "UBC"], us), "2 of 3 unions");
-  eq(pickerLabel([], us), "No unions selected");
+  eq(pickerLabel(["IUOE", "UBC"], us), "2 of 3 selected");
+  eq(pickerLabel([], us), "None selected");
+});
+
+await test("pickUnions: default list when nothing saved, and when a saved choice has no known keys", () => {
+  const all = ["IUOE", "LIUNA", "T-ELECTRICIAN"], defaults = ["IUOE", "LIUNA"];
+  eq(pickUnions({ param: null, stored: null, all, defaults }), defaults);
+  eq(pickUnions({ param: null, stored: '["BAC","IBEW"]', all, defaults }), defaults);
+  eq(pickUnions({ param: null, stored: "[]", all, defaults }), []);
 });
 
 // ---------- every trade on the IDOL sheets ----------

@@ -1,137 +1,541 @@
 [
-  {
-    "key": "IUOE",
-    "name": "Operating Engineers",
-    "full_name": "International Union of Operating Engineers",
-    "idol_trade": "OPERATING ENGINEER",
-    "idol_trades": ["OPERATING ENGINEER", "OE RIVER 1", "OE RIVER 2"],
-    "idol_definition_keyword": "OPERATING",
-    "all_counties": true,
-    "idol_required": true
-  },
-  {
-    "key": "LIUNA",
-    "name": "Laborers",
-    "full_name": "Laborers' International Union of North America",
-    "idol_trade": "LABORER",
-    "idol_trades": ["LABORER", "LABORER, SKILLED", "ASBESTOS ABT-GEN"],
-    "idol_definition_keyword": "LABOR",
-    "all_counties": true,
-    "idol_required": true
-  },
-  {
-    "key": "UBC",
-    "name": "Carpenters",
-    "full_name": "United Brotherhood of Carpenters (incl. millwrights, pile drivers, floor layers, lathers)",
-    "idol_trade": "CARPENTER",
-    "idol_trades": ["CARPENTER", "MILLWRIGHT", "PILEDRIVER", "FLOOR LAYER", "LATHER"],
-    "idol_definition_keyword": "CARPENT",
-    "all_counties": true,
-    "idol_required": true
-  },
-  {
-    "key": "OPCMIA",
-    "name": "Cement Masons",
-    "full_name": "Operative Plasterers' and Cement Masons' International Association",
-    "idol_trade": "CEMENT MASON",
-    "idol_trades": ["CEMENT MASON", "PLASTERER"],
-    "idol_definition_keyword": "CEMENT",
-    "all_counties": true,
-    "idol_required": true
-  },
-  {
-    "key": "BAC",
-    "name": "Bricklayers & Tile/Marble/Terrazzo",
-    "full_name": "International Union of Bricklayers and Allied Craftworkers",
-    "idol_trades": ["BRICK MASON", "STONE MASON", "TUCKPOINTER", "MARBLE MASON", "MARBLE SETTER", "MARBLE FINISHER",
-                    "TILE MASON", "TILE LAYER", "CERAMIC TILE LAYER", "CERAMIC TILE FINISHER",
-                    "TERRAZZO MASON", "TERRAZZO MECHANIC", "TERRAZZO FINISHER"],
-    "jurisdiction": false
-  },
-  {
-    "key": "IBEW",
-    "name": "Electricians & Linemen",
-    "full_name": "International Brotherhood of Electrical Workers",
-    "idol_trades": ["ELECTRICIAN", "ELECTRONIC SYSTEM TECH", "COMMUNICATION TECHNICIAN", "COMMUNICATION ELECTRICIAN",
-                    "COMMUNICATIONS SYSTEMS TECH", "ELECTRIC PWR LINEMAN", "ELECTRIC PWR EQMT OP",
-                    "ELECTRIC PWR GRNDMAN", "ELECTRIC PWR TRK DRV"],
-    "jurisdiction": false
-  },
-  {
-    "key": "UA",
-    "name": "Plumbers, Pipefitters & Sprinkler Fitters",
-    "full_name": "United Association of Plumbers, Fitters, Welders & Service Techs",
-    "idol_trades": ["PLUMBER", "PIPEFITTER", "SPRINKLER FITTER"],
-    "jurisdiction": false
-  },
-  {
-    "key": "IW",
-    "name": "Iron Workers",
-    "full_name": "International Association of Bridge, Structural, Ornamental and Reinforcing Iron Workers",
-    "idol_trades": ["IRON WORKER", "STEEL ERECTOR", "ORNAMENTAL IRON WORKER", "MACHINERY MOVER"],
-    "jurisdiction": false
-  },
-  {
-    "key": "IUPAT",
-    "name": "Painters & Glaziers",
-    "full_name": "International Union of Painters and Allied Trades",
-    "idol_trades": ["PAINTER", "PAINTER OVER 30 FT.", "PAINTER PWR EQMT", "PAINTER - SIGNS", "GLAZIER"],
-    "jurisdiction": false
-  },
-  {
-    "key": "SMART",
-    "name": "Sheet Metal Workers",
-    "full_name": "SMART (Sheet Metal, Air, Rail and Transportation Workers)",
-    "idol_trades": ["SHEETMETAL WORKER"],
-    "jurisdiction": false
-  },
-  {
-    "key": "RWAW",
-    "name": "Roofers",
-    "full_name": "United Union of Roofers, Waterproofers and Allied Workers",
-    "idol_trades": ["ROOFER"],
-    "jurisdiction": false
-  },
-  {
-    "key": "IBT",
-    "name": "Teamsters (Truck Drivers)",
-    "full_name": "International Brotherhood of Teamsters",
-    "idol_trades": ["TRUCK DRIVER"],
-    "jurisdiction": false
-  },
-  {
-    "key": "IBB",
-    "name": "Boilermakers",
-    "full_name": "International Brotherhood of Boilermakers",
-    "idol_trades": ["BOILERMAKER"],
-    "jurisdiction": false
-  },
-  {
-    "key": "IUEC",
-    "name": "Elevator Constructors",
-    "full_name": "International Union of Elevator Constructors",
-    "idol_trades": ["ELEVATOR CONSTRUCTOR"],
-    "jurisdiction": false
-  },
-  {
-    "key": "HFIAW",
-    "name": "Insulators (Heat & Frost, Mechanical Asbestos)",
-    "full_name": "International Association of Heat and Frost Insulators and Allied Workers",
-    "idol_trades": ["HEAT/FROST INSULATOR", "ASBESTOS ABT-MEC"],
-    "jurisdiction": false
-  },
-  {
-    "key": "IAM",
-    "name": "Machinists",
-    "full_name": "International Association of Machinists and Aerospace Workers",
-    "idol_trades": ["MACHINIST"],
-    "jurisdiction": false
-  },
-  {
-    "key": "OTHER",
-    "name": "Other trades",
-    "full_name": "IDOL trades not matched to a union here (e.g. fence erector, sign hanger, concrete specialist, material tester, survey worker, traffic safety worker)",
-    "idol_catch_all": true,
-    "jurisdiction": false
-  }
+ {
+  "key": "IUOE",
+  "name": "Operating Engineers",
+  "full_name": "International Union of Operating Engineers",
+  "idol_trade": "OPERATING ENGINEER",
+  "idol_trades": [
+   "OPERATING ENGINEER"
+  ],
+  "idol_definition_keyword": "OPERATING",
+  "all_counties": true,
+  "idol_required": true,
+  "default": true
+ },
+ {
+  "key": "LIUNA",
+  "name": "Laborers",
+  "full_name": "Laborers' International Union of North America",
+  "idol_trade": "LABORER",
+  "idol_trades": [
+   "LABORER"
+  ],
+  "idol_definition_keyword": "LABOR",
+  "all_counties": true,
+  "idol_required": true,
+  "default": true
+ },
+ {
+  "key": "UBC",
+  "name": "Carpenters",
+  "full_name": "United Brotherhood of Carpenters",
+  "idol_trade": "CARPENTER",
+  "idol_trades": [
+   "CARPENTER"
+  ],
+  "idol_definition_keyword": "CARPENT",
+  "all_counties": true,
+  "idol_required": true,
+  "default": true
+ },
+ {
+  "key": "OPCMIA",
+  "name": "Cement Masons",
+  "full_name": "Operative Plasterers' and Cement Masons' International Association",
+  "idol_trade": "CEMENT MASON",
+  "idol_trades": [
+   "CEMENT MASON"
+  ],
+  "idol_definition_keyword": "CEMENT",
+  "all_counties": true,
+  "idol_required": true,
+  "default": true
+ },
+ {
+  "key": "T-ASBESTOS-ABT-GEN",
+  "name": "Asbestos Abatement (General)",
+  "idol_trades": [
+   "ASBESTOS ABT-GEN"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ASBESTOS-ABT-MEC",
+  "name": "Asbestos Abatement (Mechanical)",
+  "idol_trades": [
+   "ASBESTOS ABT-MEC"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-BOILERMAKER",
+  "name": "Boilermaker",
+  "idol_trades": [
+   "BOILERMAKER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-BRICK-MASON",
+  "name": "Brick Mason",
+  "idol_trades": [
+   "BRICK MASON"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-CERAMIC-TILE-FINISHER",
+  "name": "Ceramic Tile Finisher",
+  "idol_trades": [
+   "CERAMIC TILE FINISHER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-CERAMIC-TILE-LAYER",
+  "name": "Ceramic Tile Layer",
+  "idol_trades": [
+   "CERAMIC TILE LAYER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-COMMUNICATION-ELECTRICIAN",
+  "name": "Communication Electrician",
+  "idol_trades": [
+   "COMMUNICATION ELECTRICIAN"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-COMMUNICATION-TECHNICIAN",
+  "name": "Communication Technician",
+  "idol_trades": [
+   "COMMUNICATION TECHNICIAN"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-COMMUNICATIONS-SYSTEMS-TECH",
+  "name": "Communications Systems Tech",
+  "idol_trades": [
+   "COMMUNICATIONS SYSTEMS TECH"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-CONCRETE-SPECIALIST",
+  "name": "Concrete Specialist",
+  "idol_trades": [
+   "CONCRETE SPECIALIST"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-CONCRETE-SPECIALIST-WELDER",
+  "name": "Concrete Specialist Welder",
+  "idol_trades": [
+   "CONCRETE SPECIALIST WELDER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ELECTRIC-PWR-EQMT-OP",
+  "name": "Electric Power Equipment Op",
+  "idol_trades": [
+   "ELECTRIC PWR EQMT OP"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ELECTRIC-PWR-GRNDMAN",
+  "name": "Electric Power Groundman",
+  "idol_trades": [
+   "ELECTRIC PWR GRNDMAN"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ELECTRIC-PWR-LINEMAN",
+  "name": "Electric Power Lineman",
+  "idol_trades": [
+   "ELECTRIC PWR LINEMAN"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ELECTRIC-PWR-TRK-DRV",
+  "name": "Electric Power Truck Driver",
+  "idol_trades": [
+   "ELECTRIC PWR TRK DRV"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ELECTRICIAN",
+  "name": "Electrician",
+  "idol_trades": [
+   "ELECTRICIAN"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ELECTRONIC-SYSTEM-TECH",
+  "name": "Electronic System Tech",
+  "idol_trades": [
+   "ELECTRONIC SYSTEM TECH"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ELEVATOR-CONSTRUCTOR",
+  "name": "Elevator Constructor",
+  "idol_trades": [
+   "ELEVATOR CONSTRUCTOR"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-FENCE-ERECTOR",
+  "name": "Fence Erector",
+  "idol_trades": [
+   "FENCE ERECTOR"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-FLOOR-LAYER",
+  "name": "Floor Layer",
+  "idol_trades": [
+   "FLOOR LAYER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-GLAZIER",
+  "name": "Glazier",
+  "idol_trades": [
+   "GLAZIER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-HEAT-FROST-INSULATOR",
+  "name": "Heat/Frost Insulator",
+  "idol_trades": [
+   "HEAT/FROST INSULATOR"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-IRON-WORKER",
+  "name": "Iron Worker",
+  "idol_trades": [
+   "IRON WORKER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-LABORER-SKILLED",
+  "name": "Laborer, Skilled",
+  "idol_trades": [
+   "LABORER, SKILLED"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-LATHER",
+  "name": "Lather",
+  "idol_trades": [
+   "LATHER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-MACHINERY-MOVER",
+  "name": "Machinery Mover",
+  "idol_trades": [
+   "MACHINERY MOVER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-MACHINIST",
+  "name": "Machinist",
+  "idol_trades": [
+   "MACHINIST"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-MARBLE-FINISHER",
+  "name": "Marble Finisher",
+  "idol_trades": [
+   "MARBLE FINISHER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-MARBLE-MASON",
+  "name": "Marble Mason",
+  "idol_trades": [
+   "MARBLE MASON"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-MARBLE-SETTER",
+  "name": "Marble Setter",
+  "idol_trades": [
+   "MARBLE SETTER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-MATERIAL-TESTER-I",
+  "name": "Material Tester I",
+  "idol_trades": [
+   "MATERIAL TESTER I"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-MATERIALS-TESTER-II",
+  "name": "Materials Tester II",
+  "idol_trades": [
+   "MATERIALS TESTER II"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-MILLWRIGHT",
+  "name": "Millwright",
+  "idol_trades": [
+   "MILLWRIGHT"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-OE-RIVER-1",
+  "name": "OE River 1",
+  "idol_trades": [
+   "OE RIVER 1"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-OE-RIVER-2",
+  "name": "OE River 2",
+  "idol_trades": [
+   "OE RIVER 2"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ORNAMENTAL-IRON-WORKER",
+  "name": "Ornamental Iron Worker",
+  "idol_trades": [
+   "ORNAMENTAL IRON WORKER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-PAINTER",
+  "name": "Painter",
+  "idol_trades": [
+   "PAINTER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-PAINTER-SIGNS",
+  "name": "Painter - Signs",
+  "idol_trades": [
+   "PAINTER - SIGNS"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-PAINTER-OVER-30-FT",
+  "name": "Painter Over 30 Ft.",
+  "idol_trades": [
+   "PAINTER OVER 30 FT."
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-PAINTER-PWR-EQMT",
+  "name": "Painter Power Equipment",
+  "idol_trades": [
+   "PAINTER PWR EQMT"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-PILEDRIVER",
+  "name": "Piledriver",
+  "idol_trades": [
+   "PILEDRIVER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-PIPEFITTER",
+  "name": "Pipefitter",
+  "idol_trades": [
+   "PIPEFITTER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-PLASTERER",
+  "name": "Plasterer",
+  "idol_trades": [
+   "PLASTERER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-PLUMBER",
+  "name": "Plumber",
+  "idol_trades": [
+   "PLUMBER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-ROOFER",
+  "name": "Roofer",
+  "idol_trades": [
+   "ROOFER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-SHEETMETAL-WORKER",
+  "name": "Sheet Metal Worker",
+  "idol_trades": [
+   "SHEETMETAL WORKER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-SIGN-HANGER",
+  "name": "Sign Hanger",
+  "idol_trades": [
+   "SIGN HANGER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-SPRINKLER-FITTER",
+  "name": "Sprinkler Fitter",
+  "idol_trades": [
+   "SPRINKLER FITTER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-STEEL-ERECTOR",
+  "name": "Steel Erector",
+  "idol_trades": [
+   "STEEL ERECTOR"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-STONE-MASON",
+  "name": "Stone Mason",
+  "idol_trades": [
+   "STONE MASON"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-SURVEY-WORKER",
+  "name": "Survey Worker",
+  "idol_trades": [
+   "SURVEY WORKER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-TERRAZZO-FINISHER",
+  "name": "Terrazzo Finisher",
+  "idol_trades": [
+   "TERRAZZO FINISHER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-TERRAZZO-MASON",
+  "name": "Terrazzo Mason",
+  "idol_trades": [
+   "TERRAZZO MASON"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-TERRAZZO-MECHANIC",
+  "name": "Terrazzo Mechanic",
+  "idol_trades": [
+   "TERRAZZO MECHANIC"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-TILE-LAYER",
+  "name": "Tile Layer",
+  "idol_trades": [
+   "TILE LAYER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-TILE-MASON",
+  "name": "Tile Mason",
+  "idol_trades": [
+   "TILE MASON"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-TRAFFIC-SAFETY-WORKER-I",
+  "name": "Traffic Safety Worker I",
+  "idol_trades": [
+   "TRAFFIC SAFETY WORKER I"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-TRAFFIC-SAFETY-WORKER-II",
+  "name": "Traffic Safety Worker II",
+  "idol_trades": [
+   "TRAFFIC SAFETY WORKER II"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-TRUCK-DRIVER",
+  "name": "Truck Driver",
+  "idol_trades": [
+   "TRUCK DRIVER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "T-TUCKPOINTER",
+  "name": "Tuckpointer",
+  "idol_trades": [
+   "TUCKPOINTER"
+  ],
+  "jurisdiction": false
+ },
+ {
+  "key": "OTHER",
+  "name": "Other trades",
+  "full_name": "Any trade IDOL adds that isn't listed here yet",
+  "idol_catch_all": true,
+  "jurisdiction": false
+ }
 ]

@@ -38,13 +38,15 @@ const data = {};
 const ratesLoader = createRatesLoader(getJson);
 const PICK_KEY = "union-map:unions";
 let selected = [];
+const listedKeys = () => data.unions.filter((u) => !u.idol_catch_all).map((u) => u.key);
 const selectedUnions = () => data.unions.filter((u) => selected.includes(u.key));
 
 function saveSelection() {
   try { localStorage.setItem(PICK_KEY, JSON.stringify(selected)); } catch { /* storage blocked: fine */ }
   try {
     const url = new URL(location.href);
-    if (selected.length === data.unions.length) url.searchParams.delete("unions");
+    const defaults = data.unions.filter((u) => u.default).map((u) => u.key).join(",");
+    if (selected.join(",") === defaults) url.searchParams.delete("unions");
     else url.searchParams.set("unions", selected.join(","));
     history.replaceState(null, "", url);
   } catch { /* ignore */ }
@@ -53,12 +55,17 @@ function saveSelection() {
 function buildPicker() {
   let stored = null;
   try { stored = localStorage.getItem(PICK_KEY); } catch { /* ignore */ }
-  selected = pickUnions({ param: new URLSearchParams(location.search).get("unions"), stored, all: data.unions.map((u) => u.key) });
-  $("unionpick-list").innerHTML = data.unions.map((u) =>
-    `<label><input type="checkbox" value="${esc(u.key)}"${selected.includes(u.key) ? " checked" : ""}> ${esc(u.name)}</label>`).join("");
+  const defaults = data.unions.filter((u) => u.default).map((u) => u.key);
+  selected = pickUnions({ param: new URLSearchParams(location.search).get("unions"), stored, all: data.unions.map((u) => u.key), defaults: defaults.length ? defaults : undefined });
+  const box = (u) => `<label title="${esc(u.full_name || u.name)}"><input type="checkbox" value="${esc(u.key)}"${selected.includes(u.key) ? " checked" : ""}> ${esc(u.name)}</label>`;
+  const withLocals = data.unions.filter((u) => u.jurisdiction !== false);
+  const wagesOnly = data.unions.filter((u) => u.jurisdiction === false && !u.idol_catch_all);
+  $("unionpick-list").innerHTML =
+    `<div class="unionpick-h">Union locals + IL wages</div>${withLocals.map(box).join("")}` +
+    (wagesOnly.length ? `<div class="unionpick-h">IL wages only (other trades)</div><div class="unionpick-cols">${wagesOnly.map(box).join("")}</div>` : "");
   $("shade").innerHTML = `<option value="">None</option>` + data.unions.filter((u) => u.jurisdiction !== false).map((u) => `<option value="${esc(u.key)}">${esc(u.name)}</option>`).join("");
   const sync = () => {
-    $("unionpick-label").textContent = pickerLabel(selected, data.unions);
+    $("unionpick-label").textContent = pickerLabel(selected.filter((k) => listedKeys().includes(k)), data.unions.filter((u) => !u.idol_catch_all));
     $("unionpick-list").querySelectorAll("input").forEach((i) => { i.checked = selected.includes(i.value); });
     saveSelection();
     if (current) lookup(current.pt, current.label, current.provider);
@@ -68,11 +75,12 @@ function buildPicker() {
     sync();
   });
   document.querySelectorAll("[data-pick]").forEach((b) => b.addEventListener("click", () => {
-    selected = b.dataset.pick === "all" ? data.unions.map((u) => u.key) : [];
+    selected = b.dataset.pick === "all" ? data.unions.map((u) => u.key)
+      : b.dataset.pick === "default" ? data.unions.filter((u) => u.default).map((u) => u.key) : [];
     sync();
   }));
   document.addEventListener("click", (e) => { if (!$("unionpick").contains(e.target)) $("unionpick").open = false; });
-  $("unionpick-label").textContent = pickerLabel(selected, data.unions);
+  $("unionpick-label").textContent = pickerLabel(selected.filter((k) => listedKeys().includes(k)), data.unions.filter((u) => !u.idol_catch_all));
 }
 const guard = latestGuard();
 let map, marker, outline, shadeLayer, legend;
