@@ -107,7 +107,12 @@ export function renderCards(el, unionResults, rateResults, countyRates, state, m
     else if (state === "IL" && !countyRates) rates = `<div class="rates"><p class="meta">IDOL has no rate schedule listed for this county.</p></div>`;
     else if (state === "IL") rates = lineNote + ratesBlock(rateResults?.[u.key], countyRates, classTextFor(countyRates, u.group, mode));
     else if (state === "IA") rates = `<div class="rates"><p class="meta">Iowa has no state prevailing wage law. Federally funded (Davis-Bacon) projects use federal wage determinations on SAM.gov. ${link("https://sam.gov/wage-determinations", "SAM.gov")}</p></div>`;
-    return `<article class="card"><h3>${esc(u.name)}</h3>${unionBlock(unionResults[u.key])}${rates}</article>`;
+    const work = mode === "highway" ? "Highway / Heavy" : "Building";
+    const title = state === "IL"
+      ? `Illinois Prevailing Wage — ${esc(u.name)} <span class="meta">(${work}${countyRates?.posted ? `, posted ${esc(countyRates.posted)}` : ""})</span>`
+      : "Prevailing Wage";
+    const ratesSection = rates ? `<section class="pw"><h4 class="pw-title">${title}</h4>${rates}</section>` : "";
+    return `<article class="card"><h3>${esc(u.name)}</h3>${unionBlock(unionResults[u.key])}${ratesSection}</article>`;
   }).join("");
 }
 

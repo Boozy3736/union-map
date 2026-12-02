@@ -90,6 +90,10 @@ a { color: var(--accent); }
 .badge.Unknown { background: var(--bad-bg); color: var(--bad-ink); }
 .flag { font-size: 13px; padding: 6px 8px; border-radius: 6px; margin: 6px 0; background: var(--info-bg); color: var(--info-ink); }
 
+.pw { margin-top: 12px; padding-top: 10px; border-top: 2px solid var(--line); }
+.pw-title { font-size: 14px; margin: 0 0 2px; }
+.pw-title .meta { font-weight: 400; }
+.pw .rates { margin-top: 4px; }
 .rates { margin-top: 10px; }
 .rates h4 { font-size: 13px; margin: 8px 0 4px; }
 table { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
