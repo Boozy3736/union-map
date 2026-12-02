@@ -1,7 +1,7 @@
 {
 "posted":"2026-11-18",
 "folder":"20261118",
-"parser_version":2,
+"parser_version":3,
 "index_url":"https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html",
 "regions_changed":[
 "Macoupin",
@@ -386,7 +386,10 @@
 "CARPENTERS AND PILEDRIVERS (NORTH)":"The area north of Route 108, running east to Route 55, then north to Routes 48/127, east following Route 48 from Raymond to Harvel.",
 "ELECTRICIANS (EAST)":"Townships of Audubon, East Fork, Fillmore, Irving, Nikomis, Roundtree, South Fillmore and Witt.",
 "ELECTRICIANS (NW)":"Townships of Bois D'Arc, Pitman, and Harvel (Northern projection).",
-"ELECTRICIANS (SW)":"Townships of Zanesville, Raymond, North and South Litchfield, Butler Grove, Hillsboro, Walshville and Grishman. ELECTRONIC SYSTEMS TECHNICIAN (EAST) \u2013 The entirety of Montgomery County except for the portions defined as the Southwest and Northwest regions. ELECTRONIC SYSTEMS TECHNICIAN (NORTHWEST) \u2013 Townships of Bois D'Arc, Pitman, and Harvel. ELECTRONIC SYSTEMS TECHNICIAN (SOUTHWEST) \u2013 Townships of Zanesville, Raymond, North and South Litchfield, Butler Grove, Hillsboro, Walshville and Grisham.",
+"ELECTRICIANS (SW)":"Townships of Zanesville, Raymond, North and South Litchfield, Butler Grove, Hillsboro, Walshville and Grishman.",
+"ELECTRONIC SYSTEMS TECHNICIAN (EAST)":"The entirety of Montgomery County except for the portions defined as the Southwest and Northwest regions.",
+"ELECTRONIC SYSTEMS TECHNICIAN (NORTHWEST)":"Townships of Bois D'Arc, Pitman, and Harvel.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTHWEST)":"Townships of Zanesville, Raymond, North and South Litchfield, Butler Grove, Hillsboro, Walshville and Grisham.",
 "ELECTRIC POWER LINEMAN, GROUNDMAN, EQUIPMENT OPERATOR, TRUCK DRIVER (NE)":"Entire county except Butler Grove, Grisham, Hillsboro, North and South Litchfield, Raymond, Walshville, and Zanesville Townships.",
 "IRONWORKERS (NORTH)":"That part of the county north of a diagonal line through Taylor Springs and Chapman.",
 "PLUMBERS & PIPEFITTERS (SW)":"That part of the county South and West of Route 127.",
@@ -497,6 +500,10 @@
 "pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/McLean.pdf",
 "hash":"2d5ec1b115cf7d18bde19b31df4ce7e3fd820e810bb2ada4e634ad70b522fc1e",
 "regions":{
+"ELECTRICIAN (EAST)":"Townships of Cropsey, Anchor, Cheneys Grove, and Ballflower",
+"ELECTRICIAN (WEST)":"The entirety of McLean County except for the portions defined as the East region.",
+"ELECTRONIC SYSTEMS TECHINICIAN (EAST)":"Townships of Cropsey, Anchor, Cheneys Grove, and Ballflower",
+"ELECTRONIC SYSTEMS TECHINICIAN (WEST)":"The entirety of McLean County except for the portions defined as the East region.",
 "FENCE ERECTOR":"See Ironworkers.",
 "IRONWORKERS (EAST)":"That part of the county East of a diagonal line from Heyworth to a point half way between Chenoa and Weston.",
 "TEAMSTERS (NORTH)":"North of a straight line starting on the west side where Route 24 crosses McClean County line in a southeasterly direction to the most south-southwestern corner of Livingston County."
@@ -576,7 +583,24 @@
 "regions":{
 "BRICKLAYERS (SOUTH)":"Approximately the Southern 1/3 of the county including Hornsby (approx.).",
 "CARPENTERS & PILEDRIVERS (NORTH)":"North of Route 108.",
-"ELECTRICIAN (NORTH)":"Townships of Scottsville, North Palmyra, North Otter, Virden, Girard, Barr, South Palmyra, South Otter and Nilwood. ELECTRICIAN (SOUTHWEST) \u2013 Township of Brighton. ELECTRICIAN (SOUTHEAST) \u2013 The entirety of Macoupin County except for the portions defined as the North region and Southwest region. ELECTRONIC SYSTEMS TECHNICIAN (NORTH) \u2013 Townships of Scottsville, North Palmyra, North Otter, Virden, Girard, Barr, South Palmyra, South Otter and Nilwood. ELECTRONIC SYSTEMS TECHNICIAN (SOUTHWEST) \u2013 Township of Brighton. ELECTRONIC SYSTEMS TECHNICIAN (SOUTHEAST) \u2013 The entirety of Macoupin County except for the portions defined as the North region and Southwest region. ELECTRIC POWER LINEMAN (NORTH) \u2013 The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships. ELECTRIC POWER LINEMAN (SOUTHWEST) \u2013 Township of Brighton. ELECTRIC POWER LINEMAN (SOUTHEAST) \u2013 The entirety of Macoupin County except for the portions defined as the North region and Southwest region. ELECTRIC POWER EQUIPMENT OPERATOR (NORTH) \u2013 The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships. ELECTRIC POWER EQUIPMENT OPERATOR (SOUTHWEST) \u2013 Township of Brighton. ELECTRIC POWER EQUIPMENT OPERATOR (SOUTHEAST) \u2013 The entirety of Macoupin County except for the portions defined as the North region and Southwest region. ELECTRIC POWER GROUNDMAN (NORTH) \u2013 The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships. ELECTRIC POWER GROUNDMAN (SOUTHWEST) \u2013 Township of Brighton. ELECTRIC POWER GROUNDMAN (SOUTHEAST) \u2013 The entirety of Macoupin County except for the portions defined as the North region and Southwest region. ELECTRIC POWER TRUCK DRIVER (NORTH) \u2013 The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships. ELECTRIC POWER TRUCK DRIVER (SOUTHWEST) \u2013 Township of Brighton. ELECTRIC POWER TRUCK DRIVER (SOUTHEAST) \u2013 The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRICIAN (NORTH)":"Townships of Scottsville, North Palmyra, North Otter, Virden, Girard, Barr, South Palmyra, South Otter and Nilwood.",
+"ELECTRICIAN (SOUTHWEST)":"Township of Brighton.",
+"ELECTRICIAN (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRONIC SYSTEMS TECHNICIAN (NORTH)":"Townships of Scottsville, North Palmyra, North Otter, Virden, Girard, Barr, South Palmyra, South Otter and Nilwood.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTHWEST)":"Township of Brighton.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRIC POWER LINEMAN (NORTH)":"The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships.",
+"ELECTRIC POWER LINEMAN (SOUTHWEST)":"Township of Brighton.",
+"ELECTRIC POWER LINEMAN (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRIC POWER EQUIPMENT OPERATOR (NORTH)":"The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships.",
+"ELECTRIC POWER EQUIPMENT OPERATOR (SOUTHWEST)":"Township of Brighton.",
+"ELECTRIC POWER EQUIPMENT OPERATOR (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRIC POWER GROUNDMAN (NORTH)":"The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships.",
+"ELECTRIC POWER GROUNDMAN (SOUTHWEST)":"Township of Brighton.",
+"ELECTRIC POWER GROUNDMAN (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
+"ELECTRIC POWER TRUCK DRIVER (NORTH)":"The portion of Macoupin County North of Bird, Carlinville, Shaws Point, and Western Mount Townships.",
+"ELECTRIC POWER TRUCK DRIVER (SOUTHWEST)":"Township of Brighton.",
+"ELECTRIC POWER TRUCK DRIVER (SOUTHEAST)":"The entirety of Macoupin County except for the portions defined as the North region and Southwest region.",
 "GLAZIER (SOUTH)":"South of Highway 108.",
 "IRONWORKERS (SOUTH)":"That part of the county South of a diagonal line between Rockbridge (Greene County) and Litchfield (Montgomery County).",
 "PLUMBERS AND PIPEFITTERS (NORTH)":"That part of the county North of Route 108."
@@ -611,7 +635,8 @@
 "hash":"ae4301403e0615f20a21502bd92162e5152a2574cb0b9900a16654e335a4b1df",
 "regions":{
 "ELECTRICIAN (SOUTH)":"Townships of Lynchburg, Bath, Kilbourne, Crane Creek, Salt Creek and Mason.",
-"ELECTRONIC SYSTEMS TECHNICIAN (SOUTH)":"Townships of Lynchburg, Bath, Kilbourne, Crane Creek, Salt Creek and Mason. ELECTRONIC SYSTEMS TECHNICIAN (NORTH) \u2013 The entirety of Mason County except for the portions defined as the South region.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTH)":"Townships of Lynchburg, Bath, Kilbourne, Crane Creek, Salt Creek and Mason.",
+"ELECTRONIC SYSTEMS TECHNICIAN (NORTH)":"The entirety of Mason County except for the portions defined as the South region.",
 "IRONWORKERS (NORTH)":"That part of the county North including the towns of Easton and Teheran.",
 "PLUMBERS & PIPEFITTERS (SOUTH)":"That part of the county South of Rt. 136 including the City of Havana."
 }
