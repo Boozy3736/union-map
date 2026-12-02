@@ -206,9 +206,33 @@ def main():
     idol_regions = {c: v["regions"] for c, v in rates["counties"].items()}
     union_feats, wage_feats = build_splits(specs, ctx, idol_regions)
     l150 = kml_to_features(sorted((ROOT / "sources" / "local150").glob("D*.kml")))
-    for name, feats in (("special_areas.geojson", l150 + union_feats), ("wage_regions.geojson", wage_feats)):
+    shade = shade_remainders(l150 + union_feats, ctx)
+    for name, feats in (("special_areas.geojson", l150 + union_feats), ("wage_regions.geojson", wage_feats),
+                        ("shade_remainders.geojson", shade)):
         (DATA / name).write_text(json.dumps({"type": "FeatureCollection", "features": feats}, separators=(",", ":")), encoding="utf-8")
-    print(f"{len(l150) + len(union_feats)} special areas, {len(wage_feats)} wage regions")
+    print(f"{len(l150) + len(union_feats)} special areas, {len(wage_feats)} wage regions, {len(shade)} shade remainders")
+
+
+def shade_remainders(special_feats: list, ctx: Ctx) -> list:
+    """For map shading: each county minus the union's special areas (per mode), so county
+    colors and special-area colors don't overlap. Only counties touched by a special area."""
+    out = []
+    for union in sorted({f["properties"]["union"] for f in special_feats}):
+        for mode in ("building", "highway"):
+            areas = unary_union([shape(f["geometry"]).buffer(0) for f in special_feats
+                                 if f["properties"]["union"] == union and f["properties"]["mode"] in (mode, "both")])
+            if areas.is_empty:
+                continue
+            for (state, county), g in ctx.counties.items():
+                if g.intersection(areas).area < 1e-6:
+                    continue
+                rem = g.difference(areas)
+                geom = mapping(rem.simplify(0.0003, preserve_topology=True)) if not rem.is_empty else {"type": "Polygon", "coordinates": []}
+                if geom["type"] == "GeometryCollection":
+                    polys = [p for p in rem.geoms if p.geom_type in ("Polygon", "MultiPolygon")]
+                    geom = mapping(unary_union(polys)) if polys else {"type": "Polygon", "coordinates": []}
+                out.append({"type": "Feature", "properties": {"union": union, "mode": mode, "state": state, "county": county}, "geometry": geom})
+    return out
 
 
 if __name__ == "__main__":

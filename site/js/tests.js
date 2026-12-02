@@ -185,27 +185,23 @@ await test("tradeGroup", () => {
 });
 
 // ---------- geocode ----------
-await test("geocodeAddress falls back to Nominatim when Census fails", async () => {
+await test("geocodeAddress uses OpenStreetMap only (Census blocks browsers via CORS)", async () => {
   const calls = [];
   const fakeFetch = async (url) => {
     calls.push(url);
-    if (url.includes("census.gov")) throw new TypeError("Failed to fetch");
     return { ok: true, json: async () => [{ lat: "41.5", lon: "-90.5", display_name: "Moline" }] };
   };
   const r = await geocodeAddress("619 16th St Moline IL", fakeFetch);
   eq([r.lat, r.lon, r.provider], [41.5, -90.5, "OpenStreetMap"]);
-  eq(calls.length, 2);
+  eq([calls.length, calls[0].startsWith("https://nominatim.openstreetmap.org/")], [1, true]);
 });
 
-await test("geocodeAddress uses Census when it answers", async () => {
-  const fakeFetch = async () => ({ ok: true, json: async () => ({ result: { addressMatches: [{ coordinates: { x: -90.5, y: 41.5 }, matchedAddress: "619 16TH ST, MOLINE, IL" }] } }) });
-  const r = await geocodeAddress("619 16th St Moline IL", fakeFetch);
-  eq([r.lon, r.provider], [-90.5, "U.S. Census"]);
+await test("geocodeAddress returns null on network failure", async () => {
+  eq(await geocodeAddress("x", async () => { throw new TypeError("Failed to fetch"); }), null);
 });
 
 await test("geocodeAddress returns null when nothing matches", async () => {
-  const fakeFetch = async (url) => ({ ok: true, json: async () => (url.includes("census.gov") ? { result: { addressMatches: [] } } : []) });
-  eq(await geocodeAddress("nowhere", fakeFetch), null);
+  eq(await geocodeAddress("nowhere", async () => ({ ok: true, json: async () => [] })), null);
 });
 
 // ---------- report ----------

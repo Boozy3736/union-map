@@ -1,0 +1,173 @@
+// Page wiring: load data, map, search, render.
+import { parseCsv, decodeText } from "./js/csv.js";
+import { locateCounty, resolveUnion, resolveRates, UNIONS } from "./js/lookup.js";
+import { geocodeAddress } from "./js/geocode.js";
+import { renderPlace, renderCards, renderAllTrades, banner, colorFor, esc } from "./js/ui.js";
+
+const UNION_DATA_DATE = "2026-12-02";
+const $ = (id) => document.getElementById(id);
+const banners = $("banners");
+
+async function getJson(path) {
+  const r = await fetch(path, { cache: "no-cache" });
+  if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  return r.json();
+}
+async function getCsv(path) {
+  const r = await fetch(path, { cache: "no-cache" });
+  if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  const { rows, errors } = parseCsv(decodeText(await r.arrayBuffer()));
+  if (errors.length) {
+    banner(banners, "warn", `Some rows in <code>${esc(path.split("/").pop())}</code> could not be read and were skipped: ` +
+      errors.map((e) => `line ${e.line} (${esc(e.reason)})`).join(", "));
+  }
+  return rows;
+}
+
+const data = {};
+const rateCache = new Map();
+let map, marker, outline, shadeLayer, legend;
+let current = null; // {pt, label, provider}
+
+function mode() { return document.querySelector('input[name="mode"]:checked').value; }
+
+async function countyRates(county) {
+  if (!data.ratesIndex?.counties?.[county]) return null;
+  if (!rateCache.has(county)) rateCache.set(county, getJson(`data/rates/${encodeURIComponent(county)}.json`).catch(() => null));
+  return rateCache.get(county);
+}
+
+async function lookup(pt, label, provider) {
+  current = { pt, label, provider };
+  const place = locateCounty(pt, data.counties);
+  if (marker) marker.remove();
+  marker = L.marker([pt[1], pt[0]]).addTo(map);
+  if (outline) { outline.remove(); outline = null; }
+  if (!place) {
+    renderPlace($("place"), { outside: true, label });
+    $("cards").innerHTML = "";
+    $("alltrades").innerHTML = "";
+    return;
+  }
+  const cf = data.counties.features.find((f) => f.properties.state === place.state && f.properties.county === place.county);
+  outline = L.geoJSON(cf, { style: { color: "#1f5fae", weight: 2, fill: false }, interactive: false }).addTo(map);
+  renderPlace($("place"), { place, label, provider });
+  const m = mode();
+  const unions = Object.fromEntries(UNIONS.map((u) => [u.key, resolveUnion(pt, place, u.key, m, data)]));
+  let rates = null, cr = null;
+  if (place.state === "IL") {
+    cr = await countyRates(place.county);
+    rates = Object.fromEntries(UNIONS.map((u) => [u.key, cr ? resolveRates(pt, place, u.group, m, cr, data) : { status: "none", regions: [] }]));
+  }
+  renderCards($("cards"), unions, rates, cr, place.state, m);
+  renderAllTrades($("alltrades"), cr, m);
+}
+
+async function search(q) {
+  $("place").innerHTML = `<p class="hint">Looking up “${esc(q)}”…</p>`;
+  const hit = await geocodeAddress(q);
+  if (!hit) {
+    $("place").innerHTML = `<h2>Address not found</h2><p>Try a nearby intersection or city, or click the map.</p>`;
+    $("cards").innerHTML = ""; $("alltrades").innerHTML = "";
+    return;
+  }
+  map.setView([hit.lat, hit.lon], Math.max(map.getZoom(), 10));
+  await lookup([hit.lon, hit.lat], hit.label, hit.provider);
+}
+
+// ---------- territory shading ----------
+let remainders = null;
+async function shade(unionKey) {
+  if (shadeLayer) { shadeLayer.remove(); shadeLayer = null; }
+  if (legend) { legend.remove(); legend = null; }
+  if (!unionKey) return;
+  const m = mode();
+  if (!remainders) {
+    try { remainders = await getJson("data/shade_remainders.geojson"); } catch { remainders = { features: [] }; }
+  }
+  const remain = new Map(remainders.features.filter((f) => f.properties.union === unionKey && f.properties.mode === m)
+    .map((f) => [`${f.properties.state}|${f.properties.county}`, f.geometry]));
+  const countyShapes = {
+    type: "FeatureCollection",
+    features: data.counties.features.map((f) => {
+      const g = remain.get(`${f.properties.state}|${f.properties.county}`);
+      return g ? { ...f, geometry: g } : f;
+    }),
+  };
+  const label = (f) => {
+    const { state, county } = f.properties;
+    let rows = data.assignments.filter((r) => r.union === unionKey && r.state === state && r.county === county && (r.mode === m || r.mode === "both"));
+    if (rows.some((r) => r.mode === m)) rows = rows.filter((r) => r.mode === m);
+    const locals = [...new Set(rows.map((r) => r.local))];
+    if (!locals.length) return null;
+    if (locals.length > 1) return "Split/overlap";
+    return locals[0];
+  };
+  const areas = data.specialAreas.features.filter((f) => f.properties.union === unionKey && (f.properties.mode === m || f.properties.mode === "both"));
+  const countyLabels = new Map(countyShapes.features.filter((f) => f.geometry.coordinates.length).map((f) => [f, label(f)]));
+  const colors = colorFor([...countyLabels.values(), ...areas.map((f) => f.properties.local)].filter(Boolean));
+  const style = (lab) => ({ color: "#ffffff", weight: 0.6, fillColor: colors.get(lab) || "#cccccc", fillOpacity: lab ? 0.45 : 0 });
+  shadeLayer = L.layerGroup([
+    L.geoJSON({ type: "FeatureCollection", features: [...countyLabels.keys()] }, { style: (f) => style(countyLabels.get(f)), interactive: false }),
+    L.geoJSON({ type: "FeatureCollection", features: areas }, { style: (f) => ({ ...style(f.properties.local), weight: 1.2, color: "#333" }), interactive: false }),
+  ]).addTo(map);
+  if (outline) outline.bringToFront?.();
+  const used = [...new Set([...countyLabels.values(), ...areas.map((f) => f.properties.local)].filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+  legend = L.control({ position: "topright" });
+  legend.onAdd = () => {
+    const d = L.DomUtil.create("div", "legend");
+    d.innerHTML = used.map((l) => `<div><span class="sw" style="background:${colors.get(l)}"></span>${esc(l)}</div>`).join("");
+    L.DomEvent.disableScrollPropagation(d);
+    return d;
+  };
+  legend.addTo(map);
+}
+
+// ---------- init ----------
+async function init() {
+  map = L.map("map", { zoomControl: true }).setView([41.51, -90.53], 9);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  }).addTo(map);
+  map.on("click", (e) => lookup([e.latlng.lng, e.latlng.lat], `Map point ${e.latlng.lat.toFixed(5)}, ${e.latlng.lng.toFixed(5)}`, ""));
+
+  try {
+    const [counties, specialAreas, wageRegions, assignments, locals] = await Promise.all([
+      getJson("data/counties.geojson"), getJson("data/special_areas.geojson"), getJson("data/wage_regions.geojson"),
+      getCsv("data/assignments.csv"), getCsv("data/locals.csv"),
+    ]);
+    Object.assign(data, { counties, specialAreas, wageRegions, assignments, locals });
+  } catch (e) {
+    banner(banners, "bad", `The map data could not be loaded (${esc(e.message)}). Please try again later.`);
+    return;
+  }
+  try { data.ratesIndex = await getJson("data/il_rates.json"); } catch { data.ratesIndex = null; }
+  try { data.ratesStatus = await getJson("data/rates_status.json"); } catch { data.ratesStatus = null; }
+
+  const posted = data.ratesIndex?.posted;
+  const st = data.ratesStatus;
+  if (st && st.latest_index_folder && st.published_folder && st.latest_index_folder !== st.published_folder) {
+    banner(banners, "warn", `IDOL posted newer prevailing wage rates (${esc(st.latest_index_folder)}) that are not loaded here yet — see the county PDF on the ${'<a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL site</a>'}.`);
+  }
+  const dates = `Union data as of ${UNION_DATA_DATE}` + (posted ? ` · IL rates posted ${posted}` : "") +
+    (st?.last_checked ? ` · rates last checked ${st.last_checked.slice(0, 10)}` : "");
+  $("foot").innerHTML = `${esc(dates)} · <a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL prevailing rates</a>`;
+  $("disc-dates").textContent = dates + ".";
+
+  $("search").addEventListener("submit", (e) => { e.preventDefault(); search($("q").value.trim()); });
+  document.querySelectorAll('input[name="mode"]').forEach((r) => r.addEventListener("change", () => {
+    if (current) lookup(current.pt, current.label, current.provider);
+    shade($("shade").value);
+  }));
+  $("shade").addEventListener("change", (e) => shade(e.target.value));
+  $("disc-toggle").addEventListener("click", (e) => {
+    const full = $("disc-full");
+    full.hidden = !full.hidden;
+    e.target.setAttribute("aria-expanded", String(!full.hidden));
+  });
+  const q = new URLSearchParams(location.search).get("q");
+  if (q) { $("q").value = q; search(q); }
+}
+
+init();

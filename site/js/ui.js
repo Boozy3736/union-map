@@ -1,0 +1,115 @@
+// Rendering helpers. All text from data files is escaped.
+import { UNIONS } from "./lookup.js";
+
+export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const money = (n) => (n == null ? "" : n.toFixed(2));
+const badge = (c) => `<span class="badge ${esc(c)}">${esc(c)}</span>`;
+const link = (url, text) => (url && /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>` : "");
+const REGION_NAMES = { N: "North", S: "South", E: "East", W: "West", NE: "Northeast", NW: "Northwest", SE: "Southeast", SW: "Southwest", All: "Whole county" };
+
+function contactLine(info) {
+  if (!info) return "";
+  const bits = [info.name_city, info.address, info.phone].filter(Boolean).map(esc);
+  const web = link(info.website, "website");
+  return `<div class="meta">${bits.join(" · ")}${web ? (bits.length ? " · " : "") + web : ""}</div>`;
+}
+
+export function renderPlace(el, p) {
+  if (p.outside) {
+    el.innerHTML = `<h2>Outside Illinois/Iowa coverage</h2><p>${esc(p.label)}</p><p>This tool covers Illinois and Iowa only.</p>`;
+    return;
+  }
+  el.innerHTML = `<h2>${esc(p.place.county)} County, ${esc(p.place.state)}</h2>
+    <p>${esc(p.label)}${p.provider ? ` <span class="meta">(located by ${esc(p.provider)})</span>` : ""}</p>`;
+}
+
+function unionBlock(res) {
+  if (res.status === "unknown") {
+    const m = res.matches[0];
+    const c = m?.contactInfo;
+    const who = c ? `${esc(c.local)}${c.phone ? " " + esc(c.phone) : ""}` : "the union";
+    return `<div class="match"><div class="local">Unknown ${badge("Unknown")}</div>
+      <p class="note">Unknown — call ${who}.</p>${m?.note ? `<p class="note">${esc(m.note)}</p>` : ""}
+      ${c ? contactLine(c) : ""}${m?.source ? `<div class="meta">${link(m.source, "Source")}</div>` : ""}</div>`;
+  }
+  const flag = res.status === "split"
+    ? `<div class="flag">Split/overlap — confirm. More than one local is listed for this spot.</div>` : "";
+  return flag + res.matches.map((m) => `<div class="match">
+      <div class="local">${esc(m.local)} ${badge(m.confidence)}</div>
+      ${contactLine(m.info)}
+      ${m.note ? `<p class="note">${esc(m.note)}</p>` : ""}
+      ${m.contactInfo ? `<div class="meta">Who to call: ${esc(m.contactInfo.local)}${m.contactInfo.phone ? " " + esc(m.contactInfo.phone) : ""}</div>` : ""}
+      ${m.source ? `<div class="meta">${link(m.source, "Source")}</div>` : ""}
+    </div>`).join("");
+}
+
+const total = (r) => r.base + r.hw + r.pension + r.vac + r.trng + (r.other_ins || 0);
+
+export function ratesTable(rows, withTrade = false) {
+  const head = `<tr>${withTrade ? "<th>Trade</th><th>Rg</th><th>Type</th>" : ""}<th>${withTrade ? "C" : "Class"}</th><th>Base</th><th>Foreman</th><th>H/W</th><th>Pension</th><th>Vac</th><th>Trng</th><th>Other</th><th>Total pkg</th></tr>`;
+  const body = rows.map((r) => `<tr>${withTrade ? `<td>${esc(r.trade)}</td><td>${esc(r.region)}</td><td>${esc(r.type)}</td>` : ""}
+    <td>${withTrade ? esc(r.cls ?? "") : esc(r.cls ? "Class " + r.cls : r.trade)}</td><td>${money(r.base)}</td><td>${money(r.foreman)}</td>
+    <td>${money(r.hw)}</td><td>${money(r.pension)}</td><td>${money(r.vac)}</td><td>${money(r.trng)}</td><td>${money(r.other_ins)}</td><td>${money(total(r))}</td></tr>`).join("");
+  return `<div class="tablewrap"><table><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+}
+
+function ratesBlock(rr, countyRates, classText) {
+  if (!rr || rr.status === "none") return `<div class="rates"><p class="meta">No IDOL rate listed for this trade and type of work.</p></div>`;
+  const why = {
+    "near-boundary": "This spot is within about a mile of a wage-region line, so every region's rate is shown. Check which applies.",
+    "not-drawn": "This county is split into wage regions that aren't drawn on this map. Check which applies using the state's description.",
+    "definition-changed": "IDOL changed this county's region description since the map lines were drawn. Every region is shown until the lines are reviewed.",
+    "outside-drawn": "This county is split into wage regions. Check which applies.",
+  }[rr.reason];
+  const regs = rr.regions.map((g) => `${rr.regions.length > 1 || g.region !== "All" ? `<h4>${esc(REGION_NAMES[g.region] || g.region)} region ${g.region !== "All" ? badge(g.confidence) : ""}</h4>` : ""}${ratesTable(g.rows)}`).join("");
+  const def = rr.regions[0]?.definition;
+  return `<div class="rates">
+    ${why ? `<div class="flag">${esc(why)}</div>` : ""}
+    ${regs}
+    ${def ? `<details><summary>State's region description</summary><p class="deftext">${esc(def)}</p></details>` : ""}
+    ${classText ? `<details><summary>Class descriptions</summary><p class="deftext">${esc(classText)}</p></details>` : ""}
+    <div class="meta">${link(countyRates.pdf, "IDOL county rate schedule (PDF)")} · Total pkg = base + H/W + pension + vacation + training + other.</div>
+  </div>`;
+}
+
+const CLASS_KEYS = { "OPERATING ENGINEER": "OPERATING ENGINEER", LABORER: "LABORER", CARPENTER: "CARPENTER", "CEMENT MASON": "CEMENT MASON" };
+
+function classTextFor(countyRates, group, mode) {
+  const want = mode === "highway" ? /HIGHWAY|HEAVY/ : /BUILDING/;
+  const entries = Object.entries(countyRates?.class_text || {}).filter(([k]) => k.includes(CLASS_KEYS[group]));
+  const pick = entries.filter(([k]) => want.test(k));
+  return (pick.length ? pick : entries).map(([k, v]) => `${k} — ${v}`).join("\n\n");
+}
+
+export function renderCards(el, unionResults, rateResults, countyRates, state, mode) {
+  el.innerHTML = UNIONS.map((u) => {
+    let rates = "";
+    if (state === "IL") rates = ratesBlock(rateResults?.[u.key], countyRates, classTextFor(countyRates, u.group, mode));
+    else if (state === "IA") rates = `<div class="rates"><p class="meta">Iowa has no state prevailing wage law. Federally funded (Davis-Bacon) projects use federal wage determinations on SAM.gov. ${link("https://sam.gov/wage-determinations", "SAM.gov")}</p></div>`;
+    return `<article class="card"><h3>${esc(u.name)}</h3>${unionBlock(unionResults[u.key])}${rates}</article>`;
+  }).join("");
+}
+
+export function renderAllTrades(el, countyRates, mode) {
+  if (!countyRates) { el.innerHTML = ""; return; }
+  const types = mode === "highway" ? ["HWY", "ALL"] : ["BLD", "ALL"];
+  const rows = countyRates.rows.filter((r) => types.includes(r.type));
+  el.innerHTML = `<details class="card"><summary>All trades in ${esc(countyRates.county)} County (${mode === "highway" ? "highway/heavy" : "building"})</summary>${ratesTable(rows, true)}</details>`;
+}
+
+export function banner(container, kind, html) {
+  const d = document.createElement("div");
+  d.className = `banner ${kind}`;
+  d.innerHTML = html;
+  container.appendChild(d);
+}
+
+const PALETTE = ["#4e79a7", "#f28e2b", "#59a14f", "#e15759", "#76b7b2", "#edc948", "#b07aa1", "#ff9da7", "#9c755f", "#bab0ac",
+  "#1f77b4", "#2ca02c", "#d62728", "#9467bd", "#8c564b", "#17becf", "#bcbd22", "#7f7f7f"];
+export function colorFor(locals) {
+  const sorted = [...new Set(locals)].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+  const map = new Map(sorted.map((l, i) => [l, PALETTE[i % PALETTE.length]]));
+  map.set("Split/overlap", "#8a8a8a");
+  map.set("Unknown", "#f4c2c7");
+  return map;
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Union Jurisdiction Lookup</title>
+<meta name="description" content="Look up the Operating Engineers, Laborers, Carpenters and Cement Masons union locals for an Illinois or Iowa address, with current Illinois prevailing wage rates. Reference only.">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>Union Jurisdiction Lookup</h1>
+    <p class="sub">Illinois &amp; Iowa · Operating Engineers, Laborers, Carpenters, Cement Masons · IL prevailing wages</p>
+  </div>
+  <form id="search" class="search" autocomplete="off">
+    <label class="sr-only" for="q">Job site address</label>
+    <input id="q" name="q" type="search" placeholder="Job site address, e.g. 619 16th St, Moline, IL" required>
+    <button type="submit">Look up</button>
+  </form>
+  <div class="mode" role="radiogroup" aria-label="Type of work">
+    <label><input type="radio" name="mode" value="building" checked> Building</label>
+    <label><input type="radio" name="mode" value="highway"> Highway / Heavy</label>
+  </div>
+  <a class="fullscreen" href="./" target="_blank" rel="noopener">Open full screen ↗</a>
+</header>
+
+<div id="banners"></div>
+
+<main class="layout">
+  <section class="mapwrap">
+    <div id="map" aria-label="Map. Click anywhere to look up that spot."></div>
+    <div class="shade">
+      <label for="shade">Shade territories for</label>
+      <select id="shade">
+        <option value="">None</option>
+        <option value="IUOE">Operating Engineers</option>
+        <option value="LIUNA">Laborers</option>
+        <option value="UBC">Carpenters</option>
+        <option value="OPCMIA">Cement Masons</option>
+      </select>
+    </div>
+  </section>
+
+  <section class="panel" aria-live="polite">
+    <div id="place" class="place">
+      <p class="hint">Enter a job site address, or click anywhere on the map.</p>
+    </div>
+    <div id="cards"></div>
+    <div id="alltrades"></div>
+    <div class="disclaimer">
+      <p><strong>Reference only.</strong> Not a jurisdiction determination. Confirm with the local.
+        <button type="button" class="linklike" id="disc-toggle" aria-expanded="false" aria-controls="disc-full">Full disclaimer</button></p>
+      <div id="disc-full" hidden>
+        <p>This tool is provided for general reference only. Union jurisdiction information was compiled from publicly available sources (union websites and maps, collective bargaining agreements and other public records) and may be incomplete, out of date, approximate or wrong. Areas marked “Likely” or “Approximate” are interpretations, and “Unknown” means no reliable public source was found.</p>
+        <p>Nothing on this page is legal advice or a determination of union jurisdiction, and using it does not create any obligation or relationship.</p>
+        <p>Illinois prevailing wage rates are taken from the Illinois Department of Labor’s published county schedules. The official IDOL schedule and the rates in your contract documents control; you are responsible for paying the correct rates.</p>
+        <p>Always confirm jurisdiction with the union local, and rates with IDOL, before bidding, hiring or paying workers.</p>
+        <p>Centennial Contractors of the Quad Cities, Inc. makes no warranty of any kind and is not liable for any loss or damage arising from use of, or reliance on, this information.</p>
+        <p id="disc-dates"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="foot"></footer>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

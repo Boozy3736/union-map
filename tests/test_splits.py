@@ -90,3 +90,31 @@ def test_no_overlaps_within_county_and_group():
     for key, geoms in groups.items():
         for a, b in itertools.combinations(geoms, 2):
             assert a.intersection(b).area < 0.01 * min(a.area, b.area), key
+
+
+SHADE = json.loads((DATA / "shade_remainders.geojson").read_text(encoding="utf-8"))
+COUNTIES = {(f["properties"]["state"], f["properties"]["county"]): shape(f["geometry"])
+            for f in json.loads((DATA / "counties.geojson").read_text(encoding="utf-8"))["features"]}
+
+
+def remainder(union, mode, state, county):
+    hits = [f for f in SHADE["features"] if f["properties"] == {"union": union, "mode": mode, "state": state, "county": county}]
+    assert len(hits) <= 1
+    return shape(hits[0]["geometry"]) if hits else None
+
+
+def test_shade_remainder_partial_county():
+    r = remainder("IUOE", "building", "IL", "Henry")
+    frac = r.area / COUNTIES[("IL", "Henry")].area
+    assert 0.35 < frac < 0.65, frac
+    assert r.contains(Point(-89.925, 41.245))  # Kewanee is outside Local 150
+
+
+def test_shade_remainder_fully_covered_county_is_empty():
+    r = remainder("IUOE", "building", "IL", "Rock Island")
+    assert r is not None and r.area < 0.001 * COUNTIES[("IL", "Rock Island")].area
+
+
+def test_shade_remainder_mode_specific():
+    assert remainder("OPCMIA", "highway", "IL", "Montgomery") is not None
+    assert remainder("OPCMIA", "building", "IL", "Montgomery") is None  # no building special area there
