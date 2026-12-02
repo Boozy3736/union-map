@@ -59,3 +59,21 @@ def test_rows_overridden_by_drawn_area_are_flagged(tmp_path):
     out.write_text(text + ("" if text.endswith("\n") else "\n") + row, encoding="utf-8")
     errs = validate(out, L, C)
     assert any("IA/Clinton" in e and "no effect" in e for e in errs), errs
+
+
+def _rows(union, state, county):
+    from tools.validate_data import read_csv
+    return sorted((r["mode"], r["local"], r["confidence"]) for r in read_csv(A)
+                  if (r["union"], r["state"], r["county"]) == (union, state, county))
+
+
+def test_local18_rate_sheets_2026_applied():
+    assert _rows("OPCMIA", "IL", "Henry") == [("both", "Local 18 / Area 158", "Confirmed")]
+    assert _rows("OPCMIA", "IL", "Stark") == [("both", "Local 18 / Area 158", "Confirmed")]
+    assert _rows("OPCMIA", "IL", "Rock Island") == [("both", "Local 18 / Area 544", "Confirmed")]
+    assert _rows("OPCMIA", "IA", "Scott") == [("both", "Local 18 / Area 544", "Confirmed")]
+    for c in ("Cedar", "Louisa", "Muscatine", "Washington"):
+        assert ("building", "Local 18 / Area 544", "Confirmed") in _rows("OPCMIA", "IA", c), c
+        assert [m for m, *_ in _rows("OPCMIA", "IA", c)] == ["building", "highway"], c
+    assert ("highway", "Local 18 / Area 12", "Confirmed") in _rows("OPCMIA", "IL", "Fulton")
+    assert [l for m, l, c in _rows("OPCMIA", "IL", "Fulton") if m == "highway"] == ["Local 18 / Area 12"]

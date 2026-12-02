@@ -4,7 +4,7 @@ import json
 import pytest
 from shapely.geometry import Point, shape
 
-from helpers import DATA
+from helpers import DATA, county_at
 
 SPECIAL = json.loads((DATA / "special_areas.geojson").read_text(encoding="utf-8"))
 WAGE = json.loads((DATA / "wage_regions.geojson").read_text(encoding="utf-8"))
@@ -125,3 +125,28 @@ def test_special_area_locals_exist_in_locals_csv():
     known = {(r["union"], r["local"]) for r in read_csv(DATA / "locals.csv")}
     bad = {(f["properties"]["union"], f["properties"]["local"]) for f in SPECIAL["features"]} - known
     assert not bad, bad
+
+
+# ---- Local 18 rate sheets 2026 (Areas 12, 158, 206, 544) ----
+def test_area158_woodford_north_of_116_east_of_tripoint():
+    assert union_hits(-89.034, 40.904, "OPCMIA", "building") == ["Local 18 / Area 158"]  # Minonk
+    assert union_hits(-89.53, 40.82, "OPCMIA", "building") == ["Local 18 / Area 12"]  # Spring Bay
+    assert union_hits(-89.016, 40.739, "OPCMIA", "building") == []  # El Paso: county row (152)
+
+
+def test_area158_livingston_and_marshall():
+    assert union_hits(-88.425, 41.093, "OPCMIA", "highway") == ["Local 18 / Area 158"]  # Dwight
+    assert union_hits(-88.63, 40.88, "OPCMIA", "building") == ["Local 18 / Area 158"]  # Pontiac
+    assert union_hits(-89.05, 41.05, "OPCMIA", "building") == ["Local 18 / Area 158"]  # Wenona
+    assert union_hits(-89.356, 41.112, "OPCMIA", "building") == []  # Henry (city): county row (12)
+
+
+def test_fulton_highway_206_northwest_only():
+    assert union_hits(-90.434, 40.663, "OPCMIA", "highway") == ["Local 18 / Area 206"]  # Avon
+    assert county_at(-89.95, 40.62) == ("IL", "Fulton")
+    assert union_hits(-89.95, 40.62, "OPCMIA", "highway") == []  # NE Fulton, north of Rt 9 but east of Rt 78: county row (12)
+
+
+def test_henderson_544_is_highway_only():
+    assert union_hits(-90.947, 40.932, "OPCMIA", "highway") == ["Local 18 / Area 544"]  # Oquawka
+    assert union_hits(-90.947, 40.932, "OPCMIA", "building") == []
