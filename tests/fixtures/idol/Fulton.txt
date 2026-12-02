@@ -1,0 +1,222 @@
+Overtime
+Trade Title Rg Type C Base Foreman M-F Sa Su Hol H/W Pension Vac Trng
+Other
+Ins
+Add OT
+1.5x owed
+Add OT
+2.0x owed
+ASBESTOS ABT-GEN All BLD 37.50 39.50 1.5 1.5 2.0 2.0 11.25 19.26 0.00 0.80 0.00 3.76 7.51
+ASBESTOS ABT-MEC All BLD 42.10 43.10 1.5 1.5 2.0 2.0 11.20 7.25 0.00 1.00 0.00 0.00 0.00
+BOILERMAKER All BLD 50.46 54.46 1.5 1.5 2.0 2.0 7.07 24.29 0.00 2.34 0.00 16.38 32.76
+BRICK MASON All BLD 41.67 44.17 1.5 1.5 2.0 2.0 12.75 16.63 0.00 1.40 0.00 0.00
+CARPENTER All BLD 40.77 43.52 1.5 1.5 2.0 2.0 10.45 23.69 0.00 0.85 0.00 17.07 34.14
+CARPENTER All HWY 43.34 45.59 1.5 1.5 2.0 2.0 10.45 25.37 0.00 0.85 0.00 0.00 0.00
+CEMENT MASON NW BLD 37.46 40.21 1.5 1.5 2.0 2.0 9.00 25.00 0.00 0.91 0.00 0.00
+CEMENT MASON NW HWY 36.42 38.92 1.5 1.5 2.0 2.0 9.75 18.62 0.00 0.72 0.00 0.00
+CEMENT MASON SE BLD 37.46 40.21 1.5 1.5 2.0 2.0 9.00 25.00 0.00 0.91 0.00 0.00
+CEMENT MASON SE HWY 41.44 43.94 1.5 1.5 2.0 2.0 9.00 24.52 0.00 0.86 0.00 0.00
+CERAMIC TILE FINISHER All BLD 38.26 1.5 1.5 2.0 2.0 12.75 16.63 0.00 1.40 0.00 0.00
+ELECTRIC PWR EQMT OP All ALL 59.91 71.10 1.5 1.5 2.0 2.0 9.30 16.78 0.00 0.60 0.00 0.00 0.00
+ELECTRIC PWR GRNDMAN All ALL 40.71 71.10 1.5 1.5 2.0 2.0 8.72 11.40 0.00 0.41 0.00 0.00 0.00
+ELECTRIC PWR LINEMAN All ALL 66.69 71.10 1.5 1.5 2.0 2.0 9.50 18.67 0.00 0.67 0.00 0.00 0.00
+ELECTRIC PWR TRK DRV All ALL 45.45 71.10 1.5 1.5 2.0 2.0 8.86 12.72 0.00 0.45 0.00 0.00 0.00
+ELECTRICIAN All BLD 47.75 51.25 1.5 1.5 2.0 2.0 10.25 16.78 0.00 0.90 0.00 0.00 0.00
+ELECTRONIC SYSTEM TECH All BLD 39.64 42.64 1.5 1.5 2.0 2.0 9.35 14.71 0.00 0.40 0.00 0.00 0.00
+ELEVATOR CONSTRUCTOR All BLD 60.52 68.09 2.0 2.0 2.0 2.0 16.37 21.76 4.84 0.85 0.00 0.00
+GLAZIER All BLD 42.79 44.79 1.5 1.5 1.5 2.0 16.47 11.86 0.00 1.45 0.00 0.00 0.00
+HEAT/FROST INSULATOR All BLD 41.13 42.13 1.5 1.5 2.0 2.0 11.24 13.35 0.00 0.95 0.00 0.00
+IRON WORKER N BLD 41.05 43.80 1.5 1.5 2.0 2.0 13.11 20.75 0.00 0.98 0.00 0.00 0.00
+IRON WORKER N HWY 47.72 49.97 1.5 1.5 2.0 2.0 13.11 20.75 0.00 1.23 0.00 0.00 0.00
+IRON WORKER S BLD 39.31 41.31 1.5 1.5 2.0 2.0 10.90 20.94 0.00 1.20 0.00 0.00 0.00
+IRON WORKER S HWY 41.61 43.86 1.5 1.5 2.0 2.0 10.90 22.92 0.00 1.20 0.00 0.00 0.00
+LABORER All BLD 37.50 39.50 1.5 1.5 2.0 2.0 11.25 19.26 0.00 0.80 0.00 3.76 7.51
+LABORER All HWY 43.00 44.50 1.5 1.5 2.0 2.0 11.25 23.46 0.00 0.80 0.00 5.86 11.71
+LATHER All BLD 40.77 43.52 1.5 1.5 2.0 2.0 10.45 23.69 0.00 0.85 0.00 17.07 34.14
+Fulton County Prevailing Wage Rates posted on 11/18/2026
+MACHINERY MOVER All HWY 47.72 49.97 1.5 1.5 2.0 2.0 13.11 20.75 0.00 1.23 0.00 0.00 0.00
+MACHINIST All BLD 61.89 65.89 1.5 1.5 2.0 2.0 14.43 9.95 1.85 1.47 0.00 0.00
+MARBLE FINISHER All BLD 38.26 1.5 1.5 2.0 2.0 12.75 16.63 0.00 1.40 0.00 0.00
+MARBLE MASON All BLD 42.12 44.65 1.5 1.5 2.0 2.0 12.75 16.63 0.00 1.40 0.00 0.00
+MILLWRIGHT All BLD 40.50 43.25 1.5 1.5 2.0 2.0 10.70 24.10 0.00 0.85 0.00 17.40 34.80
+MILLWRIGHT All HWY 43.75 46.00 1.5 1.5 2.0 2.0 10.45 25.66 0.00 0.85 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 1 49.26 52.76 1.5 1.5 2.0 2.0 13.77 28.97 0.00 3.60 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 2 45.38 52.76 1.5 1.5 2.0 2.0 13.77 28.97 0.00 3.60 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 3 39.03 52.76 1.5 1.5 1.5 2.0 13.77 28.97 0.00 3.60 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 1 49.26 52.76 1.5 1.5 2.0 2.0 13.77 28.97 0.00 3.60 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 2 45.38 1.5 1.5 2.0 2.0 13.77 28.97 0.00 3.60 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 3 39.03 1.5 1.5 2.0 2.0 13.77 28.97 0.00 3.60 0.00 0.00 0.00
+PAINTER All ALL 44.00 46.00 1.5 1.5 1.5 2.0 15.73 12.67 0.00 1.50 0.00 0.00 0.00
+PILEDRIVER All BLD 42.77 45.52 1.5 1.5 2.0 2.0 10.45 23.69 0.00 0.85 0.00 17.07 34.14
+PILEDRIVER All HWY 45.34 47.59 1.5 1.5 2.0 2.0 10.45 25.37 0.00 0.85 0.00 0.00 0.00
+PIPEFITTER All BLD 48.60 53.95 1.5 1.5 2.0 2.0 10.45 18.94 0.00 1.70 0.00 0.00 0.00
+PLASTERER All BLD 36.60 38.60 1.5 1.5 2.0 2.0 9.25 25.10 0.00 0.90 0.00 0.00
+PLUMBER All BLD 45.85 50.89 1.5 1.5 2.0 2.0 10.45 20.58 0.00 1.80 0.00 0.00 0.00
+ROOFER All BLD 40.55 45.65 1.5 1.5 2.0 2.0 10.75 13.26 0.00 0.50 0.00 0.00
+SHEETMETAL WORKER All BLD 41.32 43.39 1.5 1.5 2.0 2.0 12.02 21.52 0.00 1.32 1.00 0.00 0.00
+SIGN HANGER All HWY 47.72 49.97 1.5 1.5 2.0 2.0 13.11 20.75 0.00 1.23 0.00 0.00 0.00
+SPRINKLER FITTER All BLD 53.68 57.18 1.5 1.5 2.0 2.0 13.60 17.36 0.00 0.59 0.00 0.00
+STEEL ERECTOR All HWY 47.72 49.97 1.5 1.5 2.0 2.0 13.11 20.75 0.00 1.23 0.00 0.00 0.00
+STONE MASON All BLD 41.67 44.17 1.5 1.5 2.0 2.0 12.75 16.63 0.00 1.40 0.00 0.00
+TERRAZZO FINISHER All BLD 38.26 1.5 1.5 2.0 2.0 12.75 16.63 0.00 1.40 0.00 0.00
+TERRAZZO MASON All BLD 42.12 44.65 1.5 1.5 2.0 2.0 12.75 16.63 0.00 1.40 0.00 0.00
+TILE MASON All BLD 42.12 44.65 1.5 1.5 2.0 2.0 12.75 16.63 0.00 1.40 0.00 0.00
+TRUCK DRIVER All ALL 1 48.17 52.53 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All ALL 2 48.76 52.53 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All ALL 3 49.03 52.53 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+Fulton County Prevailing Wage Rates posted on 11/18/2026
+TRUCK DRIVER All ALL 4 49.42 52.53 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All ALL 5 50.52 52.53 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All O&C 1 38.54 42.02 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All O&C 2 39.00 42.02 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All O&C 3 39.22 42.02 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All O&C 4 39.54 42.02 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All O&C 5 40.42 42.02 1.5 1.5 2.0 2.0 16.11 8.38 0.00 0.25 0.00 0.00 0.00
+TUCKPOINTER All BLD 41.67 44.17 1.5 1.5 2.0 2.0 12.75 16.63 0.00 1.40 0.00 0.00
+Legend
+Rg Region
+Type Trade Type - All,Highway,Building,Floating,Oil & Chip,Rivers
+C Class
+Base Base Wage Rate
+OT M-F Unless otherwise noted, OT pay is required for any hour greater than 8 worked each day, Mon through Fri. The number
+listed is the multiple of the base wage.
+OT Sa Overtime pay required for every hour worked on Saturdays
+OT Su Overtime pay required for every hour worked on Sundays
+OT Hol Overtime pay required for every hour worked on Holidays
+H/W Health/Welfare benefit
+Vac Vacation
+Trng Training
+Other Ins Employer hourly cost for any other type(s) of insurance provided for benefit of worker.
+Explanations FULTON COUNTY
+CEMENT MASONS (NORTHWEST) - That part of the county West of a North-South line West of Farmington and Canton and
+North of an East-West line North of Cuba.
+The following list is considered as those days for which holiday rates of wages for work performed apply: New Years Day,
+Memorial Day, Fourth of July, Labor Day, Thanksgiving Day, Christmas Day and Veterans Day in some classifications/counties.
+Generally, any of these holidays which fall on a Sunday is celebrated on the following Monday. This then makes work performed
+on that Monday payable at the appropriate overtime rate for holiday pay. Common practice in a given local may alter certain
+days of celebration. If in doubt, please check with IDOL.
+Oil and chip resealing (O&C) means the application of road oils and liquid asphalt to coat an existing road surface, followed by
+application of aggregate chips or gravel to coated surface, and subsequent rolling of material to seal the surface.
+Fulton County Prevailing Wage Rates posted on 11/18/2026
+EXPLANATION OF CLASSES
+ASBESTOS - GENERAL - removal of asbestos material/mold and hazardous materials from any place in a building, including
+mechanical systems where those mechanical systems are to be removed. This includes the removal of asbestos materials/mold
+and hazardous materials from ductwork or pipes in a building when the building is to be demolished at the time or at some close
+future date. ASBESTOS - MECHANICAL - removal of asbestos material from mechanical systems, such as pipes, ducts, and
+boilers, where the mechanical systems are to remain.
+CERAMIC TILE FINISHER, MARBLE FINISHER, TERRAZZO FINISHER
+Assisting, helping or supporting the tile, marble and terrazzo mechanic by performing their historic and traditional work
+assignments required to complete the proper installation of the work covered by said crafts. The term "Ceramic" is used for
+naming the classification only and is in no way a limitation of the product handled. Ceramic takes into consideration most hard
+tiles.
+ELECTRONIC SYSTEMS TECHNICIAN
+Installation, service and maintenance of low-voltage systems which utilizes the transmission and/or transference of voice, sound,
+vision, or digital for commercial, education, security and entertainment purposes for the following: TV monitoring and
+surveillance, background/foreground music, intercom and telephone interconnect, field programming, inventory control systems,
+microwave transmission, multi-media, multiplex, radio page, school, intercom and sound burglar alarms and low voltage master
+clock systems.
+Excluded from this classification are energy management systems, life safety systems, supervisory controls and data acquisition
+systems not intrinsic with the above listed systems, fire alarm systems, nurse call systems and raceways exceeding fifteen feet in
+length.
+OPERATING ENGINEERS - BUILDING
+Class 1. Cranes; Overhead Cranes; Gradall; All Cherry Pickers; Mechanics; Central Concrete Mixing Plant Operator; Road Pavers
+(27E - Dual Drum - Tri Batchers); Blacktop Plant Operators and Plant Engineers; 3 Drum Hoist; Derricks; Hydro Cranes; Shovels;
+Skimmer Scoops; Koehring Scooper; Drag Lines; Backhoe; Derrick Boats; Pile Drivers and Skid Rigs; Clamshells; Locomotive
+Cranes; Dredge (all types) Motor Patrol; Power Blades - Dumore - Elevating and similar types; Tower Cranes (Crawler-Mobile) and
+Stationary; Crane-type Backfiller; Drott Yumbo and similar types considered as Cranes; Caisson Rigs; Dozer; Tournadozer; Work
+Boats; Ross Carrier; Helicopter; Tournapulls - all and similar types; Scoops (all sizes); Pushcats; Endloaders (all types); Asphalt
+Surfacing Machine; Slip Form Paver; Rock Crusher; Heavy Equipment Greaser; CMI, CMI Belt Placer, Auto Grade & 3 Track and
+similar types; Side Booms; Multiple Unit Earth Movers; Creter Crane; Trench Machine; Pump-crete-Belt Crete-Squeeze Cretes-
+Screw-type Pumps and Gypsum; Bulker & Pump - Operator will clean; Formless Finishing Machine; Flaherty Spreader or similar
+types; Screed Man on Laydown Machine; Wheel Tractors (industrial or Farm-type w/Dozer-Hoe-Endloader or other attachments);
+F.W.D. & Similar Types; Vermeer Concrete Saw.
+Class 2. Dinkeys; Power Launches; PH One-pass Soil Cement Machine (and similar types); Pugmill with Pump; Backfillers; Euclid
+Fulton County Prevailing Wage Rates posted on 11/18/2026
+Loader; Forklifts; Jeeps w/Ditching Machine or other attachments; Tuneluger; Automatic Cement and Gravel Batching Plants;
+Mobile Drills (Soil Testing) and similar types; Gurries and Similar Types; (1) and (2) Drum Hoists (Buck Hoist and Similar Types);
+Chicago Boom; Boring Machine & Pipe Jacking Machine; Hydro Boom; Dewatering System; Straw Blower; Hydro Seeder;
+Assistant Heavy Equipment Greaser on Spread; Tractors (Track type) without Power Unit pulling Rollers; Rollers on Asphalt --
+Brick Macadem; Concrete Breakers; Concrete Spreaders; Mule Pulling Rollers; Center Stripper; Cement Finishing Machines & CMI
+Texture & Reel Curing Machines; Cement Finishing Machine; Barber Green or similar loaders; Vibro Tamper (All similar types)
+Self-propelled; Winch or Boom Truck; Mechanical Bull Floats; Mixers over 3 Bag to 27E; Tractor pulling Power Blade or Elevating
+Grader; Porter Rex Rail; Clary Screed; Truck Type Hoptoe Oilers; Fireman; Spray Machine on Paving; Curb Machines; Truck Crane
+Oilers; Oil Distributor; Truck-Mounted Saws.
+Class 3. Air Compressor; Power Subgrader; Straight Tractor; Trac Air without attachments; Herman Nelson Heater, Dravo,
+Warner, Silent Glo, and similar types; Roller: Five (5) Ton and under on Earth or Gravel; Form Grader; Crawler Crane & Skid Rig
+Oilers; Freight Elevators - permanently installed; Pump; Light Plant; Generator; Conveyor (1) or (2) - Operator will clean; Welding
+Machine; Mixer (3) Bag and Under (Standard Capacity with skip); Bulk Cement Plant; Oiler on Central Concrete Mixing Plant.
+OPERATING ENGINEERS - HEAVY AND HIGHWAY CONSTRUCTION
+CLASS 1. Cranes; Hydro Cranes; Shovels; Crane Type Backfiller; Tower, Mobile, Crawler, & Stationary Cranes; Derricks; Hoists (3
+Drum); Draglines; Drott Yumbo & Similar Types considered as Cranes; 360 Degree Swing Excavator (Shears, Grapples, Movacs,
+etc.); Back Hoe; Derrick Boats; Pile Driver and Skid Rigs; Clam Shell; Locomotive - Cranes; Road Pavers - Single Drum - Dual Drum
+- Tri Batcher; Motor Patrols & Power Blades - Dumore - Elevating & Similar Types; Mechanics; Central Concrete Mixing Plant
+Operator; Asphalt Batch Plant Operators and Plant Engineers; Gradall; Caisson Rigs; Skimmer Scoop - Koering Scooper; Dredges
+(all types); Hoptoe; All Cherry Pickers; Work Boat; Ross Carrier; Helicopter; Dozer; Tournadozer; Tournapulls - all and similar types;
+Operation of Concrete and all Recycle Machines; Multiple Unit Earth Movers; Scoops (all sizes); Pushcats; Endloaders (all types);
+Asphalt Surfacing Machine; Slip Form Paver; Rock Crusher; Operation of Material Crusher, Screening Plants, and Tunnel Boring
+Machine; Heavy Equipment Greaser (top greaser on spread); CMI, Auto Grade, CMI Belt Placer & 3 Track and Similar Types; Side
+Booms; Asphalt Heater & Planer Combination (used to plane streets); Wheel Tractors (with Dozer, Hoe or Endloader
+Attachments); CAT Earthwork Compactors and Similar Types; Blaw Knox Spreader and Similar Types; Trench Machines; Pump
+Crete - Belt Crete - Squeeze Crete - Screw Type Pumps and Gypsum (operator will clean); Creter Crane; Operation of Concrete
+Pump Truck; Formless Finishing Machines; Flaherty Spreader or Similar Types; Screed Man on Laydown Machine; Vermeer
+Concrete Saw; Operation of Laser Screed; Span Saw; Dredge Leverman; Dredge Engineer; Lull or Similar Type; Hydro-Boom Truck;
+Operation of Guard Rail Machine; and Starting Engineer on Pipeline or Construction (11 or more pieces) including: Air
+Compressor (Trailer Mounted), All Forced Air Heaters (regardless of Size), Water Pumps (Greater than 4-1/2" or Total Discharge
+Over 4-1/2"), Light Plants, Generators (Trailer Mounted - Excluding Decontamination Trailer), Welding Machines (Any Size or
+Mode of Power), Conveyor, Mixer (any size), Stud Welder, Power Pac, etc, and Ground Heater (Trailer Mounted).
+CLASS 2. Bulker & Pump; Power Launches; Boring Machine & Pipe Jacking Machine; Dinkeys; Operation of Carts, Powered Haul
+Unit for a Boring Machine; P & H One Pass Soil Cement Machines and Similar Types; Wheel Tractors (Industry or Farm Type -
+Other); Back Fillers; Euclid Loader; Fork Lifts; Jeep w/Ditching Machine or Other Attachments; Tunneluger; Automatic Cement &
+Gravel Batching Plants; Mobile Drills - Soil Testing and Similar Types; Pugmill with Pump; All (1) and (2) Drum Hoists; Dewatering
+System; Straw Blower; Hydro-Seeder; Bump Grinders (self-propelled); Assistant Heavy Equipment Greaser; Apsco Spreader;
+Fulton County Prevailing Wage Rates posted on 11/18/2026
+Tractors (Track-Type) without Power Units Pulling Rollers; Rollers on Asphalt - Brick or Macadam; Concrete Breakers; Concrete
+Spreaders; Cement Strippers; Cement Finishing Machines & CMI Texture & Reel Curing Machines; Vibro-Tampers (All Similar
+Types Self-Propelled); Mechanical Bull Floats; Self-Propelled Concrete Saws; Truck Mounted Power Saws; Operation of Curb
+Cutters; Mixers - Over Three (3) Bags; Winch and Boom Trucks; Tractor Pulling Power Blade or Elevating Grader; Porter Rex Rail;
+Clary Screed; Mule Pulling Rollers; Pugmill without Pump; Barber Greene or Similar Loaders; Track Type Tractor w/Power Unit
+attached (minimum); Fireman; Spray Machine on Paving; Curb Machines; Paved Ditch Machine; Power Broom; Self-Propelled
+Sweepers; Self-Propelled Conveyors; Power Subgrader; Oil Distributor; Straight Tractor; Truck Crane Oiler; Truck Type Oilers;
+Directional Boring Machine; Horizontal Directional Drill; Articulating End Dump Vehicles; Starting Engineer on Pipeline or
+Construction (6 -10 pieces) including: Air Compressor (Trailer Mounted), All Forced Air Heaters (regardless of Size), Water Pumps
+(Greater than 4-1/2" or Total Discharge Over 4-1/2"), Light Plants, Generators (Trailer Mounted - Excluding Decontamination
+Trailer), Welding Machines (Any Size or Mode of Power), Conveyor, Mixer (any size), Stud Welder, Power Pac, etc., and Ground
+Heater (Trailer Mounted).
+CLASS 3. Straight Framed Truck Mounted Vac Unit (separately powered); Trac Air Machine (without attachments); Rollers - Five
+Ton and Under on Earth and Gravel; Form Graders; Bulk Cement Plant; Oilers; and Starting Engineer on Pipeline or Construction (3
+- 5 pieces) including: Air Compressor (Trailer Mounted), All Forced Air Heaters (regardless of Size), Water Pumps (Greater than 4-
+1/2" or Total Discharge Over 4-1/2"), Light Plants, Generators (Trailer Mounted - Excluding Decontamination Trailer), Welding
+Machines (Any Size or Mode of Power), Conveyor, Mixer (any size), Stud Welder, Power Pac, etc., and Ground Heater (Trailer
+Mounted).
+TRUCK DRIVER - BUILDING, HEAVY AND HIGHWAY CONSTRUCTION Class 1. Drivers on 2 axle trucks hauling less than 9 ton. Air
+compressor and welding machines and brooms, including those pulled by separate units, truck driver helpers, warehouse
+employees, mechanic helpers, greasers and tiremen, pickup trucks when hauling materials, tools, or workers to and from and on-
+the-job site, and fork lifts up to 6,000 lb. capacity.
+Class 2. Two or three axle trucks hauling more than 9 ton but hauling less than 16 ton. A-frame winch trucks, hydrolift trucks,
+vactor trucks or similar equipment when used for transportation purposes. Fork lifts over 6,000 lb. capacity, winch trucks, four
+axle combination units, and ticket writers.
+Class 3. Two, three or four axle trucks hauling 16 ton or more. Drivers on water pulls, articulated dump trucks, mechanics and
+working forepersons, and dispatchers. Five axle or more combination units. Class 4. Low Boy and Oil Distributors.
+Class 5. Drivers who require special protective clothing while employed on hazardous waste work.
+TRUCK DRIVER - OIL AND CHIP RESEALING ONLY.
+This shall encompass laborers, workers and mechanics who drive contractor or subcontractor owned, leased, or hired pickup,
+dump, service, or oil distributor trucks. The work includes transporting materials and equipment (including but not limited to,
+oils, aggregate supplies, parts, machinery and tools) to or from the job site; distributing oil or liquid asphalt and aggregate; stock
+piling material when in connection with the actual oil and chip contract. The Truck Driver (Oil & Chip Resealing) wage
+classification does not include supplier delivered materials.
+Fulton County Prevailing Wage Rates posted on 11/18/2026
+Other Classifications of Work:
+For definitions of classifications not otherwise set out, the Department generally has on file such definitions which are available.
+If a task to be performed is not subject to one of the classifications of pay set out, the Department will upon being contacted
+state which neighboring county has such a classification and provide such rate, such rate being deemed to exist by reference in
+this document. If no neighboring county rate applies to the task, the Department shall undertake a special determination, such
+special determination being then deemed to have existed under this determination. If a project requires these, or any
+classification not listed, please contact IDOL at 217-782-1710 for wage rates or clarifications.
+LANDSCAPING
+Landscaping work falls under the existing classifications for laborer, operating engineer and truck driver. The work performed by
+landscape plantsman and landscape laborer is covered by the existing classification of laborer. The work performed by
+landscape operators (regardless of equipment used or its size) is covered by the classifications of operating engineer. The work
+performed by landscape truck drivers (regardless of size of truck driven) is covered by the classifications of truck driver.
+Fulton County Prevailing Wage Rates posted on 11/18/2026
+Fulton County Prevailing Wage Rates posted on 11/18/2026
+

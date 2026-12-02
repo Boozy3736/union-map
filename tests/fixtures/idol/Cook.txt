@@ -1,0 +1,296 @@
+Overtime
+Trade Title Rg Type C Base Foreman M-F Sa Su Hol H/W Pension Vac Trng
+Other
+Ins
+Add OT
+1.5x owed
+Add OT
+2.0x owed
+ASBESTOS ABT-GEN All ALL 53.00 54.00 1.5 1.5 2.0 2.0 19.86 18.34 0.00 0.91 0.00 0.00
+ASBESTOS ABT-MEC All BLD 43.52 47.00 1.5 1.5 2.0 2.0 17.84 16.75 0.00 1.01 3.42 6.84
+BOILERMAKER All BLD 62.06 67.64 2.0 2.0 2.0 2.0 7.07 27.81 0.00 3.69 2.72 0.00 40.50
+BRICK MASON All BLD 54.81 60.29 1.5 1.5 2.0 2.0 14.74 25.51 0.00 1.59 0.00 13.05 17.40
+CARPENTER All ALL 58.51 60.51 1.5 1.5 2.0 2.0 14.49 28.26 3.03 1.04 0.00 0.00
+CEMENT MASON All ALL 57.10 60.60 2.0 1.5 2.0 2.0 18.50 24.00 0.00 1.25 2.50 5.00
+CERAMIC TILE FINISHER All BLD 51.09 51.09 1.5 1.5 2.0 2.0 14.00 18.32 0.00 1.41 0.00 17.32 23.08
+CERAMIC TILE LAYER All BLD 59.44 64.44 1.5 1.5 2.0 2.0 14.00 22.43 0.00 1.54 0.00 23.67 31.56
+COMMUNICATION
+ELECTRICIAN
+All BLD 53.64 59.00 1.5 1.5 2.0 2.0 18.29 15.05 1.50 1.29 0.05 0.00 0.00
+CONCRETE SPECIALIST All BLD 53.56 60.18 1.5 1.5 2.0 2.0 14.74 26.81 0.00 1.59 0.00 15.00 20.00
+CONCRETE SPECIALIST
+WELDER
+All BLD 56.24 60.18 1.5 1.5 2.0 2.0 14.74 26.81 0.00 1.59 0.00 15.00 20.00
+ELECTRIC PWR EQMT OP All ALL 67.18 73.73 1.5 1.5 2.0 2.0 12.99 23.34 0.00 3.69 0.00 0.00 0.00
+ELECTRIC PWR GRNDMAN All ALL 52.40 73.73 1.5 1.5 2.0 2.0 10.13 18.20 0.00 2.87 0.00 0.00 0.00
+ELECTRIC PWR LINEMAN All ALL 67.18 73.73 1.5 1.5 2.0 2.0 12.99 23.34 0.00 3.69 0.00 0.00 0.00
+ELECTRICIAN All ALL 63.15 69.47 1.5 1.5 2.0 2.0 20.35 22.14 0.00 1.97 0.10 0.00 0.00
+ELEVATOR CONSTRUCTOR All BLD 73.65 82.86 2.0 2.0 2.0 2.0 16.37 21.76 5.89 0.85 0.00 0.00
+FENCE ERECTOR All ALL 53.73 56.73 1.5 1.5 2.0 2.0 14.79 19.77 0.00 1.00 0.00 0.00 0.00
+GLAZIER All BLD 55.35 56.85 1.5 2.0 2.0 2.0 16.54 27.36 0.00 2.35 0.00 0.00 0.00
+HEAT/FROST INSULATOR All BLD 58.02 61.50 1.5 1.5 2.0 2.0 17.84 20.05 0.00 1.01 5.07 10.14
+IRON WORKER All ALL 64.19 67.69 2.0 2.0 2.0 2.0 19.80 28.60 0.00 0.44 0.00 0.00 0.00
+LABORER All ALL 53.00 53.75 1.5 1.5 2.0 2.0 19.86 18.34 0.00 0.91 0.00 0.00
+LATHER All ALL 58.51 60.51 1.5 1.5 2.0 2.0 14.49 28.26 3.03 1.04 0.00 0.00
+MACHINIST All BLD 61.89 65.89 1.5 1.5 2.0 2.0 14.43 9.95 1.85 1.47 0.00 0.00
+MARBLE FINISHER All ALL 41.74 56.44 1.5 1.5 2.0 2.0 14.74 22.81 0.00 1.01 0.00 9.00 12.00
+MARBLE SETTER All BLD 53.75 59.13 1.5 1.5 2.0 2.0 14.74 24.78 0.00 1.27 0.00 11.96 15.94
+MATERIAL TESTER I All ALL 43.00 1.5 1.5 2.0 2.0 19.86 18.34 0.00 0.91 0.00 0.00
+Cook County Prevailing Wage Rates posted on 11/18/2026
+MATERIALS TESTER II All ALL 48.00 1.5 1.5 2.0 2.0 19.86 18.34 0.00 0.91 0.00 0.00
+MILLWRIGHT All ALL 58.51 60.51 1.5 1.5 2.0 2.0 14.49 28.26 3.03 1.04 0.00 0.00
+OPERATING ENGINEER All BLD 1 68.80 72.80 2.0 2.0 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 2 67.50 72.80 2.0 2.0 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 3 64.95 72.80 2.0 2.0 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 4 63.20 72.80 2.0 2.0 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 5 72.55 72.80 2.0 2.0 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 6 69.80 72.80 2.0 2.0 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 7 71.80 72.80 2.0 2.0 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All FLT 1 78.55 78.55 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.90 0.00 0.00 0.00
+OPERATING ENGINEER All FLT 2 77.05 78.55 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.90 0.00 0.00
+OPERATING ENGINEER All FLT 3 72.55 78.55 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.90 0.00 0.00 0.00
+OPERATING ENGINEER All FLT 4 68.05 78.55 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.90 0.00 0.00 0.00
+OPERATING ENGINEER All FLT 5 80.05 78.55 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.90 0.00 0.00 0.00
+OPERATING ENGINEER All FLT 6 68.05 78.55 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.90 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 1 67.00 71.00 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 2 66.45 71.00 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 3 64.40 71.00 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 4 63.00 71.00 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 5 61.80 71.00 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 6 70.00 71.00 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+OPERATING ENGINEER All HWY 7 68.00 71.00 1.5 1.5 2.0 2.0 25.95 22.30 2.00 2.80 0.00 0.00 0.00
+ORNAMENTAL IRON
+WORKER
+All ALL 61.36 65.36 2.0 2.0 2.0 2.0 15.36 28.70 0.00 2.40 0.00 0.00 0.00
+PAINTER All ALL 56.30 63.34 1.5 1.5 1.5 2.0 16.86 18.24 0.00 1.86 0.00 0.00 0.00
+PAINTER - SIGNS All BLD 48.16 54.11 1.5 1.5 2.0 2.0 8.20 16.81 0.00 0.00 0.00 0.00 0.00
+PILEDRIVER All ALL 58.51 60.51 1.5 1.5 2.0 2.0 14.49 28.26 3.03 1.04 0.00 0.00
+PIPEFITTER All BLD 59.50 62.50 1.5 1.5 2.0 2.0 16.00 23.85 0.00 2.87 0.00 0.00 0.00
+PLASTERER All BLD 54.98 58.28 1.5 1.5 2.0 2.0 18.50 22.10 0.00 1.25 0.00 0.00
+PLUMBER All BLD 62.00 65.70 1.5 1.5 2.0 2.0 20.85 18.00 0.00 2.17 0.00 0.00
+Cook County Prevailing Wage Rates posted on 11/18/2026
+ROOFER All BLD 53.75 58.75 1.5 1.5 2.0 2.0 12.95 18.19 0.00 1.14 0.00 0.00 0.00
+SHEETMETAL WORKER All BLD 56.85 62.54 1.5 1.5 2.0 2.0 17.81 29.20 0.00 1.25 0.00 0.00 0.00
+SIGN HANGER All BLD 38.40 41.47 1.5 1.5 2.0 2.0 8.85 5.10 0.00 0.00 0.00 0.00 0.00
+SPRINKLER FITTER All BLD 65.45 68.20 1.5 1.5 2.0 2.0 16.45 20.95 0.00 1.20 0.00 0.00 0.00
+STEEL ERECTOR All ALL 64.19 67.69 2.0 2.0 2.0 2.0 19.80 28.60 0.00 0.44 0.00 0.00 0.00
+STONE MASON All BLD 54.81 60.29 1.5 1.5 2.0 2.0 14.74 25.51 0.00 1.59 0.00 13.05 17.40
+SURVEY WORKER All BLD 60.00 61.00 1.5 1.5 2.0 2.0 20.50 14.95 0.00 1.59 0.00 0.00
+SURVEY WORKER All HWY 60.00 61.00 2.0 2.0 1.5 1.5 20.50 14.95 0.00 1.59 0.00 0.00
+TERRAZZO FINISHER All BLD 53.44 53.44 1.5 1.5 2.0 2.0 14.00 19.59 0.00 1.14 0.00 13.89 18.52
+TERRAZZO MECHANIC All BLD 57.35 60.85 1.5 1.5 2.0 2.0 14.00 20.97 0.00 1.50 0.00 14.63 19.50
+TRAFFIC SAFETY WORKER I All HWY 44.65 46.65 1.5 1.5 2.0 2.0 11.00 10.33 0.00 1.05 0.00 0.00 0.00
+TRAFFIC SAFETY WORKER II ALL HWY 45.65 47.65 1.5 1.5 2.0 2.0 11.00 10.33 0.00 1.05 0.00 0.00 0.00
+TRUCK DRIVER E ALL 1 47.55 48.20 1.5 1.5 2.0 2.0 13.50 16.34 0.00 0.35 0.00 0.00 0.00
+TRUCK DRIVER E ALL 2 47.80 48.20 1.5 1.5 2.0 2.0 13.50 16.34 0.00 0.35 0.00 0.00 0.00
+TRUCK DRIVER E ALL 3 48.00 48.20 1.5 1.5 2.0 2.0 13.50 16.34 0.00 0.35 0.00 0.00 0.00
+TRUCK DRIVER E ALL 4 48.20 48.20 1.5 1.5 2.0 2.0 13.50 16.34 0.00 0.35 0.00 0.00 0.00
+TRUCK DRIVER W ALL 1 46.23 46.78 1.5 1.5 2.0 2.0 12.70 17.11 0.00 0.35 0.00 0.00 0.00
+TRUCK DRIVER W ALL 2 46.38 46.78 1.5 1.5 2.0 2.0 12.70 17.11 0.00 0.35 0.00 0.00 0.00
+TRUCK DRIVER W ALL 3 46.58 46.78 1.5 1.5 2.0 2.0 12.70 17.11 0.00 0.35 0.00 0.00 0.00
+TRUCK DRIVER W ALL 4 46.78 46.78 1.5 1.5 2.0 2.0 12.70 17.11 0.00 0.35 0.00 0.00 0.00
+TUCKPOINTER All BLD 53.53 54.53 1.5 1.5 2.0 2.0 12.05 23.73 0.00 1.48 0.00 0.00 0.00
+Legend
+Rg Region
+Type Trade Type - All,Highway,Building,Floating,Oil & Chip,Rivers
+C Class
+Base Base Wage Rate
+OT M-F Unless otherwise noted, OT pay is required for any hour greater than 8 worked each day, Mon through Fri. The number
+listed is the multiple of the base wage.
+OT Sa Overtime pay required for every hour worked on Saturdays
+OT Su Overtime pay required for every hour worked on Sundays
+OT Hol Overtime pay required for every hour worked on Holidays
+Cook County Prevailing Wage Rates posted on 11/18/2026
+H/W Health/Welfare benefit
+Vac Vacation
+Trng Training
+Other Ins Employer hourly cost for any other type(s) of insurance provided for benefit of worker.
+Explanations COOK COUNTY
+The following list is considered as those days for which holiday rates of wages for work performed apply: New Years Day,
+Memorial Day, Fourth of July, Labor Day, Thanksgiving Day, Christmas Day and Veterans Day in some classifications/counties.
+Generally, any of these holidays which fall on a Sunday is celebrated on the following Monday. This then makes work performed
+on that Monday payable at the appropriate overtime rate for holiday pay. Common practice in a given local may alter certain
+days of celebration. If in doubt, please check with IDOL.
+TRUCK DRIVERS (WEST) - That part of the county West of Barrington Road.
+EXPLANATION OF CLASSES
+ASBESTOS - GENERAL - removal of asbestos material/mold and hazardous materials from any place in a building, including
+mechanical systems where those mechanical systems are to be removed. This includes the removal of asbestos materials/mold
+and hazardous materials from ductwork or pipes in a building when the building is to be demolished at the time or at some close
+future date. ASBESTOS - MECHANICAL - removal of asbestos material from mechanical systems, such as pipes, ducts, and
+boilers, where the mechanical systems are to remain.
+CERAMIC TILE FINISHER
+The grouting, cleaning, and polishing of all classes of tile, whether for interior or exterior purposes, all burned, glazed or unglazed
+products; all composition materials, granite tiles, warning detectable tiles, cement tiles, epoxy composite materials, pavers, glass,
+mosaics, fiberglass, and all substitute materials, for tile made in tile-like units; all mixtures in tile like form of cement, metals, and
+other materials that are for and intended for use as a finished floor surface, stair treads, promenade roofs, walks, walls, ceilings,
+swimming pools, and all other places where tile is to form a finished interior or exterior. The mixing of all setting mortars
+including but not limited to thin-set mortars, epoxies, wall mud, and any other sand and cement mixtures or adhesives when
+used in the preparation, installation, repair, or maintenance of tile and/or similar materials. The handling and unloading of all
+sand, cement, lime, tile, fixtures, equipment, adhesives, or any other materials to be used in the preparation, installation, repair, or
+maintenance of tile and/or similar materials. Ceramic Tile Finishers shall fill all joints and voids regardless of method on all tile
+work, particularly and especially after installation of said tile work. Application of any and all protective coverings to all types of
+tile installations including, but not be limited to, all soap compounds, paper products, tapes, and all polyethylene coverings,
+plywood, masonite, cardboard, and any new type of products that may be used to protect tile installations, Blastrac equipment,
+and all floor scarifying equipment used in preparing floors to receive tile. The clean up and removal of all waste and materials.
+All demolition of existing tile floors and walls to be re-tiled.
+COMMUNICATIONS ELECTRICIAN
+Cook County Prevailing Wage Rates posted on 11/18/2026
+Installation, operation, inspection, maintenance, repair and service of radio, television, recording, voice sound vision production
+and reproduction, telephone and telephone interconnect, facsimile, data apparatus, coaxial, fibre optic and wireless equipment,
+appliances and systems used for the transmission and reception of signals of any nature, business, domestic, commercial,
+education, entertainment, and residential purposes, including but not limited to, communication and telephone, electronic and
+sound equipment, fibre optic and data communication systems, and the performance of any task directly related to such
+installation or service whether at new or existing sites, such tasks to include the placing of wire and cable and electrical power
+conduit or other raceway work within the equipment room and pulling wire and/or cable through conduit and the installation of
+any incidental conduit, such that the employees covered hereby can complete any job in full.
+MARBLE FINISHER
+Loading and unloading trucks, distribution of all materials (all stone, sand, etc.), stocking of floors with material, performing all
+rigging for heavy work, the handling of all material that may be needed for the installation of such materials, building of
+scaffolding, polishing if needed, patching, waxing of material if damaged, pointing up, caulking, grouting and cleaning of marble,
+holding water on diamond or Carborundum blade or saw for setters cutting, use of tub saw or any other saw needed for
+preparation of material, drilling of holes for wires that anchor material set by setters, mixing up of molding plaster for installation
+of material, mixing up thin set for the installation of material, mixing up of sand to cement for the installation of material and
+such other work as may be required in helping a Marble Setter in the handling of all material in the erection or installation of
+interior marble, slate, travertine, art marble, serpentine, alberene stone, blue stone, granite and other stones (meaning as to stone
+any foreign or domestic materials as are specified and used in building interiors and exteriors and customarily known as stone in
+the trade), carrara, sanionyx, vitrolite and similar opaque glass and the laying of all marble tile, terrazzo tile, slate tile and precast
+tile, steps, risers treads, base, or any other materials that may be used as substitutes for any of the aforementioned materials and
+which are used on interior and exterior which are installed in a similar manner.
+MATERIAL TESTER I: Hand coring and drilling for testing of materials; field inspection of uncured concrete and asphalt.
+MATERIAL TESTER II: Field inspection of welds, structural steel, fireproofing, masonry, soil, facade, reinforcing steel, formwork,
+cured concrete, and concrete and asphalt batch plants; adjusting proportions of bituminous mixtures.
+OPERATING ENGINEER - BUILDING
+Class 1. Asphalt Plant; Asphalt Spreader; Autograde; Backhoes with Caisson Attachment; Batch Plant; Benoto (requires Two
+Engineers); Boiler and Throttle Valve; Caisson Rigs; Central Redi-Mix Plant; Combination Back Hoe Front End-loader Machine;
+Compressor and Throttle Valve; Concrete Breaker (Truck Mounted); Concrete Conveyor; Concrete Conveyor (Truck Mounted);
+Concrete Paver Over 27E cu. ft; Concrete Paver 27E cu. ft. and Under: Concrete Placer; Concrete Placing Boom; Concrete Pump
+(Truck Mounted); Concrete Tower; Cranes, All; Cranes, Hammerhead; Cranes, (GCI and similar Type); Creter Crane; Spider Crane;
+Crusher, Stone, etc.; Derricks, All; Derricks, Traveling; Formless Curb and Gutter Machine; Grader, Elevating; Grouting Machines;
+Heavy Duty Self-Propelled Transporter or Prime Mover; Highlift Shovels or Front Endloader 2-1/4 yd. and over; Hoists, Elevators,
+outside type rack and pinion and similar machines; Hoists, One, Two and Three Drum; Hoists, Two Tugger One Floor; Hydraulic
+Backhoes; Hydraulic Boom Trucks; Hydro Vac (and similar equipment); Locomotives, All; Motor Patrol; Lubrication Technician;
+Manipulators; Pile Drivers and Skid Rig; Post Hole Digger; Pre-Stress Machine; Pump Cretes Dual Ram; Pump Cretes: Squeeze
+Cretes-Screw Type Pumps; Gypsum Bulker and Pump; Raised and Blind Hole Drill; Roto Mill Grinder; Scoops - Tractor Drawn; Slip-
+Cook County Prevailing Wage Rates posted on 11/18/2026
+Form Paver; Straddle Buggies; Operation of Tie Back Machine; Tournapull; Tractor with Boom and Side Boom; Trenching
+Machines.
+Class 2. Boilers; Broom, All Power Propelled; Bulldozers; Concrete Mixer (Two Bag and Over); Conveyor, Portable; Forklift Trucks;
+Highlift Shovels or Front Endloaders under 2-1/4 yd.; Hoists, Automatic; Hoists, Inside Elevators; Hoists, Sewer Dragging Machine;
+Hoists, Tugger Single Drum; Laser Screed; Rock Drill (Self-Propelled); Rock Drill (Truck Mounted); Rollers, All; Steam Generators;
+Tractors, All; Tractor Drawn Vibratory Roller; Winch Trucks with "A" Frame.
+Class 3. Air Compressor; Combination Small Equipment Operator; Generators; Heaters, Mechanical; Hoists, Inside Elevators
+(remodeling or renovation work); Hydraulic Power Units (Pile Driving, Extracting, and Drilling); Pumps, over 3" (1 to 3 not to
+exceed a total of 300 ft.); Low Boys; Pumps, Well Points; Welding Machines (2 through 5); Winches, 4 Small Electric Drill Winches.
+Class 4. Bobcats and/or other Skid Steer Loaders; Oilers; and Brick Forklift.
+Class 5. Assistant Craft Foreman.
+Class 6. Gradall.
+Class 7. Mechanics; Welders.
+OPERATING ENGINEERS - HIGHWAY CONSTRUCTION
+Class 1. Asphalt Plant; Asphalt Heater and Planer Combination; Asphalt Heater Scarfire; Asphalt Spreader; Autograder/GOMACO
+or other similar type machines: ABG Paver; Backhoes with Caisson Attachment; Ballast Regulator; Belt Loader; Caisson Rigs; Car
+Dumper; Central Redi-Mix Plant; Combination Backhoe Front Endloader Machine, (1 cu. yd. Backhoe Bucket or over or with
+attachments); Concrete Breaker (Truck Mounted); Concrete Conveyor; Concrete Paver over 27E cu. ft.; Concrete Placer; Concrete
+Tube Float; Cranes, all attachments; Cranes, Tower Cranes of all types: Creter Crane: Spider Crane; Crusher, Stone, etc.; Derricks,
+All; Derrick Boats; Derricks, Traveling; Dredges; Elevators, Outside type Rack & Pinion and Similar Machines; Formless Curb and
+Gutter Machine; Grader, Elevating; Grader, Motor Grader, Motor Patrol, Auto Patrol, Form Grader, Pull Grader, Subgrader; Guard
+Rail Post Driver Truck Mounted; Hoists, One, Two and Three Drum; Heavy Duty Self-Propelled Transporter or Prime Mover;
+Hydraulic Backhoes; Backhoes with shear attachments up to 40' of boom reach; Lubrication Technician; Manipulators; Mucking
+Machine; Pile Drivers and Skid Rig; Pre-Stress Machine; Pump Cretes Dual Ram; Rock Drill - Crawler or Skid Rig; Rock Drill - Truck
+Mounted; Rock/Track Tamper; Roto Mill Grinder; Slip-Form Paver; Snow Melters; Soil Test Drill Rig (Truck Mounted); Straddle
+Buggies; Hydraulic Telescoping Form (Tunnel); Operation of Tieback Machine; Tractor Drawn Belt Loader; Tractor Drawn Belt
+Loader (with attached pusher - two engineers); Tractor with Boom; Tractaire with Attachments; Traffic Barrier Transfer Machine;
+Trenching; Truck Mounted Concrete Pump with Boom; Raised or Blind Hole Drills (Tunnel Shaft); Underground Boring and/or
+Mining Machines 5 ft. in diameter and over tunnel, etc; Underground Boring and/or Mining Machines under 5 ft. in diameter;
+Wheel Excavator; Widener (APSCO).
+Class 2. Batch Plant; Bituminous Mixer; Boiler and Throttle Valve; Bulldozers; Car Loader Trailing Conveyors; Combination Backhoe
+Front Endloader Machine (Less than 1 cu. yd. Backhoe Bucket or over or with attachments); Compressor and Throttle Valve;
+Compressor, Common Receiver (3); Concrete Breaker or Hydro Hammer; Concrete Grinding Machine; Concrete Mixer or Paver 7S
+Cook County Prevailing Wage Rates posted on 11/18/2026
+Series to and including 27 cu. ft.; Concrete Spreader; Concrete Curing Machine, Burlap Machine, Belting Machine and Sealing
+Machine; Concrete Wheel Saw; Conveyor Muck Cars (Haglund or Similar Type); Drills, All; Finishing Machine - Concrete; Highlift
+Shovels or Front Endloader; Hoist - Sewer Dragging Machine; Hydraulic Boom Trucks (All Attachments); Hydro-Blaster; Hydro
+Excavating (excluding hose work); Laser Screed; All Locomotives, Dinky; Off-Road Hauling Units (including articulating) Non Self-
+Loading Ejection Dump; Pump Cretes: Squeeze Cretes - Screw Type Pumps, Gypsum Bulker and Pump; Roller, Asphalt; Rotary
+Snow Plows; Rototiller, Seaman, etc., self-propelled; Self-Propelled Compactor; Spreader - Chip - Stone, etc.; Scraper - Single/Twin
+Engine/Push and Pull; Scraper - Prime Mover in Tandem (Regardless of Size); Tractors pulling attachments, Sheeps Foot, Disc,
+Compactor, etc.; Tug Boats.
+Class 3. Boilers; Brooms, All Power Propelled; Cement Supply Tender; Compressor, Common Receiver (2); Concrete Mixer (Two
+Bag and Over); Conveyor, Portable; Farm-Type Tractors Used for Mowing, Seeding, etc.; Forklift Trucks; Grouting Machine; Hoists,
+Automatic; Hoists, All Elevators; Hoists, Tugger Single Drum; Jeep Diggers; Low Boys; Pipe Jacking Machines; Post-Hole Digger;
+Power Saw, Concrete Power Driven; Pug Mills; Rollers, other than Asphalt; Seed and Straw Blower; Steam Generators; Stump
+Machine; Winch Trucks with "A" Frame; Work Boats; Tamper-Form-Motor Driven.
+Class 4. Air Compressor; Combination - Small Equipment Operator; Directional Boring Machine; Generators; Heaters, Mechanical;
+Hydraulic Power Unit (Pile Driving, Extracting, or Drilling); Light Plants, All (1 through 5); Pumps, over 3" (1 to 3 not to exceed a
+total of 300 ft.); Pumps, Well Points; Vacuum Trucks (excluding hose work); Welding Machines (2 through 5); Winches, 4 Small
+Electric Drill Winches.
+Class 5. SkidSteer Loader (all); Brick Forklifts; Oilers.
+Class 6. Field Mechanics and Field Welders
+Class 7. Dowell Machine with Air Compressor; Gradall and machines of like nature.
+OPERATING ENGINEER - FLOATING
+Class 1. Craft Foreman; Master Mechanic; Diver/Wet Tender; Engineer; Engineer (Hydraulic Dredge).
+Class 2. Crane/Backhoe Operator; Boat Operator with towing endorsement; Mechanic/Welder; Assistant Engineer (Hydraulic
+Dredge); Leverman (Hydraulic Dredge); Diver Tender.
+Class 3. Deck Equipment Operator, Machineryman, Maintenance of Crane (over 50 ton capacity) or Backhoe (115,000 lbs. or
+more); Tug/Launch Operator; Loader/Dozer and like equipment on Barge, Breakwater Wall, Slip/Dock, or Scow, Deck Machinery,
+etc.
+Class 4. Deck Equipment Operator, Machineryman/Fireman (4 Equipment Units or More); Off Road Trucks; Deck Hand, Tug
+Engineer, Crane Maintenance (50 Ton Capacity and Under) or Backhoe Weighing (115,000 pounds or less); Assistant Tug
+Operator.
+Class 5. Friction or Lattice Boom Cranes.
+Cook County Prevailing Wage Rates posted on 11/18/2026
+Class 6. ROV Pilot, ROV Tender
+SURVEY WORKER
+Operates survey equipment (such as levels, transits, data collectors, GPS and robotic total stations) for the purpose of performing
+construction layout and/or grade checking.
+SURVEY FOREMAN
+Operates survey equipment (such as levels, transits, data collectors, GPS and robotic total stations) for the purpose of performing
+construction layout and/or grade checking; oversees survey crew operations; and/or coordinates work of survey crews.
+TERRAZZO FINISHER
+The handling of sand, cement, marble chips, and all other materials that may be used by the Mosaic Terrazzo Mechanic, and the
+mixing, grinding, grouting, cleaning and sealing of all Marble, Mosaic, and Terrazzo work, floors, base, stairs, and wainscoting by
+hand or machine, and in addition, assisting and aiding Marble, Masonic, and Terrazzo Mechanics.
+TRAFFIC SAFETY Worker I
+Traffic Safety Worker I - work associated with the delivery, installation, pick-up and servicing of safety devices during periods of
+roadway construction, including such work as set-up and maintenance of barricades, barrier wall reflectors, drums, cones,
+delineators, signs, crash attenuators, glare screen and other such items, and the layout and application or removal of conflicting
+and/or temporary roadway markings utilized to control traffic in construction zones, as well as flagging for these operations.
+TRAFFIC SAFETY WORKER II
+Work associated with the installation and removal of permanent pavement markings and/or pavement markers including both
+installations performed by hand and installations performed by truck.
+TRUCK DRIVER - BUILDING, HEAVY AND HIGHWAY CONSTRUCTION - EAST & WEST
+Class 1. Two or three Axle Trucks. A-frame Truck when used for transportation purposes; Air Compressors and Welding
+Machines, including those pulled by cars, pick-up trucks and tractors; Ambulances; Batch Gate Lockers; Batch Hopperman; Car
+and Truck Washers; Carry-alls; Fork Lifts and Hoisters; Helpers; Mechanics Helpers and Greasers; Oil Distributors 2-man
+operation; Pavement Breakers; Pole Trailer, up to 40 feet; Power Mower Tractors; Self-propelled Chip Spreader; Skipman; Slurry
+Trucks, 2-man operation; Slurry Truck Conveyor Operation, 2 or 3 man; Teamsters; Unskilled Dumpman; and Truck Drivers
+hauling warning lights, barricades, and portable toilets on the job site.
+Class 2. Four axle trucks; Dump Crets and Adgetors under 7 yards; Dumpsters, Track Trucks, Euclids, Hug Bottom Dump
+Turnapulls or Turnatrailers when pulling other than self-loading equipment or similar equipment under 16 cubic yards; Mixer
+Trucks under 7 yards; Ready-mix Plant Hopper Operator, and Winch Trucks, 2 Axles.
+Class 3. Five axle trucks; Dump Crets and Adgetors 7 yards and over; Dumpsters, Track Trucks, Euclids, Hug Bottom Dump
+Cook County Prevailing Wage Rates posted on 11/18/2026
+Turnatrailers or turnapulls when pulling other than self-loading equipment or similar equipment over 16 cubic yards; Explosives
+and/or Fission Material Trucks; Mixer Trucks 7 yards or over; Mobile Cranes while in transit; Oil Distributors, 1-man operation;
+Pole Trailer, over 40 feet; Pole and Expandable Trailers hauling material over 50 feet long; Slurry trucks, 1-man operation; Winch
+trucks, 3 axles or more; Mechanic--Truck Welder and Truck Painter.
+Class 4. Six axle trucks; Dual-purpose vehicles, such as mounted crane trucks with hoist and accessories; Foreman; Master
+Mechanic; Self-loading equipment like P.B. and trucks with scoops on the front.
+Other Classifications of Work:
+For definitions of classifications not otherwise set out, the Department generally has on file such definitions which are available.
+If a task to be performed is not subject to one of the classifications of pay set out, the Department will upon being contacted
+state which neighboring county has such a classification and provide such rate, such rate being deemed to exist by reference in
+this document. If no neighboring county rate applies to the task, the Department shall undertake a special determination, such
+special determination being then deemed to have existed under this determination. If a project requires these, or any
+classification not listed, please contact IDOL at 217-782-1710 for wage rates or clarifications.
+LANDSCAPING
+Landscaping work falls under the existing classifications for laborer, operating engineer and truck driver. The work performed by
+landscape plantsman and landscape laborer is covered by the existing classification of laborer. The work performed by
+landscape operators (regardless of equipment used or its size) is covered by the classifications of operating engineer. The work
+performed by landscape truck drivers (regardless of size of truck driven) is covered by the classifications of truck driver.
+MATERIAL TESTER & MATERIAL TESTER/INSPECTOR I AND II
+Notwithstanding the difference in the classification title, the classification entitled "Material Tester I" involves the same job duties
+as the classification entitled "Material Tester/Inspector I". Likewise, the classification entitled "Material Tester II" involves the same
+job duties as the classification entitled "Material Tester/Inspector II".
+Cook County Prevailing Wage Rates posted on 11/18/2026
+Cook County Prevailing Wage Rates posted on 11/18/2026
+

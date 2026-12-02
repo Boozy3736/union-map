@@ -1,0 +1,360 @@
+Overtime
+Trade Title Rg Type C Base Foreman M-F Sa Su Hol H/W Pension Vac Trng
+Other
+Ins
+Add OT
+1.5x owed
+Add OT
+2.0x owed
+ASBESTOS ABT-GEN N ALL 36.83 37.83 1.5 1.5 2.0 2.0 9.75 23.25 0.00 0.80 16.50 33.00
+ASBESTOS ABT-GEN NE ALL 39.08 40.08 1.5 1.5 2.0 2.0 9.25 21.50 0.00 0.80 15.38 30.75
+ASBESTOS ABT-GEN NW ALL 39.54 40.54 1.5 1.5 2.0 2.0 9.75 20.54 0.00 0.80 15.15 30.29
+ASBESTOS ABT-GEN S ALL 36.60 37.60 1.5 1.5 2.0 2.0 9.75 23.48 0.00 0.80 16.62 33.23
+ASBESTOS ABT-GEN SE ALL 36.62 37.62 1.5 1.5 2.0 2.0 9.75 23.46 0.00 0.80 16.61 33.21
+ASBESTOS ABT-MEC All BLD 42.10 43.10 1.5 1.5 2.0 2.0 11.20 7.25 0.00 1.00 0.00 0.00 0.00
+BOILERMAKER All BLD 48.00 51.50 1.5 1.5 2.0 2.0 7.07 28.48 0.00 1.29 0.00 0.00 0.00
+BRICK MASON All BLD 43.60 46.22 1.5 1.5 2.0 2.0 11.35 16.58 0.00 1.46 0.00 0.00
+CARPENTER All ALL 47.37 49.87 1.5 1.5 2.0 2.0 11.22 12.70 0.00 0.73 0.00 0.00 0.00
+CEMENT MASON All ALL 40.00 41.00 1.5 1.5 2.0 2.0 13.75 19.50 0.00 0.65 0.00 0.00 0.00
+CERAMIC TILE FINISHER All BLD 29.20 1.5 1.5 2.0 2.0 10.80 9.18 1.00 0.89 0.00 0.00
+ELECTRIC PWR EQMT OP NW ALL 57.12 57.12 1.5 1.5 2.0 2.0 7.50 15.99 0.00 0.57 4.00 0.00 0.00
+ELECTRIC PWR EQMT OP SE ALL 58.64 70.70 1.5 1.5 2.0 2.0 9.23 16.42 0.00 0.59 0.00 13.12 26.24
+ELECTRIC PWR GRNDMAN NW ALL 37.67 37.67 1.5 1.5 2.0 2.0 7.50 10.55 0.00 0.38 4.00 0.00 0.00
+ELECTRIC PWR GRNDMAN SE ALL 43.79 70.70 1.5 1.5 2.0 2.0 6.89 12.26 0.00 0.44 0.00 9.80 19.59
+ELECTRIC PWR LINEMAN NW ALL 66.70 70.45 1.5 1.5 2.0 2.0 7.50 18.68 0.00 0.67 4.00 0.00 0.00
+ELECTRIC PWR LINEMAN SE ALL 67.43 70.70 1.5 1.5 2.0 2.0 10.61 18.88 0.00 0.67 0.00 15.08 30.16
+ELECTRIC PWR TRK DRV NW ALL 42.66 42.66 1.5 1.5 2.0 2.0 7.50 11.95 0.00 0.43 4.00 0.00 0.00
+ELECTRIC PWR TRK DRV SE ALL 47.88 70.70 1.5 1.5 2.0 2.0 7.53 13.41 0.00 0.48 0.00 10.71 21.42
+ELECTRICIAN NW ALL 54.53 58.28 1.5 1.5 2.0 2.0 11.60 16.34 0.00 0.27 1.25 0.95 1.91
+ELECTRICIAN SE ALL 54.95 58.25 1.5 1.5 2.0 2.0 9.85 16.79 0.00 1.51 3.59 15.85 31.74
+ELECTRONIC SYSTEM TECH NW BLD 41.60 44.60 1.5 1.5 2.0 2.0 11.60 10.50 0.00 0.40 0.62 1.25
+ELECTRONIC SYSTEM TECH SE BLD 44.08 47.08 1.5 1.5 2.0 2.0 4.40 12.34 0.00 0.40 2.00 0.66 1.32
+ELEVATOR CONSTRUCTOR All BLD 65.43 73.61 2.0 2.0 2.0 2.0 16.37 21.76 5.23 0.85 0.00 0.00
+FLOOR LAYER All BLD 42.57 44.07 1.5 1.5 2.0 2.0 11.22 12.70 0.00 0.73 0.00 0.00 0.00
+GLAZIER All BLD 47.67 50.67 1.5 1.5 2.0 2.0 10.36 14.61 0.00 1.36 0.00 0.00 0.00
+HEAT/FROST INSULATOR All BLD 41.13 42.13 1.5 1.5 2.0 2.0 11.24 13.35 0.00 0.95 0.00 0.00
+Madison County Prevailing Wage Rates posted on 11/18/2026
+IRON WORKER All ALL 43.35 45.60 1.5 1.5 2.0 2.0 10.90 20.25 0.00 0.83 0.00 15.99 31.98
+LABORER N ALL 36.33 37.33 1.5 1.5 2.0 2.0 9.75 23.25 0.00 0.80 16.50 33.00
+LABORER NE ALL 38.58 39.58 1.5 1.5 2.0 2.0 9.25 21.50 0.00 0.80 15.38 30.75
+LABORER NW ALL 39.04 40.04 1.5 1.5 2.0 2.0 9.75 20.54 0.00 0.80 15.15 30.29
+LABORER S ALL 36.10 37.10 1.5 1.5 2.0 2.0 9.75 23.48 0.00 0.80 16.62 33.23
+LABORER SE ALL 36.12 37.12 1.5 1.5 2.0 2.0 9.75 23.46 0.00 0.80 16.61 33.21
+MACHINIST All BLD 61.89 65.89 1.5 1.5 2.0 2.0 14.43 9.95 1.85 1.47 0.00 0.00
+MARBLE FINISHER All BLD 29.20 1.5 1.5 2.0 2.0 10.80 9.18 1.00 0.89 0.00 0.00
+MARBLE MASON All BLD 35.01 1.5 1.5 2.0 2.0 10.80 11.17 1.00 0.94 0.00 0.00
+MILLWRIGHT All ALL 47.37 49.87 1.5 1.5 2.0 2.0 11.22 12.70 0.00 0.73 0.00 0.00 0.00
+OPERATING ENGINEER All BLD 1 51.70 53.70 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 2 50.57 52.57 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 3 46.09 48.09 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 4 52.70 54.70 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 5 53.70 55.70 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 6 54.25 56.25 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 7 54.55 56.55 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 8 54.85 56.85 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 9 55.50 57.50 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 10 56.00 58.00 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 11 53.70 55.70 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 12 54.70 56.70 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 13 51.70 53.70 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All BLD 14 46.15 48.15 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 1 50.20 52.20 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 2 49.07 51.07 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 3 44.59 46.59 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 4 51.20 53.20 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 5 52.20 54.20 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 6 52.75 54.75 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+Madison County Prevailing Wage Rates posted on 11/18/2026
+OPERATING ENGINEER All HWY 7 53.05 55.05 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 8 53.35 55.35 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 9 54.00 56.00 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 10 54.50 56.50 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 11 52.20 54.20 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 12 53.20 55.20 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+OPERATING ENGINEER All HWY 13 44.65 46.65 1.5 1.5 2.0 2.0 15.45 22.75 0.00 1.90 20.05 40.10
+PAINTER All BLD 36.49 38.49 1.5 1.5 2.0 2.0 8.50 15.68 0.00 0.70 0.00 0.00 0.00
+PAINTER All HWY 37.69 39.69 1.5 1.5 2.0 2.0 8.50 15.68 0.00 0.70 0.00 0.00 0.00
+PAINTER OVER 30 FT. All BLD 37.49 39.49 1.5 1.5 2.0 2.0 8.50 15.68 0.00 0.70 0.00 0.00 0.00
+PAINTER PWR EQMT All BLD 37.49 39.49 1.5 1.5 2.0 2.0 8.50 15.68 0.00 0.70 0.00 0.00 0.00
+PAINTER PWR EQMT All HWY 38.69 40.69 1.5 1.5 2.0 2.0 8.50 15.68 0.00 0.70 0.00 0.00 0.00
+PILEDRIVER All ALL 47.37 49.87 1.5 1.5 2.0 2.0 11.22 12.70 0.00 0.73 0.00 0.00 0.00
+PIPEFITTER N BLD 51.61 56.77 1.5 1.5 2.0 2.0 8.55 11.40 0.00 1.50 0.00 0.00 0.00
+PIPEFITTER S BLD 49.00 54.00 1.5 1.5 2.0 2.0 12.61 11.46 0.00 2.15 0.00 0.00 0.00
+PLASTERER All BLD 38.00 38.50 1.5 1.5 2.0 2.0 13.75 12.60 0.00 0.75 0.00 0.00 0.00
+PLUMBER N BLD 51.61 56.77 1.5 1.5 2.0 2.0 8.55 11.40 0.00 1.50 0.00 0.00 0.00
+PLUMBER S BLD 51.00 54.00 1.5 1.5 2.0 2.0 12.35 9.75 0.00 2.20 0.00 0.00 0.00
+ROOFER All BLD 41.60 44.60 1.5 1.5 2.0 2.0 10.15 11.70 0.00 0.91 0.00 0.00
+SHEETMETAL WORKER All ALL 45.58 48.08 1.5 1.5 2.0 2.0 11.85 10.53 2.74 0.77 1.88 0.00 0.00
+SPRINKLER FITTER All BLD 54.23 58.23 2.0 2.0 2.0 2.0 13.20 16.95 0.00 1.30 0.00 0.00 0.00
+TERRAZZO FINISHER All BLD 29.20 1.5 1.5 2.0 2.0 10.80 9.18 1.00 0.89 0.00 0.00
+TERRAZZO MASON All BLD 35.01 1.5 1.5 2.0 2.0 10.80 11.17 1.00 0.94 0.00 0.00
+TRUCK DRIVER All ALL 1 48.21 52.57 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All ALL 2 48.79 52.57 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All ALL 3 49.11 52.57 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All ALL 4 49.46 52.57 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All ALL 5 50.57 52.57 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All O&C 1 38.57 42.06 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All O&C 2 39.03 42.06 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+Madison County Prevailing Wage Rates posted on 11/18/2026
+TRUCK DRIVER All O&C 3 39.29 42.06 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All O&C 4 39.57 42.06 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+TRUCK DRIVER All O&C 5 40.46 42.06 1.5 1.5 2.0 2.0 16.11 8.70 0.00 0.25 0.00 0.00 0.00
+Legend
+Rg Region
+Type Trade Type - All,Highway,Building,Floating,Oil & Chip,Rivers
+C Class
+Base Base Wage Rate
+OT M-F Unless otherwise noted, OT pay is required for any hour greater than 8 worked each day, Mon through Fri. The number
+listed is the multiple of the base wage.
+OT Sa Overtime pay required for every hour worked on Saturdays
+OT Su Overtime pay required for every hour worked on Sundays
+OT Hol Overtime pay required for every hour worked on Holidays
+H/W Health/Welfare benefit
+Vac Vacation
+Trng Training
+Other Ins Employer hourly cost for any other type(s) of insurance provided for benefit of worker.
+Explanations MADISON COUNTY
+ELECTRICIANS AND ELECTRIC SYSTEMS TECHNICIAN (NORTHWEST) - Townships of Godfrey, Foster and Wood River, and the
+western one mile of Moro, Ft. Russell and Edwardsville, south to the north side of Hwy. 66 and west to the Mississippi River. This
+includes SIU-Edwardsville Dental Facility and Alton Mental Health Hospital.
+ELECTRICIANS AND ELECTRIC SYSTEMS TECHNICIAN (SOUTHEAST) - Remainder of county not covered by ELECTRICIANS AND
+ELECTRIC SYSTEMS TECHNICIAN (NW) including SIU-Edwardsville Main Campus.
+LABORERS and ASBESTOS ABATEMENT - GEN
+NORTHWEST - All that part of Madison County lying westerly of the following described Line 1:
+Line 1: Commencing at the Northwest Corner of Madison County, said corner is approximately 0.1 miles west of Airport Road and
+0.8 miles north of Jones Road; thence easterly along the North Line of Madison County 15.2 miles to the intersection of the North
+Line of Madison County and an abandoned railroad grade and the Point of Beginning of the line to be described, said Point of
+Beginning is approximately 0.2 miles west of Zimmerman Road; thence southwesterly 2.0 miles to a point on Seiler Road, said
+point located 0.2 miles East along Seiler Road from the intersection of Seiler Road and Bertels Road: thence southwesterly 2.1
+miles to the intersection of E Golike Lane and Bethalto Road; thence southwesterly 1.2 miles to the intersection of Cody Lane and
+Kaleb Court; thence southwesterly 3.2 miles to the intersection of College Avenue (also known as Illinois State Highway 111/140)
+and Powder Mill Road; thence southwesterly 2.2 miles to the intersection of East Broadway and Illinois State Highway 3: thence
+Madison County Prevailing Wage Rates posted on 11/18/2026
+southwesterly along the west bank of the Wood River 1.8 miles to the South Line of Madison County and there terminating, said
+South Line of the County being the Mississippi River.
+NORTH - All that part of Madison County lying easterly of Line 1 described above and westerly of Line 2 as described below:
+Line 2: Commencing at the Northwest Corner of Madison County, said corner is approximately 0.1 miles west of Airport Road and
+0.8 miles north of Jones Road; thence easterly along the North Line of Madison County 16.6 miles to a point on the North Line of
+Madison County and the Point of Beginning of the line to be described, said Point of Beginning is approximately 0.3 miles west of
+Illinois State Highway 159; thence southeasterly 2.7 miles to the intersection of Renken Road and St. James Drive; thence
+southwesterly 2.5 miles to the intersection of Midway Drive and Lake Street; thence southwesterly 5.3 miles to the intersection of
+Bangert Drive and Rock Hill Road; thence southwesterly 4.4 miles to the intersection of Illinois State Highway 255 and the South
+bank of the Cahokia Diversion (drainage) Channel; thence westerly along the South bank of the Cahokia Diversion (drainage)
+Channel 4.0 miles to the West Line of Madison County and there terminating, said West Line of the County being the Mississippi
+River.
+NORTHEAST - All of Madison County except those parts lying westerly of Line 2 described above and southerly of Line 3 as
+described below:
+Line 3: Commencing at the Southeast Corner of Madison County, said corner is approximately the intersection of Lee Road and
+Schumacher Road; thence westerly along the South Line of Madison County which is also Lee Road 2.8 miles to a tee intersection
+of Lee Road and St. Clair County Road 330 E; thence continuing west along the South Line of Madison County 3.3 miles to the
+Point of Beginning of the line to be described, said Point of Beginning lies 0.5 miles south of Rose Road and 1.0 miles West of
+Illinois State Highway 160; thence northwesterly 6.1 miles to a point on Hickory Flat Road (also known as County Road 600 N),
+said point located 0.2 miles west along Hickory Flat Road from the intersection of Hickory Flat Road and Deer Creek Trail; thence
+westerly along Hickory Flat Road 2.5 miles to an intersection with Marine Road; thence continuing westerly 1.7 miles to the
+intersection of 4 Corners Lane and Triad Road; thence northwesterly 4.5 miles to the intersection of Goshen Road and Illinois
+State Highway 143; thence southwesterly 3.2 miles to the intersection of Mont Road and Ridge View Road, hereinafter referred to
+as POINT A; thence westerly 4.7 miles to the intersection of Supporting Services Drive and University Drive; thence westerly 2.0
+miles to the intersection of Sand Road and Wanda Road; thence westerly along Wanda Road 0.4 miles to a corner of Wanda
+Road; thence southeryly 4.2 miles to the intersection of Illinois State Highway 162 and Old Edwardsville Road; thence southerly
+1.3 miles to the intersection of Douglas Lane and Kelly Drive; thence southwesterly 0.8 miles to the intersection of Horseshoe
+Lake Road and Hanfelder Road; thence southwesterly 3.1 miles to a point on the South Line of Madison County and there
+terminating, said point of termination located 0.5 miles West along Collinsville Road from the intersection of Collinsville Road and
+Sand Prairie Road.
+SOUTHEAST - All that part of Madison County lying southerly of Line 3 above and easterly of Line 4 as described below:
+Line 4: Beginning at the aforementioned POINT A: thence southwesterly 1.4 miles to the intersection of Old Troy Road and Glen
+Crossing Road; thence south along Old Troy Road 0.8 miles to an intersection with Illinois State Highway 162; thence continuing
+south 1.6 miles to Troy Road; thence westerly along Troy Road 0.1 mile to the intersection of Troy Road and North Wilson
+Heights Road; thence southeasterly 3.6 miles to the intersection of Lebanon Road and South Liberty Road; thence southwesterly
+1.2 miles to the intersection of the South Line of Madison County and Heck Road and there terminating, said point of termination
+Madison County Prevailing Wage Rates posted on 11/18/2026
+located approximately 0.1 mile north of the intersection of Witte Road and Heck Road.
+SOUTH - All that part of Madison County lying southery of Line 3 above and westerly of Line 4 as described above.
+PLUMBERS AND PIPEFITTERS (SOUTH) - That part of the county South of a line between Mitchell and Highland including the
+town of Glen Carbon.
+The following list is considered as those days for which holiday rates of wages for work performed apply: New Years Day,
+Memorial Day, Fourth of July, Labor Day, Thanksgiving Day, Christmas Day and Veterans Day in some classifications/counties.
+Generally, any of these holidays which fall on a Sunday is celebrated on the following Monday. This then makes work performed
+on that Monday payable at the appropriate overtime rate for holiday pay. Common practice in a given local may alter certain
+days of celebration. If in doubt, please check with IDOL.
+Oil and chip resealing (O&C) means the application of road oils and liquid asphalt to coat an existing road surface, followed by
+application of aggregate chips or gravel to coated surface, and subsequent rolling of material to seal the surface.
+EXPLANATION OF CLASSES
+ASBESTOS - GENERAL - removal of asbestos material/mold and hazardous materials from any place in a building, including
+mechanical systems where those mechanical systems are to be removed. This includes the removal of asbestos materials/mold
+and hazardous materials from ductwork or pipes in a building when the building is to be demolished at the time or at some close
+future date.
+ASBESTOS - MECHANICAL - removal of asbestos material from mechanical systems, such as pipes, ducts, and boilers, where the
+mechanical systems are to remain.
+CERAMIC TILE FINISHER AND MARBLE FINISHER
+The handling, at the building site, of all sand, cement, tile, marble or stone and all other materials that may be used and installed
+by [a] tile layer or marble mason. In addition, the grouting, cleaning, sealing, and mixing on the job site, and all other work as
+required in assisting the setter. The term "Ceramic" is used for naming the classification only and is in no way a limitation of the
+product handled. Ceramic takes into consideration most hard tiles.
+ELECTRONIC SYSTEMS TECHNICIAN
+Installation, service and maintenance of low-voltage systems which utilizes the transmission and/or transference of voice, sound,
+vision, or digital for commercial, education, security and entertainment purposes for the following: TV monitoring and
+surveillance, background/foreground music, intercom and telephone interconnect, field programming, inventory control systems,
+microwave transmission, multi-media, multiplex, radio page, school, intercom and sound burglar alarms and low voltage master
+clock systems.
+Excluded from this classification are energy management systems, life safety systems, supervisory controls and data acquisition
+systems not intrinsic with the above listed systems, fire alarm systems, nurse call systems and raceways exceeding fifteen feet in
+Madison County Prevailing Wage Rates posted on 11/18/2026
+length.
+OPERATING ENGINEER - BUILDING
+GROUP I
+Cranes, Draglines, Shovels, Skimmer Scoops, Clamshells or Derrick Boats, Pile Drivers, Crane-Type Backhoes, Asphalt Plant
+Operators, Concrete Plant Operators, Dredges, Asphalt Spreading Machines, Screws on Asphalt Spreading Machines, All
+Locomotives, Cable Ways or Tower Machines, Hoists, Hydraulic Backhoes, Ditching Machines, or Backfiller, Cherrypickers,
+overhead Cranes, Roller, Steam or Gas, Concrete Pavers, Excavator Concrete Breakers, Concrete Pumps, Bulk Cement Plants,
+Cement Pumps, Derrick-Type Drills, Boat Operators, Motor Graders or Pushcats, Scoops or Tournapulls, Bulldozers, Endloaders or
+Fork Lifts, Power Blade or Elevating Graders, Winch Cats, Boom or Winch Trucks or Boom Tractors, Pipe Wrapping or Painting
+Machines, Asphalt Plant Engineer, Journeyman Lubricating Engineer, Drills (other than derrick type), Mud Jacks, or Well Drilling
+Machines, Boring Machines or Track Jacks, Mixers, Conveyors (two), Air Compressors (two) Water Pumps, regardless of size (two),
+Welding Machines (two), Siphons or Jets (two), Winch Head or Apparatuses (two), Light Plants (two), Waterblasters (two), all
+Tractors, regardless of size (straight tractor only), Fireman on Stationary Boilers, Automatic Elevators, Form Grading Machines,
+Finishing Machines, Power Sub-Grader or Ribbon Machines, Longitudinal Floats, Distributor Operators on Trucks, Winch Heads or
+Apparatuses (one), Mobil Track air and heaters (two to five), Heavy Equipment Greaser, Relief Operator, Assistant Master
+Mechanic and Heavy Duty Mechanic, Autonomous and semi-autonomous equipment, concrete saws of all types and sizes with
+their attachments, gob-hoppers, excavators all sizes, the repair, greasing, and fueling of all diesel hammers, the operation, set-up
+and cleaning of bidwells, concrete placement booms, the alterations, repair of all barges, water blasters of all sizes and their
+clutches, mobile lifts, hydraulic jacks where used for hoisting, diesel or gas powered flashing signs used for traffic control, micro
+pavers, log skiders, iceolators used on and off of pipeline, condor cranes, drill rigs of all sizes, bow boats, survey boats, ross
+carriers, bob-cats and all their attachments, skid steer loaders and all their attachments, creter crane, direct drive electric motors
+the bolting and unbolting the adjusting and shimming, (dewatering jobs, whirley crane, conveyor belts) etc., batch plants (all
+sizes), roto mills, conveyors systems of any size and any configuration, hydroseeders and straw-blowers all sizes, operation, repair,
+service of all vibratory hammers, all power pacs and their controls regardless of location, curtains or brush burning machines,
+stump cutter machines, grout machines regardless of size, Nail Launchers when mounted on a machine or self-propelled, con-
+cover machines, Goldhofer and similar S.P.M.T. (self-propelled modular transporters) heavy transport units and all Operators
+(except those listed below).
+GROUP II
+Assistant Operators
+GROUP III
+Air Compressors (one), Water Pumps, regardless of size (one), Water-blasters (one), Welding Machine (one), Mixers (one bag),
+Conveyor (one), Siphon or Jet (one), Light Plant (one), Heater (one), Immobile Track Air (one), and Self-Propelled Walk Behind
+Rollers.
+GROUP IV
+CCO-17 ton and below
+Madison County Prevailing Wage Rates posted on 11/18/2026
+GROUP V
+CCO-17.5 to 35 Ton and Boom to 50'
+GROUP VI
+CCO-35.5 to 75 Ton and Boom to 100'
+GROUP VII
+CCO-75.5 to 125 Ton and Boom to 125'
+GROUP VIII
+CCO- 125.5 to 200 Ton and Boom to 100'
+GROUP IX
+CCO-200.5 to 300 Ton and Boom to 100'
+GROUP X
+CCO-300.5 to 450 Ton and Boom to 150'
+GROUP XI
+Master Mechanic
+GROUP XII
+Operator Foreman, Licensed Boat Pilot
+GROUP XIII
+Track type hydraulic hoes & crawler gradealls prep time.
+GROUP XIV
+Fireman on Whirlies and Heavy Equipment Oilers, Truck Cranes, Dredges, Monigans, Large Cranes - (Over 65-ton rated capacity)
+Concrete Plant Oiler, Blacktop Plant oiler and Creter Crane Oiler (when required), barge tenders, oilers on drill rigs used for
+caisson or for pile driving and Oiler.
+OPERATING ENGINEERS - Highway
+GROUP I
+Cranes, Draglines, Shovels, Skimmer Scoops, Clamshells or Derrick Boats, Pile Drivers, Crane-Type Backhoes, Asphalt Plant
+Operators, Concrete Plant Operators, Dredges, Asphalt Spreading Machines, Screws on Asphalt Spreading Machines, All
+Locomotives, Cable Ways or Tower Machines, Hoists, Hydraulic Backhoes, Ditching Machines, or Backfiller, Cherrypickers,
+overhead Cranes, Roller, Steam or Gas, Concrete Pavers, Excavator Concrete Breakers, Concrete Pumps, Bulk Cement Plants,
+Cement Pumps, Derrick¬Type Drills, Boat Operators, Motor Graders or Pushcats, Scoops or Tournapulls, Bulldozers, Endloaders or
+Fork Lifts, Power Blade or Elevating Graders, Winch Cats, Boom or Winch Trucks or Boom Tractors, Pipe Wrapping or Painting
+Madison County Prevailing Wage Rates posted on 11/18/2026
+Machines, Asphalt Plant Engineer, Journeyman Lubricating Engineer, Drills (other than derrick type), Mud Jacks, or Well Drilling
+Machines, Boring Machines or Track Jacks, Mixers, Conveyors (two), Air Compressors (two) Water Pumps, regardless of size (two),
+Welding Machines (two), Siphons or Jets (two), Winch Head or Apparatuses (two), Light Plants (two), Waterblasters (two), all
+Tractors, regardless of size (straight tractor only), Fireman on Stationary Boilers, Automatic Elevators, Form Grading Machines,
+Finishing Machines, Power Sub-Grader or Ribbon Machines, Longitudinal Floats, Distributor Operators on Trucks, Winch Heads or
+Apparatuses (one), Mobil Track air and heaters (two to five), Heavy Equipment Greaser, Relief Operator, Assistant Master
+Mechanic and Heavy Duty Mechanic, concrete saws of all types and sizes with their attachments, gob¬hoppers, excavators all
+sizes, the repair, greasing, and fueling of all diesel hammers, the operation, set-up and cleaning of bidwells, concrete placement
+booms, the alterations, repair of all barges, water blasters of all sizes and their clutches, mobile lifts, hydraulic jacks where used
+for hoisting, diesel or gas powered flashing sings used for traffic control, micro pavers, log skiders, iceolators used on and off of
+pipeline, condor cranes, drill rigs of all sizes, bow boats, survey boats, ross carriers, bob-cats and all their attachments, skid steer
+loaders and all their attachments, creter crane, direct drive electric motors the bolting and unbolting the adjusting and shimming,
+(dewatering jobs, whirley crane, conveyor belts) etc., batch plants (all sizes), roto mills, conveyors systems of any size and any
+configuration, hydroseeders and straw-blowers all sizes, operation, repair, service of all vibratory hammers, all power pacs and
+their controls regardless of location, curtains or brush burning machines, stump cutter machines, grout machines regardless of
+size, Nail launchers when mounted on a machine or self-propelled, con-cover machines, Goldhofer and similar S.P.M.T. (self-
+propelled modular transporters) heavy transport units and all Operators (except those listed below).
+GROUP II
+Assistant Operators
+GROUP III
+Air Compressors (one), Water Pumps, regardless of size (one), Water-blasters (one), Welding Machine (one), Mixers (one bag),
+Conveyor (one), Siphon or Jet (one), Light Plant (one), Heater (one), Immobile Track Air (one), and Self-Propelled Walk Behind
+Rollers.
+GROUP IV
+CCO-17 ton and below
+GROUP V
+CCO-17.5 to 35 Ton and Boom to 50'
+GROUP VI
+CCO- 35.5 to 75 Ton and Boom to 100'
+GROUP VII
+CCO- 75.5 to 125 Ton and Boom to 75'
+GROUP VIII
+CCO- 125.5 to 200 Ton and Boom to 100'
+GROUP IX
+CCO- 200.5 to 300 Ton and Boom to 100'
+Madison County Prevailing Wage Rates posted on 11/18/2026
+GROUP X
+CCO- 300.5 to 450 Ton and Boom to 150'
+GROUP XI
+Master Mechanic, Working Foreman/Mechanic.
+GROUP XII
+Operator Foreman, licensed boat pilot.
+GROUP XIII
+Fireman on Whirlies and Heavy Equipment Oilers, Truck Cranes, Dredges, Monigans, Large Cranes - (Over 65-ton rated capacity)
+Concrete Plant Oiler, Blacktop Plant Oiler and Creter Crane Oiler (when required), barge tenders, oilers on drill rigs used for
+caisson or for pile driving, and Oiler.
+TRUCK DRIVER - BUILDING, HEAVY AND HIGHWAY CONSTRUCTION Class 1. Drivers on 2 axle trucks hauling less than 9 ton. Air
+compressor and welding machines and brooms, including those pulled by separate units, truck driver helpers, warehouse
+employees, mechanic helpers, greasers and tiremen, pickup trucks when hauling materials, tools, or workers to and from and on-
+the-job site, and fork lifts up to 6,000 lb. capacity.
+Class 2. Two or three axle trucks hauling more than 9 ton but hauling less than 16 ton. A-frame winch trucks, hydrolift trucks,
+vactor trucks or similar equipment when used for transportation purposes. Fork lifts over 6,000 lb. capacity, winch trucks, four
+axle combination units, and ticket writers.
+Class 3. Two, three or four axle trucks hauling 16 ton or more. Drivers on water pulls, articulated dump trucks, mechanics and
+working forepersons, and dispatchers. Five axle or more combination units.
+Class 4. Low Boy and Oil Distributors.
+Class 5. Drivers who require special protective clothing while employed on hazardous waste work.
+TRUCK DRIVER - OIL AND CHIP RESEALING ONLY.
+This shall encompass laborers, workers and mechanics who drive contractor or subcontractor owned, leased, or hired pickup,
+dump, service, or oil distributor trucks. The work includes transporting materials and equipment (including but not limited to,
+oils, aggregate supplies, parts, machinery and tools) to or from the job site; distributing oil or liquid asphalt and aggregate; stock
+piling material when in connection with the actual oil and chip contract. The Truck Driver (Oil & Chip Resealing) wage
+classification does not include supplier delivered materials.
+TERRAZZO FINISHER
+The handling of all materials used for Mosaic and Terrazzo work including preparing, mixing by hand, by mixing machine or
+transporting of pre-mixed materials and distributing with shovel, rake, hoe, or pail, all kinds of concrete foundations necessary for
+Madison County Prevailing Wage Rates posted on 11/18/2026
+Mosaic and Terrazzo work, all cement terrazzo, magnesite terrazzo, Do-O-Tex terrazzo, epoxy matrix ter-razzo, exposed
+aggregate, rustic or rough washed for exterior or interior of buildings placed either by machine or by hand, and any other kind of
+mixture of plastics composed of chips or granules when mixed with cement, rubber, neoprene, vinyl, magnesium chloride or any
+other resinous or chemical substances used for seamless flooring systems, and all other building materials, all similar materials
+and all precast terrazzo work on jobs, all scratch coat used for Mosaic and Terrazzo work and sub-bed, tar paper and wire mesh
+(2x2 etc.) or lath. The rubbing, grinding, cleaning and finishing of same either by hand or by machine or by terrazzo resurfacing
+equipment on new or existing floors. When necessary finishers shall be allowed to assist the mechanics to spread sand bed, lay
+tarpaper and wire mesh (2x2 etc.) or lath. The finishing of cement floors where additional aggregate of stone is added by
+spreading or sprinkling on top of the finished base, and troweled or rolled into the finish and then the surface is ground by
+grinding machines.
+Other Classifications of Work:
+For definitions of classifications not otherwise set out, the Department generally has on file such definitions which are available. If
+a task to be performed is not subject to one of the classifications of pay set out, the Department will upon being contacted state
+which neighboring county has such a classification and provide such rate, such rate being deemed to exist by reference in this
+document. If no neighboring county rate applies to the task, the Department shall undertake a special determination, such
+special determination being then deemed to have existed under this determination. If a project requires these, or any
+classification not listed, please contact IDOL at 217-782-1710 for wage rates or clarifications.
+LANDSCAPING
+Landscaping work falls under the existing classifications for laborer, operating engineer and truck driver. The work performed by
+landscape plantsman and landscape laborer is covered by the existing classification of laborer. The work performed by
+landscape operators (regardless of equipment used or its size) is covered by the classifications of operating engineer. The work
+performed by landscape truck drivers (regardless of size of truck driven) is covered by the classifications of truck driver.
+Madison County Prevailing Wage Rates posted on 11/18/2026
+Madison County Prevailing Wage Rates posted on 11/18/2026
+
