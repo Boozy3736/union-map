@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lookup tests</title>
+<style>
+  body { font: 14px system-ui, sans-serif; margin: 16px; background: #fff; color: #111; }
+  .pass { color: #176c2f; } .fail { color: #b00020; font-weight: 600; }
+  #summary { font-weight: 700; }
+</style>
+</head>
+<body>
+<h1>Lookup tests</h1>
+<p id="summary">running…</p>
+<ul id="results"></ul>
+<script type="module">
+  import("./js/tests.js").catch((e) => {
+    document.getElementById("summary").textContent = "LOAD ERROR: " + e.message;
+    document.getElementById("summary").dataset.failed = "load";
+  });
+</script>
+</body>
+</html>
