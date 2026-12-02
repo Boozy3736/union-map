@@ -1,0 +1,108 @@
+# Union Jurisdiction Lookup
+
+This is a public web page. Type an Illinois or Iowa job-site address, or click the map, to see:
+
+- **Which union local covers that spot** for the Operating Engineers (IUOE), Laborers (LiUNA), Carpenters (UBC) and Cement Masons (OPCMIA). Each answer carries a confidence label:
+  - **Confirmed**: a current published source says so.
+  - **Likely**: inferred, or from an old source.
+  - **Unknown**: no source found. The page says who to call.
+- **The current Illinois prevailing wage rates** for those trades, from the Illinois Department of Labor (IDOL). Every class is shown, with fringes and the total package. There's also a table of all trades in the county.
+
+A **Building / Highway-Heavy** toggle switches both the union answer and the rates.
+
+> **Disclaimer.** The page text is a draft written for you, and it is not legal advice. **Have your attorney review the wording** in `site/index.html` (search for `disc-full`) before relying on it.
+
+---
+
+## Embedding it in Squarespace
+
+1. Edit the Squarespace page and click **Add Block**, then **Code**.
+2. Paste the contents of [`docs/squarespace-embed.html`](docs/squarespace-embed.html).
+3. Turn **Display Source** off, then save.
+
+The block shows the map in a frame about 1000 px tall and links to a full-screen version. Code blocks with iframes work on current Squarespace plans. If yours says scripts aren't allowed, use an **Embed** block with the same `<iframe>` instead.
+
+## How the data is organized (`site/data/`)
+
+| File | What it is | Who changes it |
+|---|---|---|
+| `assignments.csv` | One row per union, county and mode, giving the local | **You** (hand-edited) |
+| `locals.csv` | Office city, address, phone and website for each local, plus the "who to call" contacts | **You** |
+| `counties.geojson`, `il_townships.geojson` | Census county and township outlines | Generated (`python -m tools.geo_build`) |
+| `special_areas.geojson` | Local 150's 8 districts, plus partial-county splits (e.g. east half of Stark = LiUNA 996) | Generated from `tools/split_specs.json` (`python -m tools.splits`) |
+| `wage_regions.geojson` | Drawn IDOL wage-region lines for split counties | Generated from `tools/split_specs.json` |
+| `shade_remainders.geojson` | Map-shading helper | Generated |
+| `il_rates.json`, `rates/<County>.json`, `rates_status.json` | IDOL rates | **Updated automatically every day** |
+
+**Rule of thumb:** a drawn area (a Local 150 district or a split polygon) beats the county row. Where several rows match, the page lists all of them as "split/overlap — confirm".
+
+### Fixing a county (most common edit)
+
+1. On GitHub, open `site/data/assignments.csv` and click the pencil (Edit).
+2. Find the row by union and county, and change these fields:
+   - `local`: written like `Local 309`, or `Local 11 / Area 587`.
+   - `confidence`: `Confirmed`, `Likely` or `Unknown`.
+   - `note`: free text.
+   - `source`: a URL or document.
+   - `as_of`: the date.
+3. Leave `mode` as `both` unless building and highway work go to different locals. In that case, make two rows: one with mode `building` and one with mode `highway`.
+4. For an `Unknown` row, put the name of a row in `locals.csv` in the `contact` column, so the page can say who to call.
+5. If the local is new, add it to `locals.csv` too. The automatic check will flag a local that's missing there.
+6. Commit. The site updates in about a minute.
+
+**Excel works**, but save as **CSV UTF-8**. Keep the `Local 11 / Area 037` style so Excel doesn't strip zeros. If a row can't be read, the page shows a yellow banner naming the line, and keeps working with the rest.
+
+To check your edits on a computer with Python: `python -m tools.validate_data` prints `OK` or lists the problems.
+
+## How the daily rate update works
+
+`.github/workflows/idol-rates.yml` runs **every day at about 5–6 AM Central**. It does the following:
+
+1. Reads IDOL's list of the 102 county PDFs.
+2. Downloads them, and stops if nothing has changed.
+3. If something changed, it reads every PDF and checks the result:
+   - all 102 counties are present
+   - all four trades are in each county
+   - no zero rates
+4. **If the check fails**, nothing is published. The site keeps the previous rates and shows a banner that newer rates exist on IDOL's site. A GitHub **Issue** is opened, and GitHub emails you.
+5. **If the check passes**, it publishes the new rates and keeps a full copy in `archive/idol/`.
+6. **If IDOL changed the wording of a county's region split** (e.g. "east of Route 26"), it opens an Issue. Until someone redraws that county's line in `tools/split_specs.json` and runs `python -m tools.splits`, the page shows every region's rate for that county instead of guessing.
+
+You can run it by hand under **Actions → IL prevailing wage rates → Run workflow**.
+
+## Known gaps: who to call
+
+A phone call clears up most of these. Fix the CSV afterwards.
+
+| Gap | Call |
+|---|---|
+| Carpenters: which local covers each Iowa county (Iowa joined the regional council Jan 2026); how Cook County is split among Locals 1, 10, 13, 58 and 272 | Mid-America Carpenters Regional Council, 312-787-3076. Iowa locals: 106 (515-262-8079), 308 (319-363-0279), 678 (563-582-8521), 948 (712-255-1567), 1260 (319-338-1638) |
+| Cement Masons: Area 544 boundaries (Rock Island, Mercer, Henderson); Henry and Stark counties; Scott County IA | Local 18, Rock Island, (309) 737-0383. Ask for their "Area Maps". |
+| Cement Masons: Dubuque, Jackson, Clayton, Allamakee and Delaware counties IA are claimed by both Local 11 and Local 538 | Local 538 (Des Moines office, 1224 E. Diehl Ave) and Local 11 |
+| Operating Engineers: highway work in Cedar, Clinton, Muscatine, Louisa, Des Moines and Lee counties IA (Local 150 or 234?) | Local 150 (Quad Cities) / Local 234 (Des Moines) |
+| Operating Engineers: official Iowa county list | Local 234, 4880 Hubbell Ave, Des Moines |
+| Laborers: how Madison, St. Clair, Clinton and Bond counties are split; whether Local 670 still exists | Southwestern Illinois Laborers' District Council |
+| Laborers: which local covers which Chicago-area county | Chicago Laborers' District Council |
+| Cement Masons: the far southern Illinois counties (assumed Local 143) | Local 143, Champaign |
+
+The research notes and sources are in `docs/design.md` and `docs/research/`.
+
+## Address search
+
+Address search uses **OpenStreetMap's Nominatim** service. It's free and needs no key, but it's meant for light use (about 1 search per second). The U.S. Census geocoder can't be used because it blocks requests from web pages. If the page gets heavy traffic and searches start failing ("Address search is unavailable right now"), switch `site/js/geocode.js` to a keyed provider. Clicking the map always works.
+
+## For developers
+
+```
+py -3 -m venv .venv && .venv\Scripts\pip install -r requirements.txt
+.venv\Scripts\python -m pytest              # data/build tests
+.venv\Scripts\python tools\devserver.py     # preview at http://127.0.0.1:8765, tests at /tests.html
+```
+
+- `tools/geo_build.py` builds the Census shapes.
+- `tools/kml150.py` reads the Local 150 districts.
+- `tools/splits.py` + `tools/split_specs.json` build the split polygons.
+- `tools/idol/parse.py` + `tools/idol/update.py` handle the IDOL rates.
+- `tools/validate_data.py` checks the CSVs.
+- `tools/seed_assignments.py` is the one-time seed of the CSVs and refuses to overwrite them.
+- If you change `parse.py` output, bump `PARSER_VERSION` in `update.py` so the next run re-reads every PDF.

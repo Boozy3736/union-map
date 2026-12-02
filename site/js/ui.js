@@ -34,6 +34,19 @@ function unionBlock(res) {
   }
   const flag = res.status === "split"
     ? `<div class="flag">Split/overlap — confirm. More than one local is listed for this spot.</div>` : "";
+  const same = (k) => res.matches.every((m) => JSON.stringify(m[k]) === JSON.stringify(res.matches[0][k]));
+  if (res.status === "split" && same("contactInfo") && same("source")) {
+    // Shared note shown once; a local's extra wording (beyond the shared note) shown beside it.
+    const counts = new Map();
+    res.matches.forEach((m) => counts.set(m.note, (counts.get(m.note) || 0) + 1));
+    const base = [...counts.entries()].sort((a, b) => b[1] - a[1])[0][0];
+    const m0 = { ...res.matches[0], note: base };
+    const extra = (n) => (n === base ? "" : n.startsWith(base) ? n.slice(base.length).trim() : n);
+    return flag + res.matches.map((m) => `<div class="match"><div class="local">${esc(m.local)} ${badge(m.confidence)}</div>${contactLine(m.info)}${extra(m.note) ? `<p class="note">${esc(extra(m.note))}</p>` : ""}</div>`).join("") +
+      `${m0.note ? `<p class="note">${esc(m0.note)}</p>` : ""}
+       ${m0.contactInfo ? `<div class="meta">Who to call: ${esc(m0.contactInfo.local)}${m0.contactInfo.phone ? " " + esc(m0.contactInfo.phone) : ""}</div>` : ""}
+       ${m0.source ? `<div class="meta">${link(m0.source, "Source")}</div>` : ""}`;
+  }
   return flag + res.matches.map((m) => `<div class="match">
       <div class="local">${esc(m.local)} ${badge(m.confidence)}</div>
       ${contactLine(m.info)}
@@ -46,10 +59,11 @@ function unionBlock(res) {
 const total = (r) => r.base + r.hw + r.pension + r.vac + r.trng + (r.other_ins || 0);
 
 export function ratesTable(rows, withTrade = false) {
-  const head = `<tr>${withTrade ? "<th>Trade</th><th>Rg</th><th>Type</th>" : ""}<th>${withTrade ? "C" : "Class"}</th><th>Base</th><th>Foreman</th><th>H/W</th><th>Pension</th><th>Vac</th><th>Trng</th><th>Other</th><th>Total pkg</th></tr>`;
+  const addOt = rows.some((r) => r.add_ot_15 || r.add_ot_20);
+  const head = `<tr>${withTrade ? "<th>Trade</th><th>Rg</th><th>Type</th>" : ""}<th>${withTrade ? "C" : "Class"}</th><th>Base</th><th>Foreman</th><th>H/W</th><th>Pension</th><th>Vac</th><th>Trng</th><th>Other</th><th>Total pkg</th>${addOt ? '<th title="Additional amount owed per overtime hour at 1.5x / 2.0x">Add OT 1.5x</th><th>Add OT 2.0x</th>' : ""}</tr>`;
   const body = rows.map((r) => `<tr>${withTrade ? `<td>${esc(r.trade)}</td><td>${esc(r.region)}</td><td>${esc(r.type)}</td>` : ""}
     <td>${withTrade ? esc(r.cls ?? "") : esc(r.cls ? "Class " + r.cls : r.trade)}</td><td>${money(r.base)}</td><td>${money(r.foreman)}</td>
-    <td>${money(r.hw)}</td><td>${money(r.pension)}</td><td>${money(r.vac)}</td><td>${money(r.trng)}</td><td>${money(r.other_ins)}</td><td>${money(total(r))}</td></tr>`).join("");
+    <td>${money(r.hw)}</td><td>${money(r.pension)}</td><td>${money(r.vac)}</td><td>${money(r.trng)}</td><td>${money(r.other_ins)}</td><td>${money(total(r))}</td>${addOt ? `<td>${money(r.add_ot_15)}</td><td>${money(r.add_ot_20)}</td>` : ""}</tr>`).join("");
   return `<div class="tablewrap"><table><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 

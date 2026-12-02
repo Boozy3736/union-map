@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write   # to start the Pages deploy after a data commit
 
 concurrency:
   group: idol-rates
@@ -39,14 +40,33 @@ jobs:
           git config user.name "rate-checker"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data archive
-          if ! git diff --cached --quiet -- site/data/il_rates.json site/data/rates archive; then
-            git commit -m "data: IL prevailing wage rates updated"
+          # did the IDOL posting folders change? (drives the "newer rates exist" banner even when publishing failed)
+          FOLDERS_CHANGED=$(python - <<'PY'
+          import json, subprocess
+          new = json.load(open("site/data/rates_status.json"))
+          try:
+              old = json.loads(subprocess.run(["git", "show", "HEAD:site/data/rates_status.json"], capture_output=True, text=True, check=True).stdout)
+          except Exception:
+              old = {}
+          keys = ("latest_index_folder", "published_folder")
+          print(int(any(new.get(k) != old.get(k) for k in keys)))
+          PY
+          )
+          if ! git diff --cached --quiet -- site/data/il_rates.json site/data/rates archive || [ "$FOLDERS_CHANGED" = "1" ]; then
+            git commit -m "data: IL prevailing wage rates / status updated"
             git push
+            echo "DEPLOY=1" >> "$GITHUB_ENV"
           elif [ "$(date -u +%d)" = "01" ] && [ -z "$(git log --since='30 days ago' --oneline)" ]; then
             # keep-alive: GitHub pauses scheduled workflows after 60 days without activity
             git commit -m "chore: monthly rate-check keep-alive" -- site/data/rates_status.json || true
             git push
           fi
+
+      - name: Publish the updated site
+        if: env.DEPLOY == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main   # pushes made with GITHUB_TOKEN don't trigger other workflows
 
       - name: Open an issue for problems or region changes
         if: hashFiles('build/issues.md') != ''

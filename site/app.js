@@ -66,6 +66,11 @@ async function lookup(pt, label, provider) {
 async function search(q) {
   $("place").innerHTML = `<p class="hint">Looking up “${esc(q)}”…</p>`;
   const hit = await geocodeAddress(q);
+  if (hit?.error) {
+    $("place").innerHTML = `<h2>Address search is unavailable right now</h2><p>Try again in a moment, or click the job site on the map.</p>`;
+    $("cards").innerHTML = ""; $("alltrades").innerHTML = "";
+    return;
+  }
   if (!hit) {
     $("place").innerHTML = `<h2>Address not found</h2><p>Try a nearby intersection or city, or click the map.</p>`;
     $("cards").innerHTML = ""; $("alltrades").innerHTML = "";
@@ -150,8 +155,7 @@ async function init() {
   if (st && st.latest_index_folder && st.published_folder && st.latest_index_folder !== st.published_folder) {
     banner(banners, "warn", `IDOL posted newer prevailing wage rates (${esc(st.latest_index_folder)}) that are not loaded here yet — see the county PDF on the ${'<a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL site</a>'}.`);
   }
-  const dates = `Union data as of ${UNION_DATA_DATE}` + (posted ? ` · IL rates posted ${posted}` : "") +
-    (st?.last_checked ? ` · rates last checked ${st.last_checked.slice(0, 10)}` : "");
+  const dates = `Union data as of ${UNION_DATA_DATE}` + (posted ? ` · IL rates posted ${posted} (checked for updates daily)` : "");
   $("foot").innerHTML = `${esc(dates)} · <a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL prevailing rates</a>`;
   $("disc-dates").textContent = dates + ".";
 

@@ -118,3 +118,10 @@ def test_shade_remainder_fully_covered_county_is_empty():
 def test_shade_remainder_mode_specific():
     assert remainder("OPCMIA", "highway", "IL", "Montgomery") is not None
     assert remainder("OPCMIA", "building", "IL", "Montgomery") is None  # no building special area there
+
+
+def test_special_area_locals_exist_in_locals_csv():
+    from tools.validate_data import read_csv
+    known = {(r["union"], r["local"]) for r in read_csv(DATA / "locals.csv")}
+    bad = {(f["properties"]["union"], f["properties"]["local"]) for f in SPECIAL["features"]} - known
+    assert not bad, bad

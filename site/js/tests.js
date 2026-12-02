@@ -196,8 +196,9 @@ await test("geocodeAddress uses OpenStreetMap only (Census blocks browsers via C
   eq([calls.length, calls[0].startsWith("https://nominatim.openstreetmap.org/")], [1, true]);
 });
 
-await test("geocodeAddress returns null on network failure", async () => {
-  eq(await geocodeAddress("x", async () => { throw new TypeError("Failed to fetch"); }), null);
+await test("geocodeAddress reports service failure separately from 'not found'", async () => {
+  eq(await geocodeAddress("x", async () => { throw new TypeError("Failed to fetch"); }), { error: "unavailable" });
+  eq(await geocodeAddress("x", async () => ({ ok: false, status: 429, json: async () => ({}) })), { error: "unavailable" });
 });
 
 await test("geocodeAddress returns null when nothing matches", async () => {

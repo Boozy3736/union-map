@@ -3,13 +3,14 @@
 // Nominatim's usage policy allows light use (max ~1 request/second); if traffic grows, switch to a keyed provider.
 const NOMINATIM = "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=us&limit=1&q=";
 
+// Returns a hit, null when nothing matches, or {error: "unavailable"} when the service fails or throttles.
 export async function geocodeAddress(q, fetchFn = fetch.bind(window)) {
   try {
     const r = await fetchFn(NOMINATIM + encodeURIComponent(q), { headers: { Accept: "application/json" } });
-    if (!r.ok) return null;
+    if (!r.ok) return { error: "unavailable" };
     const m = (await r.json())?.[0];
     return m ? { lat: Number(m.lat), lon: Number(m.lon), label: m.display_name, provider: "OpenStreetMap" } : null;
   } catch {
-    return null;
+    return { error: "unavailable" };
   }
 }
