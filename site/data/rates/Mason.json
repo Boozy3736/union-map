@@ -1279,8 +1279,7 @@
 ],
 "regions":{
 "ELECTRICIAN (SOUTH)":"Townships of Lynchburg, Bath, Kilbourne, Crane Creek, Salt Creek and Mason.",
-"ELECTRONIC SYSTEMS TECHNICIAN (SOUTH)":"Townships of Lynchburg, Bath, Kilbourne, Crane Creek, Salt Creek and Mason.",
-"ELECTRONIC SYSTEMS TECHNICIAN (NORTH)":"The entirety of Mason County except for the portions defined as the South region.",
+"ELECTRONIC SYSTEMS TECHNICIAN (SOUTH)":"Townships of Lynchburg, Bath, Kilbourne, Crane Creek, Salt Creek and Mason. ELECTRONIC SYSTEMS TECHNICIAN (NORTH) \u2013 The entirety of Mason County except for the portions defined as the South region.",
 "IRONWORKERS (NORTH)":"That part of the county North including the towns of Easton and Teheran.",
 "PLUMBERS & PIPEFITTERS (SOUTH)":"That part of the county South of Rt. 136 including the City of Havana."
 },
