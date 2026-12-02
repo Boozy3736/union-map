@@ -169,11 +169,17 @@ def write_issue(result: dict, path: Path) -> Path:
     return path
 
 
-def main():
-    res = run(ROOT / "site" / "data", archive_dir=ROOT / "archive" / "idol")
-    print(json.dumps({k: v for k, v in res.items()}, indent=1))
+def main(data_dir=ROOT / "site" / "data", archive_dir=ROOT / "archive" / "idol",
+         issue_path=ROOT / "build" / "issues.md", fetch=requests_fetch, pdftotext=run_pdftotext):
+    try:
+        res = run(data_dir, fetch=fetch, pdftotext=pdftotext, archive_dir=archive_dir)
+    except Exception as e:  # noqa: BLE001 — e.g. IDOL renamed/removed the PDF list feed
+        res = {"changed": False, "published": False,
+               "issues": [f"The rate check failed before reading any PDFs: {type(e).__name__}: {e}. "
+                          f"IDOL may have moved its county list ({LIST_URL})."]}
+    print(json.dumps(res, indent=1))
     if res["issues"]:
-        write_issue(res, ROOT / "build" / "issues.md")
+        write_issue(res, issue_path)
     return 0
 
 

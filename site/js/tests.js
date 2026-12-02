@@ -1,8 +1,9 @@
 // Minimal in-browser test runner for the js/ modules. Open tests.html via a local server.
 import { pointInPolygon, findContaining, nearestFeature, distanceToBoundaryMeters } from "./geo.js";
 import { parseCsv, decodeText } from "./csv.js";
-import { locateCounty, resolveUnion, resolveRates, tradeGroup } from "./lookup.js";
+import { locateCounty, resolveUnion, resolveRates, tradeGroup, latestGuard, nearbyCounties, resolveUnionAt } from "./lookup.js";
 import { geocodeAddress } from "./geocode.js";
+import { createRatesLoader } from "./rates.js";
 
 const results = [];
 async function test(name, fn) {
@@ -203,6 +204,74 @@ await test("geocodeAddress reports service failure separately from 'not found'",
 
 await test("geocodeAddress returns null when nothing matches", async () => {
   eq(await geocodeAddress("nowhere", async () => ({ ok: true, json: async () => [] })), null);
+});
+
+// ---------- review fixes ----------
+await test("latestGuard: only the newest lookup may render (stale-lookup race)", () => {
+  const g = latestGuard();
+  const first = g.start(), second = g.start();
+  eq([g.isCurrent(first), g.isCurrent(second)], [false, true]);
+});
+
+await test("nearbyCounties lists other counties within 300 m, not the county itself", () => {
+  const near = nearbyCounties([-90.001, 41.5], counties, { state: "IL", county: "West" }, 300);
+  eq(near, [{ state: "IL", county: "East" }]);
+  eq(nearbyCounties([-90.5, 41.5], counties, { state: "IL", county: "West" }, 300), []);
+});
+
+await test("resolveUnionAt: near a county line with a different local -> split, labeled by county", () => {
+  const r = resolveUnionAt([-90.001, 41.5], { state: "IL", county: "West" }, [{ state: "IL", county: "East" }], "LIUNA", "building", data);
+  eq([r.status, r.matches.map((m) => m.local)], ["split", ["Local 309", "Local 44", "Local 218"]]);
+  ok(r.matches[1].note.includes("East County"), r.matches[1].note);
+});
+
+await test("resolveUnionAt: near a county line with the same answer -> unchanged", () => {
+  const r = resolveUnionAt([-90.001, 41.5], { state: "IL", county: "West" }, [], "LIUNA", "building", data);
+  eq([r.status, r.matches.map((m) => m.local)], ["single", ["Local 309"]]);
+});
+
+const starkRates = {
+  rows: [row("LABORER", "E", "BLD", 40), row("LABORER", "W", "BLD", 35), row("LABORER, SKILLED", "All", "BLD", 41),
+         row("LABORER", "All", "HWY", 42), row("LABORER", "All", "O&C", 30), row("OPERATING ENGINEER", "All", "FLT", 50, "1")],
+  regions: { "OPERATING ENGINEERS (EAST)": "east of 82" },
+};
+await test("resolveRates: whole-county rows stay in every region entry (Stark LABORER, SKILLED)", () => {
+  const wr = fc([
+    feat({ county: "East", trade_group: "LABORER", region: "E", definition_key: "K", drawn_from: "t" }, { type: "Polygon", coordinates: [sq(-89.5, 41, -89, 42)] }),
+    feat({ county: "East", trade_group: "LABORER", region: "W", definition_key: "K", drawn_from: "t" }, { type: "Polygon", coordinates: [sq(-90, 41, -89.5, 42)] }),
+  ]);
+  const r = resolveRates([-89.2, 41.5], east, "LABORER", "building", { ...starkRates, regions: { K: "t" } }, { ...data, wageRegions: wr });
+  eq([r.status, r.regions[0].region, r.regions[0].rows.map((x) => x.trade)], ["single", "E", ["LABORER", "LABORER, SKILLED"]]);
+  const s = resolveRates([-89.2, 41.5], east, "LABORER", "building", starkRates, { ...data, wageRegions: fc([]) });
+  ok(s.regions.every((g) => g.rows.some((x) => x.trade === "LABORER, SKILLED")), "skilled row in every region");
+});
+
+await test("resolveRates: highway mode includes oil & chip, floating and river rows; building does not", () => {
+  const h = resolveRates([-89.2, 41.5], east, "LABORER", "highway", starkRates, rdata);
+  eq(h.regions[0].rows.map((x) => x.type), ["HWY", "O&C"]);
+  const oe = resolveRates([-89.2, 41.5], east, "OPERATING ENGINEER", "highway", starkRates, rdata);
+  eq(oe.regions[0].rows.map((x) => x.type), ["FLT"]);
+  const b = resolveRates([-89.2, 41.5], east, "OPERATING ENGINEER", "building", starkRates, rdata);
+  eq(b.status, "none");
+});
+
+await test("rates loader: failure is reported as unavailable and not cached; not-listed is null", async () => {
+  let calls = 0, fail = true;
+  const loader = createRatesLoader(async () => { calls++; if (fail) throw new Error("HTTP 503"); return { rows: [] }; });
+  const index = { counties: { Knox: {} } };
+  eq(await loader.load("Knox", index), { error: "unavailable" });
+  fail = false;
+  eq(await loader.load("Knox", index), { rows: [] });
+  await loader.load("Knox", index);
+  eq(calls, 2);
+  eq(await loader.load("Nowhere", index), null);
+  eq(await loader.load("Knox", null), { error: "unavailable" });
+});
+
+await test("parseCsv reports missing required columns", () => {
+  const { rows, missing } = parseCsv("union,state,county\nLIUNA,IL,Knox\n", ["union", "state", "county", "confidence"]);
+  eq([rows.length, missing], [1, ["confidence"]]);
+  eq(parseCsv("a,b\n1,2\n", ["a"]).missing, []);
 });
 
 // ---------- report ----------

@@ -56,13 +56,14 @@ function unionBlock(res) {
     </div>`).join("");
 }
 
+const TYPE_LABEL = { "O&C": "oil & chip", FLT: "floating", RIV: "river work" };
 const total = (r) => r.base + r.hw + r.pension + r.vac + r.trng + (r.other_ins || 0);
 
 export function ratesTable(rows, withTrade = false) {
   const addOt = rows.some((r) => r.add_ot_15 || r.add_ot_20);
   const head = `<tr>${withTrade ? "<th>Trade</th><th>Rg</th><th>Type</th>" : ""}<th>${withTrade ? "C" : "Class"}</th><th>Base</th><th>Foreman</th><th>H/W</th><th>Pension</th><th>Vac</th><th>Trng</th><th>Other</th><th>Total pkg</th>${addOt ? '<th title="Additional amount owed per overtime hour at 1.5x / 2.0x">Add OT 1.5x</th><th>Add OT 2.0x</th>' : ""}</tr>`;
   const body = rows.map((r) => `<tr>${withTrade ? `<td>${esc(r.trade)}</td><td>${esc(r.region)}</td><td>${esc(r.type)}</td>` : ""}
-    <td>${withTrade ? esc(r.cls ?? "") : esc(r.cls ? "Class " + r.cls : r.trade)}</td><td>${money(r.base)}</td><td>${money(r.foreman)}</td>
+    <td>${withTrade ? esc(r.cls ?? "") : esc((r.cls ? "Class " + r.cls : r.trade) + (TYPE_LABEL[r.type] ? ` (${TYPE_LABEL[r.type]})` : ""))}</td><td>${money(r.base)}</td><td>${money(r.foreman)}</td>
     <td>${money(r.hw)}</td><td>${money(r.pension)}</td><td>${money(r.vac)}</td><td>${money(r.trng)}</td><td>${money(r.other_ins)}</td><td>${money(total(r))}</td>${addOt ? `<td>${money(r.add_ot_15)}</td><td>${money(r.add_ot_20)}</td>` : ""}</tr>`).join("");
   return `<div class="tablewrap"><table><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
@@ -95,10 +96,16 @@ function classTextFor(countyRates, group, mode) {
   return (pick.length ? pick : entries).map(([k, v]) => `${k} — ${v}`).join("\n\n");
 }
 
-export function renderCards(el, unionResults, rateResults, countyRates, state, mode) {
+const RATES_UNAVAILABLE = `<div class="rates"><div class="flag">The IDOL rates for this county couldn't be loaded. Try again in a moment, or see the <a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL county schedules</a>.</div></div>`;
+
+export function renderCards(el, unionResults, rateResults, countyRates, state, mode, nearIL = []) {
+  const lineNote = nearIL.length
+    ? `<div class="flag">This spot is within a few hundred feet of the ${nearIL.map((c) => esc(c.county)).join(" / ")} County line. If the job is across the line, that county's rates apply.</div>` : "";
   el.innerHTML = UNIONS.map((u) => {
     let rates = "";
-    if (state === "IL") rates = ratesBlock(rateResults?.[u.key], countyRates, classTextFor(countyRates, u.group, mode));
+    if (state === "IL" && countyRates?.error) rates = RATES_UNAVAILABLE;
+    else if (state === "IL" && !countyRates) rates = `<div class="rates"><p class="meta">IDOL has no rate schedule listed for this county.</p></div>`;
+    else if (state === "IL") rates = lineNote + ratesBlock(rateResults?.[u.key], countyRates, classTextFor(countyRates, u.group, mode));
     else if (state === "IA") rates = `<div class="rates"><p class="meta">Iowa has no state prevailing wage law. Federally funded (Davis-Bacon) projects use federal wage determinations on SAM.gov. ${link("https://sam.gov/wage-determinations", "SAM.gov")}</p></div>`;
     return `<article class="card"><h3>${esc(u.name)}</h3>${unionBlock(unionResults[u.key])}${rates}</article>`;
   }).join("");
@@ -106,9 +113,7 @@ export function renderCards(el, unionResults, rateResults, countyRates, state, m
 
 export function renderAllTrades(el, countyRates, mode) {
   if (!countyRates) { el.innerHTML = ""; return; }
-  const types = mode === "highway" ? ["HWY", "ALL"] : ["BLD", "ALL"];
-  const rows = countyRates.rows.filter((r) => types.includes(r.type));
-  el.innerHTML = `<details class="card"><summary>All trades in ${esc(countyRates.county)} County (${mode === "highway" ? "highway/heavy" : "building"})</summary>${ratesTable(rows, true)}</details>`;
+  el.innerHTML = `<details class="card"><summary>All trades in ${esc(countyRates.county)} County (every type: BLD building, HWY highway, ALL both, O&amp;C oil &amp; chip, FLT floating, RIV river)</summary>${ratesTable(countyRates.rows, true)}</details>`;
 }
 
 export function banner(container, kind, html) {

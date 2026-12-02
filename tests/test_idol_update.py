@@ -132,3 +132,13 @@ def test_parser_version_bump_republishes(data_dir, monkeypatch):
     res = run(data_dir, Fake())
     assert res["published"] is True
     assert json.loads((data_dir / "il_rates.json").read_text())["parser_version"] == update.PARSER_VERSION
+
+
+def test_feed_failure_still_writes_issue(data_dir, tmp_path):
+    def broken(url):
+        raise RuntimeError("404 Not Found for list.model.json")
+    issue = tmp_path / "issues.md"
+    code = update.main(data_dir=data_dir, archive_dir=tmp_path / "arch", issue_path=issue, fetch=broken)
+    assert code == 0
+    text = issue.read_text()
+    assert "NOT published" in text and "404" in text

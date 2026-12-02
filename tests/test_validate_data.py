@@ -50,3 +50,12 @@ def test_excel_bom_and_crlf_accepted(tmp_path):
     out = tmp_path / "assignments.csv"
     out.write_bytes(b"\xef\xbb\xbf" + A.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n"))
     assert validate(out, L, C) == []
+
+
+def test_rows_overridden_by_drawn_area_are_flagged(tmp_path):
+    text = A.read_text(encoding="utf-8-sig")
+    row = "IUOE,IA,Clinton,highway,Local 234,Likely,,,2026,\n"
+    out = tmp_path / "assignments.csv"
+    out.write_text(text + ("" if text.endswith("\n") else "\n") + row, encoding="utf-8")
+    errs = validate(out, L, C)
+    assert any("IA/Clinton" in e and "no effect" in e for e in errs), errs

@@ -1,6 +1,7 @@
 // Page wiring: load data, map, search, render.
 import { parseCsv, decodeText } from "./js/csv.js";
-import { locateCounty, resolveUnion, resolveRates, UNIONS } from "./js/lookup.js";
+import { locateCounty, resolveRates, resolveUnionAt, nearbyCounties, latestGuard, UNIONS } from "./js/lookup.js";
+import { createRatesLoader } from "./js/rates.js";
 import { geocodeAddress } from "./js/geocode.js";
 import { renderPlace, renderCards, renderAllTrades, banner, colorFor, esc } from "./js/ui.js";
 
@@ -13,10 +14,18 @@ async function getJson(path) {
   if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
   return r.json();
 }
+const REQUIRED = {
+  "assignments.csv": ["union", "state", "county", "mode", "local", "confidence", "note", "source", "as_of", "contact"],
+  "locals.csv": ["union", "local", "name_city", "address", "phone", "website"],
+};
 async function getCsv(path) {
   const r = await fetch(path, { cache: "no-cache" });
   if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
-  const { rows, errors } = parseCsv(decodeText(await r.arrayBuffer()));
+  const name = path.split("/").pop();
+  const { rows, errors, missing } = parseCsv(decodeText(await r.arrayBuffer()), REQUIRED[name] || []);
+  if (missing.length) {
+    banner(banners, "bad", `<code>${esc(name)}</code> is missing required column(s): ${missing.map(esc).join(", ")}. Results below may be wrong or incomplete until the file is fixed.`);
+  }
   if (errors.length) {
     banner(banners, "warn", `Some rows in <code>${esc(path.split("/").pop())}</code> could not be read and were skipped: ` +
       errors.map((e) => `line ${e.line} (${esc(e.reason)})`).join(", "));
@@ -25,19 +34,16 @@ async function getCsv(path) {
 }
 
 const data = {};
-const rateCache = new Map();
+const ratesLoader = createRatesLoader(getJson);
+const guard = latestGuard();
 let map, marker, outline, shadeLayer, legend;
 let current = null; // {pt, label, provider}
 
 function mode() { return document.querySelector('input[name="mode"]:checked').value; }
 
-async function countyRates(county) {
-  if (!data.ratesIndex?.counties?.[county]) return null;
-  if (!rateCache.has(county)) rateCache.set(county, getJson(`data/rates/${encodeURIComponent(county)}.json`).catch(() => null));
-  return rateCache.get(county);
-}
-
 async function lookup(pt, label, provider) {
+  if (!data.counties) return; // data still loading (or failed; a banner says so)
+  const token = guard.start();
   current = { pt, label, provider };
   const place = locateCounty(pt, data.counties);
   if (marker) marker.remove();
@@ -53,14 +59,18 @@ async function lookup(pt, label, provider) {
   outline = L.geoJSON(cf, { style: { color: "#1f5fae", weight: 2, fill: false }, interactive: false }).addTo(map);
   renderPlace($("place"), { place, label, provider });
   const m = mode();
-  const unions = Object.fromEntries(UNIONS.map((u) => [u.key, resolveUnion(pt, place, u.key, m, data)]));
+  const nearby = nearbyCounties(pt, data.counties, place);
+  const unions = Object.fromEntries(UNIONS.map((u) => [u.key, resolveUnionAt(pt, place, nearby, u.key, m, data)]));
   let rates = null, cr = null;
   if (place.state === "IL") {
-    cr = await countyRates(place.county);
-    rates = Object.fromEntries(UNIONS.map((u) => [u.key, cr ? resolveRates(pt, place, u.group, m, cr, data) : { status: "none", regions: [] }]));
+    $("cards").innerHTML = `<p class="hint">Loading rates…</p>`;
+    cr = await ratesLoader.load(place.county, data.ratesIndex);
+    if (!guard.isCurrent(token)) return; // a newer lookup started while this one waited
+    if (cr && !cr.error) rates = Object.fromEntries(UNIONS.map((u) => [u.key, resolveRates(pt, place, u.group, m, cr, data)]));
   }
-  renderCards($("cards"), unions, rates, cr, place.state, m);
-  renderAllTrades($("alltrades"), cr, m);
+  const nearIL = nearby.filter((c) => c.state === "IL");
+  renderCards($("cards"), unions, rates, cr, place.state, m, nearIL);
+  renderAllTrades($("alltrades"), cr && !cr.error ? cr : null, m);
 }
 
 async function search(q) {

@@ -53,7 +53,7 @@ export function resolveUnion(pt, place, union, mode, data) {
   return { status: unknown ? "unknown" : matches.length > 1 ? "split" : "single", matches };
 }
 
-const TYPES = { building: ["BLD", "ALL"], highway: ["HWY", "ALL"] };
+export const TYPES = { building: ["BLD", "ALL"], highway: ["HWY", "ALL", "O&C", "FLT", "RIV"] };
 
 export function resolveRates(pt, place, group, mode, countyRates, data) {
   const rows = (countyRates?.rows || []).filter((r) => tradeGroup(r.trade) === group && TYPES[mode].includes(r.type));
@@ -61,7 +61,7 @@ export function resolveRates(pt, place, group, mode, countyRates, data) {
   const regionCodes = [...new Set(rows.map((r) => r.region))];
   const defs = Object.entries(countyRates.regions || {}).filter(([k]) => k.toUpperCase().includes(DEF_KEYWORD[group]));
   const defText = defs.map(([k, v]) => `${k} — ${v}`).join("\n\n");
-  const entry = (region, extra = {}) => ({ region, rows: rows.filter((r) => r.region === region), definition: defText, confidence: "Approximate", ...extra });
+  const entry = (region, extra = {}) => ({ region, rows: rows.filter((r) => r.region === region || r.region === "All"), definition: defText, confidence: "Approximate", ...extra });
 
   if (regionCodes.length === 1 && regionCodes[0] === "All") {
     return { status: "single", regions: [{ region: "All", rows, definition: "", confidence: "Confirmed" }] };
@@ -79,4 +79,38 @@ export function resolveRates(pt, place, group, mode, countyRates, data) {
   const nearLine = others.some((f) => distanceToBoundaryMeters(pt, f.geometry) < SPLIT_DISTANCE_M);
   if (nearLine) return { status: "split", regions: all(), reason: "near-boundary" };
   return { status: "single", regions: [entry(inside.properties.region)] };
+}
+
+// Only the newest lookup may render; older async lookups check isCurrent() after each await.
+export function latestGuard() {
+  let seq = 0;
+  return { start: () => ++seq, isCurrent: (t) => t === seq };
+}
+
+// Other counties whose edge is within `meters` of pt (county lines are simplified ~50 m, and
+// many follow roads, so a geocoded point near a line may belong to either county).
+export function nearbyCounties(pt, counties, place, meters = 300) {
+  return counties.features
+    .filter((f) => !(f.properties.state === place.state && f.properties.county === place.county))
+    .filter((f) => findContaining(pt, { features: [f] }).length || distanceToBoundaryMeters(pt, f.geometry) <= meters)
+    .map((f) => ({ state: f.properties.state, county: f.properties.county }));
+}
+
+// resolveUnion, plus the answers of nearby counties when they differ (shown as a split).
+export function resolveUnionAt(pt, place, nearby, union, mode, data) {
+  const main = resolveUnion(pt, place, union, mode, data);
+  const have = new Set(main.matches.map((m) => m.local));
+  const extra = [];
+  for (const other of nearby) {
+    const r = resolveUnion(pt, other, union, mode, data);
+    for (const m of r.matches) {
+      if (have.has(m.local)) continue;
+      have.add(m.local);
+      extra.push({ ...m, note: `Across the line in ${other.county} County, ${other.state} (this spot is within a few hundred feet of the county line). ${m.note}`.trim() });
+    }
+  }
+  if (!extra.length) return main;
+  const matches = [...main.matches, ...extra];
+  const unknown = matches.every((m) => m.confidence === "Unknown");
+  return { status: unknown ? "unknown" : "split", matches, nearLine: true };
 }

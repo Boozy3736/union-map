@@ -30,10 +30,7 @@ jobs:
           pip install -q -r requirements.txt
 
       - name: Check IDOL for new rates
-        run: python -m tools.idol.update
-
-      - name: Validate union data
-        run: python -m tools.validate_data
+        run: mkdir -p build && python -m tools.idol.update
 
       - name: Commit changes
         run: |
@@ -68,8 +65,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run pages.yml --ref main   # pushes made with GITHUB_TOKEN don't trigger other workflows
 
+      - name: Validate union data (does not block the rate update)
+        if: always()
+        run: |
+          if ! python -m tools.validate_data > build/validate.txt 2>&1; then
+            mkdir -p build
+            { echo "The union data files have problems (site/data/assignments.csv or locals.csv):"; echo; sed 's/^/- /' build/validate.txt; } >> build/issues.md
+          fi
+
       - name: Open an issue for problems or region changes
-        if: hashFiles('build/issues.md') != ''
+        if: always() && hashFiles('build/issues.md') != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue create --title "IL prevailing wage update needs attention ($(date -u +%Y-%m-%d))" --body-file build/issues.md

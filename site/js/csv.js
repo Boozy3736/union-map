@@ -32,11 +32,12 @@ function records(text) {
   return out;
 }
 
-export function parseCsv(text) {
+export function parseCsv(text, required = []) {
   if (text.charCodeAt(0) === 0xfeff) text = text.slice(1);
   const recs = records(text);
-  if (!recs.length) return { rows: [], errors: [] };
+  if (!recs.length) return { rows: [], errors: [], missing: [...required] };
   const header = recs[0].row.map((h) => h.trim());
+  const missing = required.filter((c) => !header.includes(c));
   const rows = [], errors = [];
   for (const { row, line } of recs.slice(1)) {
     if (row.every((v) => v.trim() === "")) continue;
@@ -46,5 +47,5 @@ export function parseCsv(text) {
     }
     rows.push(Object.fromEntries(header.map((h, i) => [h, row[i].trim()])));
   }
-  return { rows, errors };
+  return { rows, errors, missing };
 }

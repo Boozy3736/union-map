@@ -167,8 +167,7 @@ for c in split("Dubuque, Delaware, Allamakee, Clayton, Jackson"):
 add("OPCMIA", "IA", ["Jones"], "Local 538", "Likely", "opc538", note="East half is Local 11 / Area 587.")
 
 # ---------------- IUOE ----------------
-add("IUOE", "IA", split("Cedar, Clinton, Muscatine, Louisa, Des Moines, Lee"), "Local 150 – District 8", "Likely", "iuoe150ia",
-    mode="highway", note="Highway coverage unverified — may be Local 234.")
+# IA Local 150 highway "Likely" lives in tools/split_specs.json (whole-county features), not here.
 
 
 def fill_rest(union, state, local, conf, src, note="", contact="", exclude=()):

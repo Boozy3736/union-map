@@ -34,7 +34,7 @@ The block shows the map in a frame about 1000 px tall and links to a full-screen
 | `shade_remainders.geojson` | Map-shading helper | Generated |
 | `il_rates.json`, `rates/<County>.json`, `rates_status.json` | IDOL rates | **Updated automatically every day** |
 
-**Rule of thumb:** a drawn area (a Local 150 district or a split polygon) beats the county row. Where several rows match, the page lists all of them as "split/overlap — confirm".
+**Rule of thumb:** a drawn area (a Local 150 district or a split polygon) beats the county row. Counties a drawn area covers completely — the Local 150 counties, and Operating Engineers *highway* work in Cedar, Clinton, Muscatine, Louisa, Des Moines and Lee counties, Iowa — are changed in `tools/split_specs.json` (then `python -m tools.splits`), not in the CSV. The validator rejects a CSV row there, since it would have no effect. Where several rows match, the page lists all of them as "split/overlap — confirm".
 
 ### Fixing a county (most common edit)
 

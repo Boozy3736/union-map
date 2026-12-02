@@ -37,6 +37,28 @@ def _local150_full(counties_fc) -> set:
     return out
 
 
+def _overridden_rows(assignments: Path, counties_fc, special_path: Path) -> list[str]:
+    """Rows a drawn area completely covers never show on the page (drawn areas win), so editing them has no effect."""
+    if not special_path.exists():
+        return []
+    special = [(f["properties"], shape(f["geometry"]).buffer(0)) for f in json.loads(special_path.read_text(encoding="utf-8"))["features"]]
+    shapes = {(f["properties"]["state"], f["properties"]["county"]): shape(f["geometry"]).buffer(0) for f in counties_fc["features"]}
+    cache, out = {}, []
+    for i, r in enumerate(read_csv(assignments), start=2):
+        key = (r.get("union"), r.get("mode"), r.get("state"), r.get("county"))
+        if (key[2], key[3]) not in shapes:
+            continue
+        if key not in cache:
+            modes = {"both"} | ({r.get("mode")} if r.get("mode") != "both" else {"building", "highway"})
+            g = shapes[(key[2], key[3])]
+            areas = [a for p, a in special if p["union"] == r.get("union") and p["mode"] in modes and a.intersects(g)]
+            cache[key] = bool(areas) and g.intersection(unary_union(areas)).area / g.area > FULL_COVER
+        if cache[key]:
+            out.append(f"assignments.csv line {i}: {key[2]}/{key[3]} {key[0]} {key[1]} row has no effect - a drawn area "
+                       f"(Local 150 districts or tools/split_specs.json) covers this whole county, so edit that instead")
+    return out
+
+
 def validate(assignments: Path, locals_: Path, counties: Path) -> list[str]:
     errors = []
     fc = json.loads(Path(counties).read_text(encoding="utf-8"))
@@ -68,6 +90,7 @@ def validate(assignments: Path, locals_: Path, counties: Path) -> list[str]:
             errors.append(f"{where}: {r['union']} {r.get('local')!r} not in locals.csv")
         modes[(r["union"],) + key].add(r.get("mode"))
 
+    errors += _overridden_rows(assignments, fc, Path(counties).parent / "special_areas.geojson")
     full150 = _local150_full(fc)
     for union in UNIONS:
         for st, county in sorted(names):
