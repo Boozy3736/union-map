@@ -1,0 +1,421 @@
+{
+ "_about": "Which local each colored area on the GPCSA maps (https://gpcsa.org/labor/) belongs to. Anchors are a county the local's area mostly covers, or [x, y] pixel positions on the 1271x2240 map image (for areas without a whole county). Read by hand from the printed numbers, 2026-12-04.",
+ "source": "https://gpcsa.org/labor/",
+ "maps": {
+  "Boilermaker-Map": {
+   "targets": [
+    "T-BOILERMAKER"
+   ],
+   "locals": {
+    "Local 1": [
+     "Cook"
+    ],
+    "Local 60": [
+     "Peoria"
+    ],
+    "Local 363": [
+     "Sangamon"
+    ]
+   }
+  },
+  "Bricklayer-Map": {
+   "targets": [
+    "T-BRICK-MASON",
+    "T-STONE-MASON",
+    "T-TUCKPOINTER"
+   ],
+   "locals": {
+    "District Council 1": [
+     "Cook"
+    ],
+    "Local 6": [
+     "Peoria"
+    ],
+    "Local 8": [
+     "Sangamon"
+    ]
+   }
+  },
+  "Electrician-Map": {
+   "targets": [
+    "T-ELECTRICIAN"
+   ],
+   "locals": {
+    "Local 704": [
+     "Jo Daviess"
+    ],
+    "Local 364": [
+     "Winnebago"
+    ],
+    "Local 117": [
+     "McHenry"
+    ],
+    "Local 150": [
+     "Lake"
+    ],
+    "Local 701": [
+     "DuPage"
+    ],
+    "Local 134": [
+     "Cook"
+    ],
+    "Local 461": [
+     "Kendall"
+    ],
+    "Local 176": [
+     "Will"
+    ],
+    "Local 145": [
+     "Rock Island"
+    ],
+    "Local 601": [
+     "Champaign"
+    ],
+    "Local 34": [
+     "Peoria"
+    ],
+    "Local 197": [
+     "McLean"
+    ],
+    "Local 538": [
+     "Vermilion"
+    ],
+    "Local 193": [
+     "Sangamon"
+    ],
+    "Local 146": [
+     "Macon"
+    ],
+    "Local 725": [
+     "Jasper"
+    ],
+    "Local 649": [
+     "Jersey"
+    ],
+    "Local 309": [
+     "St. Clair"
+    ],
+    "Local 702": [
+     "Franklin"
+    ],
+    "Local 16": [
+     "Wabash"
+    ]
+   }
+  },
+  "Elevator-Constructors-Map": {
+   "targets": [
+    "T-ELEVATOR-CONSTRUCTOR"
+   ],
+   "locals": {
+    "Local 132": [
+     "Ogle"
+    ],
+    "Local 2": [
+     "Cook"
+    ],
+    "Local 33": [
+     "Rock Island"
+    ],
+    "Local 55": [
+     "Peoria"
+    ],
+    "Local 34": [
+     "Vermilion"
+    ],
+    "Local 3": [
+     "Franklin"
+    ]
+   }
+  },
+  "Heat-Frost-Insulators-Map": {
+   "targets": [
+    "T-HEAT-FROST-INSULATOR"
+   ],
+   "locals": {
+    "Local 19": [
+     "Winnebago"
+    ],
+    "Local 17": [
+     "Cook"
+    ],
+    "Local 81": [
+     "Knox"
+    ],
+    "Local 1": [
+     "Sangamon"
+    ],
+    "Local 18": [
+     "Champaign"
+    ],
+    "Local 37": [
+     "Wayne"
+    ]
+   }
+  },
+  "Iron-Workers-Map": {
+   "targets": [
+    "T-IRON-WORKER"
+   ],
+   "locals": {
+    "Chicago region (local not shown on map)": [
+     "Cook"
+    ],
+    "Local 111": [
+     "Rock Island"
+    ],
+    "Local 444": [
+     "LaSalle"
+    ],
+    "Local 112": [
+     "Peoria"
+    ],
+    "Local 577": [
+     "Adams"
+    ],
+    "Local 380": [
+     "Champaign"
+    ],
+    "Local 22": [
+     "Clark"
+    ],
+    "Local 46": [
+     "Sangamon"
+    ],
+    "Local 392": [
+     "St. Clair"
+    ],
+    "Local 103": [
+     "Wayne"
+    ],
+    "Local 782": [
+     "Williamson"
+    ]
+   }
+  },
+  "Millwrights-Map": {
+   "targets": [
+    "T-MILLWRIGHT"
+   ],
+   "locals": {
+    "Local 2158": [
+     "Bureau"
+    ],
+    "Local 1693": [
+     "Peoria"
+    ],
+    "Local 716": [
+     "Franklin"
+    ]
+   }
+  },
+  "Painters-Glaziers-Map": {
+   "targets": [
+    "T-PAINTER",
+    "T-GLAZIER"
+   ],
+   "locals": {
+    "District Council 30 – Zone A": [
+     "Kane"
+    ],
+    "District Council 30 – Zone B": [
+     "Ogle"
+    ],
+    "District Council 30 – Zone C": [
+     "Peoria"
+    ],
+    "Local 14": [
+     "Cook"
+    ],
+    "Local 81": [
+     "Rock Island"
+    ],
+    "Local 58": [
+     "Sangamon"
+    ],
+    "Local 91": [
+     "White"
+    ]
+   }
+  },
+  "Roofers-Map": {
+   "targets": [
+    "T-ROOFER"
+   ],
+   "locals": {
+    "Local 11": [
+     "Cook"
+    ],
+    "Local 32": [
+     "Rock Island"
+    ],
+    "Local 69": [
+     "Peoria"
+    ],
+    "Local 112": [
+     "Sangamon"
+    ],
+    "Local 97": [
+     "Champaign"
+    ],
+    "Local 92": [
+     "Shelby"
+    ],
+    "Local 150": [
+     "Lawrence"
+    ],
+    "Local 2": [
+     "Madison"
+    ],
+    "Local 106": [
+     "White"
+    ]
+   }
+  },
+  "Smart-Map": {
+   "targets": [
+    "T-SHEETMETAL-WORKER"
+   ],
+   "locals": {
+    "Local 91": [
+     "Rock Island"
+    ],
+    "Local 219": [
+     "Ogle"
+    ],
+    "Local 73": [
+     "Lake"
+    ],
+    "Local 265": [
+     "Kane"
+    ],
+    "Local 1": [
+     "Peoria"
+    ],
+    "Local 218": [
+     "Sangamon"
+    ],
+    "Local 20": [
+     "Clark"
+    ],
+    "Local 268": [
+     "Madison"
+    ]
+   }
+  },
+  "Teamsters-Map": {
+   "targets": [
+    "T-TRUCK-DRIVER"
+   ],
+   "locals": {
+    "Local 722": [
+     "Ogle"
+    ],
+    "Local 25": [
+     "Cook"
+    ],
+    "Local 371": [
+     "Rock Island"
+    ],
+    "Local 627": [
+     "Peoria"
+    ],
+    "Local 26": [
+     "Champaign"
+    ],
+    "Local 916": [
+     "Sangamon"
+    ],
+    "Local 279": [
+     "Macon"
+    ],
+    "Local 215": [
+     "Clark"
+    ],
+    "Local 525": [
+     "Madison"
+    ],
+    "Local 50": [
+     "Marion"
+    ],
+    "Local 236": [
+     "Williamson"
+    ]
+   }
+  },
+  "United-AssociationSprinklerfitters": {
+   "targets": [
+    "T-PLUMBER",
+    "T-PIPEFITTER"
+   ],
+   "note": "GPCSA titles this map 'United Association / Sprinklerfitters'; the locals shown are UA plumbers' and pipefitters' locals.",
+   "locals": {
+    "Local 23": [
+     "Winnebago"
+    ],
+    "Local 597 / Local 130": [
+     "Cook"
+    ],
+    "Local 25": [
+     "Rock Island",
+     "Adams"
+    ],
+    "Local 353 / Local 63": [
+     "Peoria"
+    ],
+    "Local 99": [
+     "McLean"
+    ],
+    "Local 149": [
+     "Champaign",
+     "Effingham"
+    ],
+    "Local 157": [
+     "Vermilion"
+    ],
+    "Local 137 (West)": [
+     "Sangamon"
+    ],
+    "Local 137 (East)": [
+     "Macon"
+    ],
+    "Local 553": [
+     "Jersey"
+    ],
+    "Local 653": [
+     "Marion"
+    ],
+    "Local 439": [
+     [
+      535,
+      1530
+     ]
+    ],
+    "Local 101": [
+     "Washington"
+    ],
+    "Local 160": [
+     "Jackson"
+    ],
+    "Local 551": [
+     "Franklin"
+    ],
+    "Local 136": [
+     "Wabash"
+    ]
+   },
+   "overrides": {
+    "Monroe": {
+     "Local 439": "Local 360"
+    }
+   },
+   "_overrides_note": "Local 360 (Monroe) and Local 439 are the same pink and touch on the map, so Monroe County is assigned to 360 by county."
+  }
+ },
+ "compare_only": {
+  "Carpenters-Map": "UBC",
+  "Cement-Masons-Map": "OPCMIA",
+  "Laborers-Map": "LIUNA",
+  "Operating-Engineers-Map": "IUOE"
+ }
+}

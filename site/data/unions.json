@@ -73,7 +73,7 @@
   "idol_trades": [
    "BOILERMAKER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-BRICK-MASON",
@@ -81,7 +81,7 @@
   "idol_trades": [
    "BRICK MASON"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-CERAMIC-TILE-FINISHER",
@@ -177,7 +177,7 @@
   "idol_trades": [
    "ELECTRICIAN"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-ELECTRONIC-SYSTEM-TECH",
@@ -193,7 +193,7 @@
   "idol_trades": [
    "ELEVATOR CONSTRUCTOR"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-FENCE-ERECTOR",
@@ -217,7 +217,7 @@
   "idol_trades": [
    "GLAZIER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-HEAT-FROST-INSULATOR",
@@ -225,7 +225,7 @@
   "idol_trades": [
    "HEAT/FROST INSULATOR"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-IRON-WORKER",
@@ -233,7 +233,7 @@
   "idol_trades": [
    "IRON WORKER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-LABORER-SKILLED",
@@ -313,7 +313,7 @@
   "idol_trades": [
    "MILLWRIGHT"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-OE-RIVER-1",
@@ -345,7 +345,7 @@
   "idol_trades": [
    "PAINTER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-PAINTER-SIGNS",
@@ -385,7 +385,7 @@
   "idol_trades": [
    "PIPEFITTER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-PLASTERER",
@@ -401,7 +401,7 @@
   "idol_trades": [
    "PLUMBER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-ROOFER",
@@ -409,7 +409,7 @@
   "idol_trades": [
    "ROOFER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-SHEETMETAL-WORKER",
@@ -417,7 +417,7 @@
   "idol_trades": [
    "SHEETMETAL WORKER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-SIGN-HANGER",
@@ -449,7 +449,7 @@
   "idol_trades": [
    "STONE MASON"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-SURVEY-WORKER",
@@ -521,7 +521,7 @@
   "idol_trades": [
    "TRUCK DRIVER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "T-TUCKPOINTER",
@@ -529,7 +529,7 @@
   "idol_trades": [
    "TUCKPOINTER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "GPCSA jurisdiction maps (Illinois only), https://gpcsa.org/labor/"
  },
  {
   "key": "OTHER",

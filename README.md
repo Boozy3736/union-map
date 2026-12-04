@@ -19,7 +19,14 @@ A **Building / Highway-Heavy** toggle switches both the union answer and the rat
 `site/data/unions.json` has one entry per menu item.
 
 - **The four unions with local-union data** (Operating Engineers, Laborers, Carpenters, Cement Masons) each show only their main IDOL trade. They're marked `"default": true`, so they're what the page shows until a visitor picks something else.
-- **Every other trade on the IDOL schedules** is its own entry (e.g. Millwright, Electrician, Plasterer), marked `"jurisdiction": false`. Its card shows the Illinois wages and says local-union information isn't available yet. These are listed under **IL wages only (other trades)** in the Unions menu.
+- **16 more trades have Illinois union data read from the GPCSA jurisdiction maps** (https://gpcsa.org/labor/). They're all marked Likely:
+  - Electrician, Plumber, Pipefitter, Iron Worker, Millwright
+  - Painter, Glazier, Roofer, Sheet Metal Worker
+  - Truck Driver, Boilermaker, Elevator Constructor, Heat/Frost Insulator
+  - Brick Mason, Stone Mason, Tuckpointer
+
+  See [`docs/research/gpcsa-maps.md`](docs/research/gpcsa-maps.md). Iowa addresses show "No information yet" for these.
+- **Every other trade on the IDOL schedules** is its own entry (e.g. Plasterer, Laborer Skilled), marked `"jurisdiction": false`. Its card shows the Illinois wages and says local-union information isn't available yet. These are listed under **IL wages only (other trades)** in the Unions menu.
 - **"Other trades"** (`"idol_catch_all": true`) isn't in the menu. Its card only appears if IDOL adds a trade title that isn't in `unions.json` yet, so a new title never goes missing.
 
 ## Adding another union

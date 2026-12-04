@@ -221,6 +221,9 @@ def main():
     idol_regions = {c: v["regions"] for c, v in rates["counties"].items()}
     union_feats, wage_feats = build_splits(specs, ctx, idol_regions)
     l150 = kml_to_features(sorted((ROOT / "sources" / "local150").glob("D*.kml")))
+    gp = ROOT / "sources" / "gpcsa" / "areas.geojson"  # split counties read from the GPCSA maps (tools/gpcsa.py)
+    if gp.exists():
+        union_feats += json.loads(gp.read_text(encoding="utf-8"))["features"]
     shade = shade_remainders(l150 + union_feats, ctx)
     for name, feats in (("special_areas.geojson", l150 + union_feats), ("wage_regions.geojson", wage_feats),
                         ("shade_remainders.geojson", shade)):
