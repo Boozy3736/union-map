@@ -56,3 +56,19 @@ These maps were compared, not loaded. The existing data comes from the unions' o
   - **Bond:** the GPCSA map shows all of Bond as **1084**; the Midwest map lists 622 and 1084.
   - **Stark:** the GPCSA map shows all of Stark as **996**; Local 538's 2026 sheet says the west half is 538.
   - **Madison and St. Clair:** mostly unlabeled on the GPCSA map, so it can't settle those splits.
+
+## Great Plains Laborers District Council: Iowa map (checked 2026-12-04)
+
+Source: https://greatplainslaborers.org/our-local-unions/local-by-state/ (image dated Sept 2026, copy in `sources/greatplains/`).
+
+All 99 Iowa counties match the Iowa Laborers data already on the site (from the Midwest Region map, Oct 2026):
+
+| Local | Counties |
+|---|---|
+| 177 | 46 counties |
+| 43 | 19 counties |
+| 538 | 22 counties |
+| 1140 | 9 counties |
+| 309 | Clinton, Muscatine, Scott |
+
+The Iowa rows now note this second source.
