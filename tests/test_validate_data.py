@@ -91,3 +91,18 @@ def test_carpenter_rate_sheets_2026_applied():
     assert ("highway", "Local 790", "Confirmed") in _rows("UBC", "IL", "DeKalb")
     assert sorted(l for m, l, c in _rows("UBC", "IL", "Ogle") if m == "building") == ["Local 790", "Local 792"]
     assert ("both", "Local 538", "Confirmed") in _rows("LIUNA", "IL", "Stark")
+
+
+def test_local18_plasterers_from_jurisdiction_maps():
+    assert _rows("T-PLASTERER", "IL", "Peoria") == [("both", "Local 18", "Likely")]
+    assert _rows("T-PLASTERER", "IA", "Scott") == [("both", "Local 18", "Likely")]
+    assert _rows("T-PLASTERER", "IA", "Keokuk") == [("both", "Local 18", "Likely"), ("both", "Local 538", "Likely")]  # dual claimed
+    assert _rows("T-PLASTERER", "IL", "Montgomery") == []  # H only on the map, no plastering
+    assert _rows("T-PLASTERER", "IL", "Cook") == []
+
+
+def test_cement_mason_dual_claim_noted():
+    from tools.validate_data import read_csv
+    notes = {r["county"]: r["note"] for r in read_csv(A)
+             if (r["union"], r["state"], r["mode"]) == ("OPCMIA", "IA", "building") and r["county"] in ("Cedar", "Muscatine", "Washington")}
+    assert len(notes) == 3 and all("dual claimed with Local 538" in n for n in notes.values())

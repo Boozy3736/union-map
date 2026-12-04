@@ -72,3 +72,25 @@ All 99 Iowa counties match the Iowa Laborers data already on the site (from the 
 | 309 | Clinton, Muscatine, Scott |
 
 The Iowa rows now note this second source.
+
+## Local 18 / Local 11 hand-marked jurisdiction maps (provided 2026-12-04)
+
+There are three scanned pages, copied to `sources/opcmia18/`:
+
+1. **Local 18 Areas 26 & 544, eastern Iowa and the Quad Cities.**
+   - Yellow is plastering, a red check is highway cement masons, a blue check is building cement masons, and a green highlight means "dual claimed with 538".
+2. **Local 11 area map.** Areas 037, 161, 297, 362, 382, 587 (including Iowa: Dubuque, Delaware, Allamakee, Clayton, Jackson and eastern Jones), 638 and 858.
+3. **All of Local 18's territory.** Each county is marked P (plasterers), B (building cement masons) and/or H (highway cement masons).
+
+**What changed:**
+- **Plasterer now has union data:** Local 18 in the 30 Illinois and 21 Iowa counties marked P (Likely).
+  - Nine Iowa counties are marked dual claimed with Local 538, and they list both locals: Cedar, Muscatine, Washington, Keokuk, Monroe, Wapello, Jefferson, Davis and Van Buren.
+  - Plasterers outside Local 18's territory still show "No information yet".
+- **Cement mason building rows in Cedar, Muscatine and Washington counties (Iowa)** now note that they're dual claimed with Local 538.
+
+**Confirmed as already on the site:**
+- the Area 544 building and highway counties
+- Clinton and Keokuk as cement masons Local 538
+- Montgomery IL highway-only
+- the Henderson building work by Local 18
+- every Local 11 area

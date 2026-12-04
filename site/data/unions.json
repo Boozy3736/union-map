@@ -393,7 +393,7 @@
   "idol_trades": [
    "PLASTERER"
   ],
-  "jurisdiction": false
+  "jurisdiction_source": "Local 18 jurisdiction maps (P marks), Local 18 territory only"
  },
  {
   "key": "T-PLUMBER",
