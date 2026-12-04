@@ -40,13 +40,22 @@ def parse_header(lines):
             head["counties"], scope = [fix_county(m1.group(1))], body
         else:
             rest = re.sub(r"^\s*\w+ Counties of\s*", "", rest).strip()
-            end = next((k for k, l in enumerate(body) if re.search(r"\band\b", l)), None)
-            if end is None:
-                cl, scope = ([rest] if rest else []) + body[:1], body[1:]
+            seq = ([rest] if rest else []) + body
+            # One line with no comma is a single county. Otherwise the list ends at the line holding its final "and"
+            # (names wrap mid-line: "De" / "Kalb"), plus the next line when it ends in "and" or a name wraps after it
+            # ("Tama and Van" / "Buren").
+            if not seq or ("," not in seq[0] and not re.search(r"\band\b", seq[0])):
+                k = min(1, len(seq))
             else:
-                if re.search(r"\band$", body[end]):
-                    end += 1
-                cl, scope = ([rest] if rest else []) + body[:end + 1], body[end + 1:]
+                end = next((i for i, l in enumerate(seq) if re.search(r"\band\b", l)), None)
+                if end is None:
+                    k = len(seq) if all(l.endswith(",") for l in seq[:-1]) else 1
+                else:
+                    k = end + 1
+                    if k < len(seq) and (re.search(r"\band$", seq[end])
+                                         or re.fullmatch(r"[A-Z][\w'.]*", seq[k]) and not seq[end].rstrip().endswith(",")):
+                        k += 1
+            cl, scope = seq[:k], seq[k:]
             joined = " ".join(" ".join(cl).split())
             head["counties"] = [fix_county(n) for n in re.split(r",\s*|\s+and\s+", joined) if n.strip()]
         head["scope"] = " ".join(scope)

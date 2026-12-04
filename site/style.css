@@ -147,3 +147,8 @@ details .deftext { white-space: pre-wrap; color: var(--muted); margin: 6px 0 0; 
   #map { height: 48vh; min-height: 320px; }
   .panel { max-height: none; }
 }
+
+/* Davis-Bacon tables: federal classification titles can be long equipment lists */
+table.db .dbtitle { white-space: normal; max-width: 28rem; }
+details.longtitle summary { cursor: pointer; }
+details.longtitle[open] summary { display: none; }

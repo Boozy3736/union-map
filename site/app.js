@@ -4,6 +4,7 @@ import { locateCounty, resolveUnionRates, resolveUnionAt, nearbyCounties, latest
 import { pickUnions, pickerLabel } from "./js/picker.js";
 import { createRatesLoader } from "./js/rates.js";
 import { geocodeAddress } from "./js/geocode.js";
+import { resolveDbRates, dbNumbers } from "./js/davisbacon.js";
 import { renderPlace, renderCards, renderAllTrades, banner, colorFor, esc } from "./js/ui.js";
 
 const UNION_DATA_DATE = "2026-12-02";
@@ -88,6 +89,24 @@ let current = null; // {pt, label, provider}
 
 function mode() { return document.querySelector('input[name="mode"]:checked').value; }
 
+// Wage source: the visitor's choice, else Illinois prevailing for IL addresses and Davis-Bacon for Iowa.
+let wageChoice = null;
+const wageFor = (place) => wageChoice || (place.state === "IA" ? "db" : "il");
+function showWage(src) { document.querySelectorAll('input[name="wage"]').forEach((r) => { r.checked = r.value === src; }); }
+
+const wdCache = new Map();
+async function loadWds(nums) {
+  const out = {};
+  await Promise.all(nums.map(async (n) => {
+    if (!wdCache.has(n)) {
+      try { wdCache.set(n, await getJson(`data/db/${encodeURIComponent(n)}.json`)); } catch { out[n] = { error: "unavailable" }; return; }
+    }
+    out[n] = wdCache.get(n);
+  }));
+  return out;
+}
+const countyNames = (state) => data.counties.features.filter((f) => f.properties.state === state).map((f) => f.properties.county);
+
 async function lookup(pt, label, provider) {
   if (!data.counties) return; // data still loading (or failed; a banner says so)
   const token = guard.start();
@@ -110,6 +129,21 @@ async function lookup(pt, label, provider) {
   const shown = selectedUnions();
   const unions = Object.fromEntries(shown.filter((u) => u.jurisdiction !== false).map((u) => [u.key, resolveUnionAt(pt, place, nearby, u.key, m, data)]));
   let rates = null, cr = null;
+  const src = wageFor(place);
+  showWage(src);
+  if (src === "db") {
+    $("cards").innerHTML = `<p class="hint">Loading Davis-Bacon rates…</p>`;
+    const nums = data.dbIndex ? dbNumbers(place, m, data.dbIndex) || [] : [];
+    const docs = await loadWds(nums);
+    if (!guard.isCurrent(token)) return;
+    const names = countyNames(place.state);
+    const results = data.dbIndex
+      ? Object.fromEntries(shown.map((u) => [u.key, resolveDbRates(place, u, m, data.dbIndex, docs, names)]))
+      : Object.fromEntries(shown.map((u) => [u.key, { status: "unavailable", sections: [] }]));
+    renderCards($("cards"), unions, null, null, place.state, m, [], shown, { results });
+    renderAllTrades($("alltrades"), null, m, data.dbIndex ? resolveDbRates(place, {}, m, data.dbIndex, docs, names, true) : null, place.county);
+    return;
+  }
   if (place.state === "IL") {
     $("cards").innerHTML = `<p class="hint">Loading rates…</p>`;
     cr = await ratesLoader.load(place.county, data.ratesIndex);
@@ -207,6 +241,7 @@ async function init() {
   }
   try { data.unions = await getJson("data/unions.json"); } catch { data.unions = DEFAULT_UNIONS; }
   buildPicker();
+  try { data.dbIndex = await getJson("data/db/index.json"); } catch { data.dbIndex = null; }
   try { data.ratesIndex = await getJson("data/il_rates.json"); } catch { data.ratesIndex = null; }
   try { data.ratesStatus = await getJson("data/rates_status.json"); } catch { data.ratesStatus = null; }
 
@@ -215,8 +250,10 @@ async function init() {
   if (st && st.latest_index_folder && st.published_folder && st.latest_index_folder !== st.published_folder) {
     banner(banners, "warn", `IDOL posted newer prevailing wage rates (${esc(st.latest_index_folder)}) that are not loaded here yet — see the county PDF on the ${'<a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL site</a>'}.`);
   }
-  const dates = `Union data as of ${UNION_DATA_DATE}` + (posted ? ` · IL rates posted ${posted} (checked for updates daily)` : "");
-  $("foot").innerHTML = `${esc(dates)} · <a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL prevailing rates</a>`;
+  const dbChecked = data.dbIndex?.checked?.slice(0, 10);
+  const dates = `Union data as of ${UNION_DATA_DATE}` + (posted ? ` · IL rates posted ${posted} (checked for updates daily)` : "")
+    + (dbChecked ? ` · Davis-Bacon checked ${dbChecked}` : "");
+  $("foot").innerHTML = `${esc(dates)} · <a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL prevailing rates</a> · <a href="https://sam.gov/wage-determinations" target="_blank" rel="noopener">SAM.gov wage determinations</a>`;
   $("disc-dates").textContent = dates + ".";
 
   $("search").addEventListener("submit", (e) => { e.preventDefault(); search($("q").value.trim()); });
@@ -225,6 +262,10 @@ async function init() {
     shade($("shade").value);
   }));
   $("shade").addEventListener("change", (e) => shade(e.target.value));
+  document.querySelectorAll('input[name="wage"]').forEach((r) => r.addEventListener("change", () => {
+    wageChoice = r.value;
+    if (current) lookup(current.pt, current.label, current.provider);
+  }));
   $("disc-toggle").addEventListener("click", (e) => {
     const full = $("disc-full");
     full.hidden = !full.hidden;

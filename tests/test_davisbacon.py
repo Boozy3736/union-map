@@ -183,3 +183,18 @@ def test_parser_version_bump_redownloads_everything(data_dir, monkeypatch):
     res = update.run(data_dir, search=fake.search, fetch_doc=fake.doc)
     assert res["published"] and len(fake.doc_calls) == 4
     assert json.loads((data_dir / "db" / "index.json").read_text())["parser_version"] == update.PARSER_VERSION
+
+
+HEAD = "General Decision Number: XX20260099 01/02/2026\n\nConstruction Types: Building\n\n{counties}\n\nModification Number     Publication Date\n          0             01/02/2026\n"
+
+
+def test_single_county_list_stops_before_scope_text():
+    h = parse_wd(HEAD.format(counties="Counties: Illinois Counties of \nSangamon\n\n\nBUILDING CONSTRUCTION PROJECTS \n\n"
+                                      "RESIDENTIAL CONSTRUCTION PROJECTS (consisting of single family homes and apartments up\nto and  including 4 stories)"))
+    assert h["counties"] == ["Sangamon"]
+    assert h["scope"].startswith("BUILDING CONSTRUCTION PROJECTS") and h["scope"].endswith("4 stories)")
+
+
+def test_county_name_wrapped_after_and():
+    h = parse_wd(HEAD.format(counties="Counties: Iowa Counties of \nHenry, Jackson, Jefferson, Keokuk, \nLouisa, Mahaska, Monroe, Tama and Van \nBuren"))
+    assert h["counties"][-2:] == ["Tama", "Van Buren"] and h["scope"] == ""

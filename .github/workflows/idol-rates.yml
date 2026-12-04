@@ -37,6 +37,9 @@ jobs:
       - name: Check IDOL for new rates
         run: mkdir -p build && python -m tools.idol.update ${{ inputs.force && '--force' || '' }}
 
+      - name: Check SAM.gov for new Davis-Bacon determinations
+        run: python -m tools.sam.update
+
       - name: Commit changes
         run: |
           git config user.name "rate-checker"
@@ -54,8 +57,8 @@ jobs:
           print(int(any(new.get(k) != old.get(k) for k in keys)))
           PY
           )
-          if ! git diff --cached --quiet -- site/data/il_rates.json site/data/rates archive || [ "$FOLDERS_CHANGED" = "1" ]; then
-            git commit -m "data: IL prevailing wage rates / status updated"
+          if ! git diff --cached --quiet -- site/data/il_rates.json site/data/rates site/data/db archive || [ "$FOLDERS_CHANGED" = "1" ]; then
+            git commit -m "data: IL prevailing / Davis-Bacon wage rates updated"
             git push
             echo "DEPLOY=1" >> "$GITHUB_ENV"
           elif [ "$(date -u +%d)" = "01" ] && [ -z "$(git log --since='30 days ago' --oneline)" ]; then
@@ -82,4 +85,4 @@ jobs:
         if: always() && hashFiles('build/issues.md') != ''
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "IL prevailing wage update needs attention ($(date -u +%Y-%m-%d))" --body-file build/issues.md
+        run: gh issue create --title "Wage rate update needs attention ($(date -u +%Y-%m-%d))" --body-file build/issues.md

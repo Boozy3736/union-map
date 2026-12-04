@@ -18,7 +18,7 @@ PUBLIC = "https://sam.gov/wage-determination/{num}/{rev}"
 STATES = {"IL": "Illinois", "IA": "Iowa"}
 TYPES = ("Building", "Heavy", "Highway")
 UA = {"User-Agent": "union-map-rate-checker"}
-PARSER_VERSION = 2  # bump when tools/sam/parse.py output changes, to re-read every determination
+PARSER_VERSION = 3  # bump when tools/sam/parse.py output changes, to re-read every determination
 
 
 def sam_search(state_name: str) -> list[dict]:

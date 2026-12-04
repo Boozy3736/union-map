@@ -5,6 +5,7 @@ import { locateCounty, resolveUnion, resolveRates, tradeGroup, latestGuard, near
 import { geocodeAddress } from "./geocode.js";
 import { createRatesLoader } from "./rates.js";
 import { pickUnions, pickerLabel } from "./picker.js";
+import { resolveDbRates, appliesToCounty, dbMatches, isSpecialWd } from "./davisbacon.js";
 
 const results = [];
 async function test(name, fn) {
@@ -343,6 +344,61 @@ await test("resolveUnionRates: nothing listed -> none", () => {
 
 await test("unionTrades: explicit list, single primary trade, or none", () => {
   eq([unionTrades(ibew), unionTrades({ idol_trade: "LABORER" }), unionTrades({})], [["ELECTRICIAN", "ELECTRONIC SYSTEM TECH"], ["LABORER"], []]);
+});
+
+// ---------- Davis-Bacon ----------
+const dbIndex = {
+  wds: { IL20260001: { types: ["Building"] }, IL20260012: { types: ["Heavy", "Highway"] }, IL20260020: { types: ["Building", "Heavy", "Highway"] } },
+  counties: { "IL|Rock Island": { Building: ["IL20260001", "IL20260020"], Heavy: ["IL20260012", "IL20260020"], Highway: ["IL20260012", "IL20260020"] } },
+};
+const dbRow = (title, rate, fringe = "10.00") => ({ title, rate, fringe, source: "CARP0004-010", effective: "2026-05-01" });
+const wdDocs = {
+  IL20260001: { number: "IL20260001", modification: 8, published: "2026-12-03", scope: "", url: "u1", rows: [dbRow("CARPENTER", 40), dbRow("ELECTRICIAN", 48.8), dbRow("CEMENT MASON/CONCRETE FINISHER", 33)] },
+  IL20260012: { number: "IL20260012", modification: 4, published: "2026-12-03", scope: "Heavy Construction", url: "u2",
+    rows: [dbRow("CARPENTER (HENRY AND ROCK ISLAND COUNTIES)", 40), dbRow("CARPENTER (BUREAU COUNTY)", 40.28), dbRow("POWER EQUIPMENT OPERATOR: CRANE", 50)] },
+  IL20260020: { number: "IL20260020", modification: 2, published: "2026-07-14", scope: "Landscaping work", url: "u3", rows: [dbRow("LANDSCAPE LABORER", 25)] },
+};
+const ilNames = ["Rock Island", "Henry", "Bureau", "Mercer"];
+const ubcDb = { key: "UBC", name: "Carpenters", db_match: ["^CARPENTER"] };
+
+await test("dbMatches: case-insensitive patterns", () => {
+  eq([dbMatches("Carpenter/Lather", ubcDb), dbMatches("MILLWRIGHT", ubcDb), dbMatches("X", { key: "Z" })], [true, false, false]);
+});
+
+await test("appliesToCounty: county-named titles only apply to those counties", () => {
+  eq([appliesToCounty("CARPENTER (HENRY AND ROCK ISLAND COUNTIES)", "Rock Island", ilNames),
+      appliesToCounty("CARPENTER (BUREAU COUNTY)", "Rock Island", ilNames),
+      appliesToCounty("CARPENTER", "Rock Island", ilNames)], [true, false, true]);
+});
+
+await test("resolveDbRates: building uses Building determinations, highway uses Heavy + Highway", () => {
+  const place = { state: "IL", county: "Rock Island" };
+  const b = resolveDbRates(place, ubcDb, "building", dbIndex, wdDocs, ilNames);
+  eq([b.status, b.sections.map((s) => s.number), b.sections[0].rows.map((r) => r.rate)], ["ok", ["IL20260001"], [40]]);
+  const h = resolveDbRates(place, ubcDb, "highway", dbIndex, wdDocs, ilNames);
+  eq([h.sections.map((s) => s.number), h.sections[0].rows.map((r) => r.title)], [["IL20260012"], ["CARPENTER (HENRY AND ROCK ISLAND COUNTIES)"]]);
+});
+
+await test("resolveDbRates: no matching titles -> none; county not in index -> missing", () => {
+  const place = { state: "IL", county: "Rock Island" };
+  eq(resolveDbRates(place, { key: "X", db_match: ["^ROOFER"] }, "building", dbIndex, wdDocs, ilNames).status, "none");
+  eq(resolveDbRates({ state: "IL", county: "Cook" }, ubcDb, "building", dbIndex, wdDocs, ilNames).status, "missing");
+});
+
+await test("resolveDbRates: a determination file that failed to load is reported", () => {
+  const place = { state: "IL", county: "Rock Island" };
+  const r = resolveDbRates(place, ubcDb, "building", dbIndex, { IL20260001: { error: "unavailable" } }, ilNames);
+  eq(r.status, "unavailable");
+});
+
+await test("resolveDbRates: general determinations are listed before landscaping-only ones", () => {
+  const place = { state: "IL", county: "Rock Island" };
+  const docs = { ...wdDocs, IL20260001: { ...wdDocs.IL20260001, rows: [...wdDocs.IL20260001.rows, dbRow("LABORER", 30)] } };
+  const idx = { ...dbIndex, counties: { "IL|Rock Island": { Building: ["IL20260020", "IL20260001"] } } };
+  const r = resolveDbRates(place, {}, "building", idx, docs, ilNames, true);
+  eq(r.sections.map((s) => s.number), ["IL20260001", "IL20260020"]);
+  eq([isSpecialWd("Heavy Construction projects limited to work on the Mississippi"), isSpecialWd("Excludes Landscape Projects"),
+      isSpecialWd("Heavy Construction (Does not include work on the Mississippi)")], [true, false, false]);
 });
 
 // ---------- report ----------

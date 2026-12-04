@@ -107,7 +107,25 @@ function classTextFor(countyRates, group, mode) {
 
 const RATES_UNAVAILABLE = `<div class="rates"><div class="flag">The IDOL rates for this county couldn't be loaded. Try again in a moment, or see the <a href="https://labor.illinois.gov/laws-rules/conmed/current-prevailing-rates.html" target="_blank" rel="noopener">IDOL county schedules</a>.</div></div>`;
 
-export function renderCards(el, unionResults, rateResults, countyRates, state, mode, nearIL = [], unions = []) {
+const longTitle = (t) => (t.length <= 110 ? esc(t)
+  : `<details class="longtitle"><summary>${esc(t.slice(0, 100))}…</summary>${esc(t)}</details>`);
+const DB_UNAVAILABLE = `<div class="rates"><div class="flag">The Davis-Bacon determinations for this county couldn't be loaded. Try again in a moment, or search <a href="https://sam.gov/wage-determinations" target="_blank" rel="noopener">SAM.gov</a>.</div></div>`;
+
+function dbTable(rows, withWd = false) {
+  const tot = (r) => { const f = Number(r.fringe); return r.fringe !== "" && Number.isFinite(f) ? money(r.rate + f) : ""; };
+  const body = rows.map((r) => `<tr>${withWd ? `<td>${esc(r.wd)}</td>` : ""}<td class="dbtitle">${longTitle(r.title)}</td><td>${money(r.rate)}</td><td>${esc(r.fringe)}</td><td>${tot(r)}</td><td class="meta">${esc(r.source)} ${esc(r.effective || "")}</td></tr>`).join("");
+  return `<div class="tablewrap"><table class="db"><thead><tr>${withWd ? "<th>WD</th>" : ""}<th>Classification</th><th>Rate</th><th>Fringe</th><th>Total</th><th>Union rate / effective</th></tr></thead><tbody>${body}</tbody></table></div>`;
+}
+
+function dbBlock(res) {
+  if (!res || res.status === "missing") return `<div class="rates"><p class="meta">No Davis-Bacon determination is on file here for this county.</p></div>`;
+  if (res.status === "unavailable") return DB_UNAVAILABLE;
+  if (res.status === "none") return `<div class="rates"><p class="meta">No matching classification in this county's Davis-Bacon determinations. See the all-classifications table below, or SAM.gov.</p></div>`;
+  return res.sections.map((sec) => `<div class="rates"><h5>${link(sec.url, sec.number)} <span class="meta">· Mod ${esc(sec.modification)} · ${esc(sec.published)} · ${esc(sec.types.join(", "))}</span></h5>
+    ${sec.scope ? `<p class="meta">${esc(sec.scope)}</p>` : ""}${dbTable(sec.rows)}</div>`).join("");
+}
+
+export function renderCards(el, unionResults, rateResults, countyRates, state, mode, nearIL = [], unions = [], db = null) {
   if (!unions.length) {
     el.innerHTML = `<p class="hint">No unions selected. Use the Unions menu at the top to pick one or more.</p>`;
     return;
@@ -115,16 +133,19 @@ export function renderCards(el, unionResults, rateResults, countyRates, state, m
   const lineNote = nearIL.length
     ? `<div class="flag">This spot is within a few hundred feet of the ${nearIL.map((c) => esc(c.county)).join(" / ")} County line. If the job is across the line, that county's rates apply.</div>` : "";
   // The catch-all "Other trades" card only appears when this county lists unmatched trades.
-  const showable = unions.filter((u) => !u.idol_catch_all || (state === "IL" && rateResults?.[u.key]?.status === "ok"));
+  const showable = unions.filter((u) => !u.idol_catch_all || (!db && state === "IL" && rateResults?.[u.key]?.status === "ok"));
   el.innerHTML = showable.map((u) => {
     let rates = "";
-    if (state === "IL" && !u.idol_trades && !u.idol_trade && !u.idol_catch_all) rates = `<div class="rates"><p class="meta">No Illinois prevailing wage trade is set for this union.</p></div>`;
+    if (db) rates = dbBlock(db.results?.[u.key]);
+    else if (state === "IL" && !u.idol_trades && !u.idol_trade && !u.idol_catch_all) rates = `<div class="rates"><p class="meta">No Illinois prevailing wage trade is set for this union.</p></div>`;
     else if (state === "IL" && countyRates?.error) rates = RATES_UNAVAILABLE;
     else if (state === "IL" && !countyRates) rates = `<div class="rates"><p class="meta">IDOL has no rate schedule listed for this county.</p></div>`;
     else if (state === "IL") rates = lineNote + unionRatesBlock(rateResults?.[u.key], countyRates, mode);
-    else if (state === "IA") rates = `<div class="rates"><p class="meta">Iowa has no state prevailing wage law. Federally funded (Davis-Bacon) projects use federal wage determinations on SAM.gov. ${link("https://sam.gov/wage-determinations", "SAM.gov")}</p></div>`;
+    else if (state === "IA") rates = `<div class="rates"><p class="meta">Iowa has no state prevailing wage law. Switch the wage rates toggle to Davis-Bacon for federal rates.</p></div>`;
     const work = mode === "highway" ? "Highway / Heavy" : "Building";
-    const title = state === "IL"
+    const title = db
+      ? `Davis-Bacon (federal) — ${esc(u.name)} <span class="meta">(${work})</span>`
+      : state === "IL"
       ? `Illinois Prevailing Wage — ${esc(u.name)} <span class="meta">(${work}${countyRates?.posted ? `, posted ${esc(countyRates.posted)}` : ""})</span>`
       : "Prevailing Wage";
     const ratesSection = rates ? `<section class="pw"><h4 class="pw-title">${title}</h4>${rates}</section>` : "";
@@ -135,7 +156,13 @@ export function renderCards(el, unionResults, rateResults, countyRates, state, m
   }).join("");
 }
 
-export function renderAllTrades(el, countyRates, mode) {
+export function renderAllTrades(el, countyRates, mode, dbAll = null, county = "") {
+  if (dbAll) {
+    if (dbAll.status !== "ok") { el.innerHTML = ""; return; }
+    const rows = dbAll.sections.flatMap((s) => s.rows.map((r) => ({ ...r, wd: s.number })));
+    el.innerHTML = `<details class="card"><summary>All Davis-Bacon classifications in ${esc(county)} County (${mode === "highway" ? "heavy & highway" : "building"})</summary>${dbTable(rows, true)}</details>`;
+    return;
+  }
   if (!countyRates) { el.innerHTML = ""; return; }
   el.innerHTML = `<details class="card"><summary>All trades in ${esc(countyRates.county)} County (every type: BLD building, HWY highway, ALL both, O&amp;C oil &amp; chip, FLT floating, RIV river)</summary>${ratesTable(countyRates.rows, true)}</details>`;
 }

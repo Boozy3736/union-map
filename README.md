@@ -8,6 +8,8 @@ This is a public web page. Type an Illinois or Iowa job-site address, or click t
   - **Unknown**: no source found. The page says who to call.
 - **The current Illinois prevailing wage rates** for those trades, from the Illinois Department of Labor (IDOL). Every class is shown, with fringes and the total package. There's also a table of all trades in the county.
 
+- **Davis-Bacon (federal) rates** from the general wage determinations on SAM.gov, for both states. A second toggle, **IL prevailing / Davis-Bacon**, picks which rates show. Illinois addresses start on IL prevailing; Iowa addresses (no state prevailing wage law) start on Davis-Bacon.
+
 A **Building / Highway-Heavy** toggle switches both the union answer and the rates.
 
 > **Disclaimer.** The page text is a draft written for you, and it is not legal advice. **Have your attorney review the wording** in `site/index.html` (search for `disc-full`) before relying on it.
@@ -128,6 +130,21 @@ To check your edits on a computer with Python: `python -m tools.validate_data` p
 6. **If IDOL changed the wording of a county's region split** (e.g. "east of Route 26"), it opens an Issue. Until someone redraws that county's line in `tools/split_specs.json` and runs `python -m tools.splits`, the page shows every region's rate for that county instead of guessing.
 
 You can run it by hand under **Actions → IL prevailing wage rates → Run workflow**.
+
+### Davis-Bacon
+
+The same daily run also runs `python -m tools.sam.update`, which:
+
+1. Searches SAM.gov for the active Illinois and Iowa general wage determinations (no API key needed). Residential-only determinations are skipped.
+2. Downloads only determinations whose modification number changed, and reads them with `tools/sam/parse.py`.
+3. Checks that every county has a Building and a Heavy/Highway determination and that every changed document read correctly. **If not, nothing is published** and the problem goes into the GitHub Issue.
+4. Writes `site/data/db/index.json` (which determinations cover each county) and one `site/data/db/<number>.json` per determination.
+
+Mode mapping: **Building** shows Building determinations; **Highway / Heavy** shows both Highway and Heavy. Where a county has more than one (e.g. a separate landscaping or dredging determination), each is shown with its scope note and a link to SAM.gov.
+
+Which federal classifications appear on a union's card is set by that union's `db_match` list in `site/data/unions.json` (regular expressions matched against the classification title, e.g. `^CARPENTERS?`). Classifications naming specific counties ("CARPENTER (HENRY AND ROCK ISLAND COUNTIES)") only show for those counties. Every classification is in the "All Davis-Bacon classifications" table below the cards.
+
+On a federally funded job, the wage determination and modification **in the bid documents** controls; the page shows the current one.
 
 ## Known gaps: who to call
 
