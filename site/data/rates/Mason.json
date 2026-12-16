@@ -1,7 +1,7 @@
 {
 "county":"Mason",
-"posted":"2026-11-18",
-"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Mason.pdf",
+"posted":"2026-12-15",
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261215/Mason.pdf",
 "rows":[
 {
 "trade":"ASBESTOS ABT-GEN",
@@ -274,19 +274,19 @@
 "region":"S",
 "type":"BLD",
 "cls":null,
-"base":44.89,
-"foreman":47.39,
+"base":46.8,
+"foreman":49.3,
 "ot_mf":1.5,
 "ot_sa":1.5,
 "ot_su":2.0,
 "ot_hol":2.0,
-"hw":9.75,
-"pension":13.44,
+"hw":9.79,
+"pension":13.49,
 "vac":0.0,
 "trng":0.4,
 "other_ins":null,
-"add_ot_15":1.12,
-"add_ot_20":2.24
+"add_ot_15":1.17,
+"add_ot_20":2.33
 },
 {
 "trade":"ELECTRONIC SYSTEM TECH",

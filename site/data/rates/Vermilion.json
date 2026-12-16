@@ -1,7 +1,7 @@
 {
 "county":"Vermilion",
-"posted":"2026-11-18",
-"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/Vermilion.pdf",
+"posted":"2026-12-15",
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261215/Vermilion.pdf",
 "rows":[
 {
 "trade":"ASBESTOS ABT-GEN",
@@ -255,19 +255,19 @@
 "region":"All",
 "type":"ALL",
 "cls":null,
-"base":43.18,
-"foreman":47.5,
+"base":45.61,
+"foreman":50.17,
 "ot_mf":1.5,
 "ot_sa":1.5,
 "ot_su":2.0,
 "ot_hol":2.0,
 "hw":10.78,
-"pension":16.0,
+"pension":16.07,
 "vac":0.0,
 "trng":1.25,
 "other_ins":null,
-"add_ot_15":0.64,
-"add_ot_20":1.29
+"add_ot_15":0.68,
+"add_ot_20":1.37
 },
 {
 "trade":"ELECTRONIC SYSTEM TECH",

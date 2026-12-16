@@ -1,7 +1,7 @@
 {
 "county":"McLean",
-"posted":"2026-11-18",
-"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/McLean.pdf",
+"posted":"2026-12-15",
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261215/McLean.pdf",
 "rows":[
 {
 "trade":"ASBESTOS ABT-GEN",
@@ -293,19 +293,19 @@
 "region":"W",
 "type":"BLD",
 "cls":null,
-"base":48.0,
-"foreman":52.8,
+"base":50.0,
+"foreman":55.0,
 "ot_mf":1.5,
 "ot_sa":1.5,
 "ot_su":2.0,
 "ot_hol":2.0,
-"hw":9.45,
-"pension":15.97,
+"hw":9.91,
+"pension":17.21,
 "vac":0.0,
 "trng":1.0,
 "other_ins":null,
-"add_ot_15":0.72,
-"add_ot_20":1.44
+"add_ot_15":0.75,
+"add_ot_20":1.5
 },
 {
 "trade":"ELECTRONIC SYSTEM TECH",

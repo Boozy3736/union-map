@@ -1,7 +1,7 @@
 {
 "county":"DuPage",
-"posted":"2026-11-18",
-"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261118/DuPage.pdf",
+"posted":"2026-12-15",
+"pdf":"https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/conmed/documents/fy27/20261215/DuPage.pdf",
 "rows":[
 {
 "trade":"ASBESTOS ABT-GEN",
@@ -983,10 +983,10 @@
 "ot_sa":1.5,
 "ot_su":2.0,
 "ot_hol":2.0,
-"hw":12.95,
-"pension":18.19,
+"hw":13.45,
+"pension":18.59,
 "vac":0.0,
-"trng":1.14,
+"trng":1.29,
 "other_ins":0.0,
 "add_ot_15":0.0,
 "add_ot_20":0.0
